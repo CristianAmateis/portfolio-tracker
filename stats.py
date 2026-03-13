@@ -10,7 +10,9 @@ def calcola_esposizione_portafoglio(pesi_etf, output_filename="portafoglio_total
     file_map = {
         'VWCE': 'clean_data/clean_VWCE.csv',
         'EIMI': 'clean_data/clean_EIMI.csv',
-        'MEUD': 'clean_data/clean_MEUD.csv'
+        'MEUD': 'clean_data/clean_MEUD.csv',
+        'VGEK': 'clean_data/clean_VGEK.csv',
+        'VJPA': 'clean_data/clean_VJPA.csv'
     }
     
     for ticker, peso in pesi_etf.items():
@@ -40,11 +42,13 @@ def calcola_esposizione_portafoglio(pesi_etf, output_filename="portafoglio_total
     print(f"Calcolo completato! Il file '{output_filename}' è stato generato con successo.")
 
 if __name__ == "__main__":
-    # IMPOSTA QUI I PESI DEL TUO PORTAFOGLIO
+    # IMPOSTA QUI I PESI REALI DEL TUO PORTAFOGLIO
     pesi_portafoglio = {
-        'VWCE': 0.3333,  # 70% in Vanguard All-World
-        'MEUD': 0.3333,  # 15% in Amundi Europe
-        'EIMI': 0.3333   # 15% in iShares Emerging Markets
+        'VWCE': 0.40,
+        'MEUD': 0.20,
+        'EIMI': 0.10,
+        'VGEK': 0.20,
+        'VJPA': 0.10
     }
     
     calcola_esposizione_portafoglio(pesi_portafoglio)
