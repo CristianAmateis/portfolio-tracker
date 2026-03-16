@@ -8,7 +8,9 @@ The `csv_cleaner.py` script is hardcoded to parse the specific CSV structures of
 
 Why no API? Wrestling with fragmented and unreliable financial APIs for this kind of data is a nightmare. Downloading the official CSVs directly from the issuers' websites is free, perfectly precise, and much less prone to breaking.
 
-Yes, this means you have to manually download and replace the files every couple of months. I know that clicking a download button five times is a monumental task for your TikTok-fried attention spans, but I promise it takes less than two minutes.
+Yes, this means you have to manually download and replace the files every couple of months. I know that clicking a download button five times is a monumental task for your TikTok-fried attention spans, but I promise it takes less than two minutes
+
+Luckily for you, I've already included the files updated as of March 2026 in the repo, so you're good to go for a while before you actually have to do any work.
 
 Vanguard: VWCE, VGEK, VJPA, VNRA
 
