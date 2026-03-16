@@ -1,0 +1,372 @@
+Ticker,Nome,Percentuale
+005930,Samsung Electronics Co Ltd,14.3375
+000660,SK hynix Inc,8.0913
+CBA,Commonwealth Bank of Australia,4.215
+BHP,BHP Group Ltd,4.1358
+1299,AIA Group Ltd,2.3642
+NAB,National Australia Bank Ltd,2.1649
+WBC,Westpac Banking Corp,2.1009
+DBS,DBS Group Holdings Ltd,1.8438
+ANZ,ANZ Group Holdings Ltd,1.7201
+005935,Samsung Electronics Co Ltd,1.6459
+WES,Wesfarmers Ltd,1.2971
+388,Hong Kong Exchanges & Clearing Ltd,1.2967
+005380,Hyundai Motor Co,1.2819
+OCBC,Oversea-Chinese Banking Corp Ltd,1.1158
+MQG,Macquarie Group Ltd,1.0551
+CSL,CSL Ltd,1.0249
+RIO,Rio Tinto Ltd,0.8921
+GMG,Goodman Group,0.8285
+402340,SK Square Co Ltd,0.8146
+105560,KB Financial Group Inc,0.7994
+WDS,Woodside Energy Group Ltd,0.7744
+UOB,United Overseas Bank Ltd,0.7321
+000270,Kia Corp,0.6843
+034020,Doosan Enerbility Co Ltd,0.6612
+TCL,Transurban Group,0.6417
+WOW,Woolworths Group Ltd,0.6324
+NST,Northern Star Resources Ltd,0.6035
+055550,Shinhan Financial Group Co Ltd,0.5803
+ST,Singapore Telecommunications Ltd,0.5784
+012450,Hanwha Aerospace Co Ltd,0.5717
+035420,NAVER Corp,0.535
+16,Sun Hung Kai Properties Ltd,0.5266
+068270,Celltrion Inc,0.4962
+BXB,Brambles Ltd,0.4952
+FMG,Fortescue Ltd,0.4837
+EVN,Evolution Mining Ltd,0.4807
+QBE,QBE Insurance Group Ltd,0.4744
+669,Techtronic Industries Co Ltd,0.472
+086790,Hana Financial Group Inc,0.4601
+1,CK Hutchison Holdings Ltd,0.4453
+005490,POSCO Holdings Inc,0.4327
+012330,Hyundai Mobis Co Ltd,0.4227
+2388,BOC Hong Kong Holdings Ltd,0.4184
+006400,Samsung SDI Co Ltd,0.3995
+COL,Coles Group Ltd,0.3965
+028260,Samsung C&T Corp,0.3904
+ALL,Aristocrat Leisure Ltd,0.3798
+009150,Samsung Electro-Mechanics Co Ltd,0.3479
+316140,Woori Financial Group Inc,0.3399
+267260,HD Hyundai Electric Co Ltd,0.3253
+STO,Santos Ltd,0.3166
+2,CLP Holdings Ltd,0.3071
+JM,Jardine Matheson Holdings Ltd,0.3063
+ORG,Origin Energy Ltd,0.3005
+TLS,Telstra Group Ltd,0.2985
+S32,South32 Ltd,0.2978
+207940,Samsung Biologics Co Ltd,0.2968
+KEP,Keppel Ltd,0.2946
+FPH,Fisher & Paykel Healthcare Corp Ltd,0.2872
+SCG,Scentre Group,0.2869
+009540,HD Korea Shipbuilding & Offshore Engineering Co Ltd,0.2837
+JHX,James Hardie Industries PLC,0.2783
+051910,LG Chem Ltd,0.2701
+035720,Kakao Corp,0.2689
+329180,HD Hyundai Heavy Industries Co Ltd,0.2652
+086520,Ecopro Co Ltd,0.2605
+823,Link REIT,0.2597
+010140,Samsung Heavy Industries Co Ltd,0.2579
+032830,Samsung Life Insurance Co Ltd,0.2543
+042660,Hanwha Ocean Co Ltd,0.2493
+373220,LG Energy Solution Ltd,0.2485
+LYC,Lynas Rare Earths Ltd,0.2449
+033780,KT&G Corp,0.2413
+STE,Singapore Technologies Engineering Ltd,0.2378
+SGX,Singapore Exchange Ltd,0.2362
+CPU,Computershare Ltd,0.2356
+064350,Hyundai Rotem Co Ltd,0.235
+27,Galaxy Entertainment Group Ltd,0.2336
+PLS,PLS Group Ltd,0.2325
+CICT,CapitaLand Integrated Commercial Trust,0.2324
+000810,Samsung Fire & Marine Insurance Co Ltd,0.2323
+1113,CK Asset Holdings Ltd,0.2316
+SUN,Suncorp Group Ltd,0.2287
+196170,Alteogen Inc,0.2261
+6,Power Assets Holdings Ltd,0.2247
+IAG,Insurance Australia Group Ltd,0.2174
+066570,LG Electronics Inc,0.2171
+3,Hong Kong & China Gas Co Ltd,0.2147
+015760,Korea Electric Power Corp,0.2118
+298040,Hyosung Heavy Industries Corp,0.2072
+034730,SK Inc,0.2038
+006800,Mirae Asset Securities Co Ltd,0.2032
+288,WH Group Ltd,0.1993
+992,Lenovo Group Ltd,0.1946
+042700,Hanmi Semiconductor Co Ltd,0.1916
+047810,Korea Aerospace Industries Ltd,0.1899
+COH,Cochlear Ltd,0.1872
+XRO,Xero Ltd,0.1849
+ALQ,ALS Ltd,0.1839
+AIA,Auckland International Airport Ltd,0.182
+HKL,Hongkong Land Holdings Ltd,0.1789
+SGP,Stockland,0.1777
+BSL,BlueScope Steel Ltd,0.1766
+SIG,Sigma Healthcare Ltd,0.1761
+TLC,Lottery Corp Ltd/The,0.175
+MPL,Medibank Pvt Ltd,0.174
+267250,HD Hyundai Co Ltd,0.1703
+000720,Hyundai Engineering & Construction Co Ltd,0.1687
+010120,LS Electric Co Ltd,0.1684
+SIA,Singapore Airlines Ltd,0.1653
+APA,APA Group,0.1648
+ORI,Orica Ltd,0.1648
+SHL,Sonic Healthcare Ltd,0.161
+CLAR,CapitaLand Ascendas REIT,0.1606
+LNW,Light & Wonder Inc,0.1602
+SOL,Washington H Soul Pattinson & Co Ltd,0.1585
+005387,Hyundai Motor Co,0.1573
+66,MTR Corp Ltd,0.154
+086280,Hyundai Glovis Co Ltd,0.1521
+247540,Ecopro BM Co Ltd,0.1511
+CHC,Charter Hall Group,0.1493
+071050,Korea Investment Holdings Co Ltd,0.1489
+ASX,ASX Ltd,0.1484
+MIN,Mineral Resources Ltd,0.1477
+GPT,GPT Group/The,0.1401
+CAR,CAR Group Ltd,0.1371
+VCX,Vicinity Ltd,0.1356
+138040,Meritz Financial Group Inc,0.1313
+003550,LG Corp,0.1305
+2313,Shenzhou International Group Holdings Ltd,0.1302
+SGH,Seven Group Holdings Ltd,0.1298
+010130,Korea Zinc Co Ltd,0.129
+JBH,JB Hi-Fi Ltd,0.1286
+WTC,WiseTech Global Ltd,0.1279
+NXT,NEXTDC Ltd,0.1278
+IFT,Infratil Ltd,0.1264
+096770,SK Innovation Co Ltd,0.1262
+000150,Doosan Co Ltd,0.1241
+QUB,Qube Holdings Ltd,0.1211
+12,Henderson Land Development Co Ltd,0.1208
+83,Sino Land Co Ltd,0.1204
+352820,HYBE Co Ltd,0.1197
+272210,Hanwha Systems Co Ltd,0.1168
+MGR,Mirvac Group,0.1168
+1997,Wharf Real Estate Investment Co Ltd,0.1164
+RHC,Ramsay Health Care Ltd,0.1155
+003670,POSCO Future M Co Ltd,0.1153
+REA,REA Group Ltd,0.1142
+005830,DB Insurance Co Ltd,0.1132
+1308,SITC International Holdings Co Ltd,0.113
+CLI,CapitaLand Investment Ltd/Singapore,0.1115
+1208,MMG Ltd,0.1113
+TNE,Technology One Ltd,0.1111
+HUB,HUB24 Ltd,0.1098
+018260,Samsung SDS Co Ltd,0.1092
+1038,CK Infrastructure Holdings Ltd,0.1061
+QAN,Qantas Airways Ltd,0.1058
+AZJ,Aurizon Holdings Ltd,0.1052
+1928,Sands China Ltd,0.1036
+DXS,Dexus,0.1027
+PME,Pro Medicus Ltd,0.1002
+WIL,Wilmar International Ltd,0.1
+ALD,Ampol Ltd,0.0975
+005385,Hyundai Motor Co,0.0974
+079550,LIG Nex1 Co Ltd,0.0969
+A2M,a2 Milk Co Ltd/The,0.0967
+259960,Krafton Inc,0.0957
+CEN,Contact Energy Ltd,0.0933
+016360,Samsung Securities Co Ltd,0.093
+522,ASMPT Ltd,0.0902
+024110,Industrial Bank of Korea,0.09
+WHC,Whitehaven Coal Ltd,0.0891
+BEN,Bendigo & Adelaide Bank Ltd,0.0878
+028300,HLB Inc,0.0875
+AGL,AGL Energy Ltd,0.085
+SCI,Sembcorp Industries Ltd,0.085
+EDV,Endeavour Group Ltd/Australia,0.0846
+000100,Yuhan Corp,0.0844
+MEL,Meridian Energy Ltd,0.0841
+IGO,IGO Ltd,0.0829
+SEK,SEEK Ltd,0.0825
+DOW,Downer EDI Ltd,0.0821
+UOL,UOL Group Ltd,0.0816
+CWY,Cleanaway Waste Management Ltd,0.0815
+WOR,Worley Ltd,0.0798
+011200,HMM Co Ltd,0.0797
+028050,Samsung E&A Co Ltd,0.0796
+STM,Seatrium Ltd,0.0795
+009830,Hanwha Solutions Corp,0.0789
+DNL,Incitec Pivot Ltd,0.0781
+19,Swire Pacific Ltd,0.0772
+003490,Korean Air Lines Co Ltd,0.073
+323410,KakaoBank Corp,0.0719
+KDCREIT,Keppel DC REIT,0.0712
+2018,AAC Technologies Holdings Inc,0.071
+161390,Hankook Tire & Technology Co Ltd,0.0702
+ALX,Atlas Arteria Ltd,0.0699
+138930,BNK Financial Group Inc,0.0697
+003230,Samyang Foods Co Ltd,0.0696
+MLT,Mapletree Logistics Trust,0.0693
+1972,Swire Properties Ltd,0.0681
+006260,LS Corp,0.0673
+MINT,Mapletree Industrial Trust,0.0672
+ANN,Ansell Ltd,0.0663
+SDF,Steadfast Group Ltd,0.0659
+1910,Samsonite International SA,0.0658
+005940,NH Investment & Securities Co Ltd,0.0656
+VMS,Venture Corp Ltd,0.0655
+BOQ,Bank of Queensland Ltd,0.0653
+GENS,Genting Singapore Ltd,0.0646
+CGF,Challenger Ltd,0.0645
+4,Wharf Holdings Ltd/The,0.0643
+010950,S-Oil Corp,0.0637
+011070,LG Innotek Co Ltd,0.0637
+MFT,Mainfreight Ltd,0.0627
+090430,Amorepacific Corp,0.0625
+CIT,City Developments Ltd,0.0619
+021240,Coway Co Ltd,0.0611
+0126Z0,Samsung Episholdings Co Ltd,0.0606
+1913,PRADA SpA,0.0595
+8,PCCW Ltd,0.0592
+034220,LG Display Co Ltd,0.0592
+REH,Reece Ltd,0.0581
+1929,Chow Tai Fook Jewellery Group Ltd,0.0574
+SATS,SATS Ltd,0.0553
+EBO,EBOS Group Ltd,0.0544
+004020,Hyundai Steel Co,0.054
+000880,Hanwha Corp,0.0539
+CD,ComfortDelGro Corp Ltd,0.0531
+THBEV,Thai Beverage PCL,0.0531
+180640,Hanjin Kal Corp,0.0528
+128940,Hanmi Pharm Co Ltd,0.0522
+TWE,Treasury Wine Estates Ltd,0.0519
+MCY,Mercury NZ Ltd,0.0518
+MTS,Metcash Ltd,0.0517
+SGM,Sims Ltd,0.0514
+064400,LG CNS Co Ltd,0.0512
+MPACT,Mapletree Pan Asia Commercial Trust,0.0511
+316,Orient Overseas International Ltd,0.0502
+SPK,Spark New Zealand Ltd,0.0492
+032640,LG Uplus Corp,0.0489
+101,Hang Lung Properties Ltd,0.0485
+326030,SK Biopharmaceuticals Co Ltd,0.0481
+SUN,Suntec Real Estate Investment Trust,0.0481
+307950,Hyundai Autoever Corp,0.0479
+2588,BOC Aviation Ltd,0.0474
+KREIT,Keppel REIT,0.0473
+AMP,AMP Ltd,0.0469
+047050,Posco International Corp,0.0463
+293,Cathay Pacific Airways Ltd,0.046
+NETLINK,NETLINK NBN TRUST,0.0457
+241560,Doosan Bobcat Inc,0.0455
+FBU,Fletcher Building Ltd,0.0452
+066970,L&F Co Ltd,0.0451
+FLT,Frasers Logistics & Commercial Trust,0.0447
+868,Xinyi Glass Holdings Ltd,0.0442
+NWL,Netwealth Group Ltd,0.0438
+HVN,Harvey Norman Holdings Ltd,0.0431
+271560,Orion Corp/Republic of Korea,0.0426
+00680K,Mirae Asset Securities Co Ltd,0.0426
+ILU,Iluka Resources Ltd,0.0426
+LLC,Lendlease Corp Ltd,0.0418
+078930,GS Holdings Corp,0.0416
+036570,NCSoft Corp,0.0405
+001040,CJ Corp,0.0405
+443060,HD Hyundai Marine Solution Co Ltd,0.0403
+CLAS,CapitaLand Ascott Trust,0.0398
+RGN,Region RE Ltd,0.0393
+17,New World Development Co Ltd,0.0392
+489790,Hanwha Industrial Solutions Co Ltd/ New,0.039
+002380,KCC Corp,0.0374
+139130,DGB Financial Group Inc,0.037
+142,First Pacific Co Ltd,0.0369
+551,Yue Yuen Industrial Holdings Ltd,0.0367
+683,Kerry Properties Ltd,0.0367
+TLX,Telix Pharmaceuticals Ltd,0.0355
+ORA,Orora Ltd,0.0355
+23,Bank of East Asia Ltd/The,0.0354
+10,Hang Lung Group Ltd,0.0347
+IFL,Insignia Financial Ltd,0.0344
+051900,LG H&H Co Ltd,0.0341
+1876,Budweiser Brewing Co APAC Ltd,0.0333
+JCNC,Jardine Cycle & Carriage Ltd,0.0329
+14,Hysan Development Co Ltd,0.0326
+YAL,Yancoal Australia Ltd,0.0319
+NHC,New Hope Corp Ltd,0.0316
+011780,Kumho Petrochemical Co Ltd,0.0316
+FLT,Flight Centre Travel Group Ltd,0.0307
+179,Johnson Electric Holdings Ltd,0.0301
+035250,Kangwon Land Inc,0.0296
+011790,SKC Co Ltd,0.0293
+13,HUTCHMED China Ltd,0.0291
+022100,Posco DX Co Ltd,0.0287
+PPT,Perpetual Ltd,0.0286
+001450,Hyundai Marine & Fire Insurance Co Ltd,0.028
+204320,HL Mando Co Ltd,0.0278
+377300,Kakaopay Corp,0.0278
+6088,FIT Hon Teng Ltd,0.0278
+139480,E-MART Inc,0.0276
+RYM,Ryman Healthcare Ltd,0.0265
+2282,MGM China Holdings Ltd,0.026
+DFI,DFI Retail Group Holdings Ltd,0.026
+303,VTech Holdings Ltd,0.0259
+DRR,Deterra Royalties Ltd,0.0257
+263750,Pearl Abyss Corp,0.0252
+450080,Ecopro Materials Co Ltd,0.0247
+012750,S-1 Corp,0.0244
+87,Swire Pacific Ltd,0.0243
+659,CTF Services Ltd,0.0242
+097950,CJ CheilJedang Corp,0.0242
+081660,Fila Holdings Corp,0.0238
+011170,Lotte Chemical Corp,0.0232
+BPT,Beach Energy Ltd,0.0227
+HPHT,Hutchison Port Holdings Trust,0.0224
+1128,Wynn Macau Ltd,0.0223
+TPG,TPG Telecom Ltd,0.0223
+051915,LG Chem Ltd,0.0219
+8YZ,Yangzijiang Maritime Development Ltd,0.0218
+068760,Celltrion Pharm Inc,0.0217
+467,United Energy Group Ltd,0.0215
+008770,Hotel Shilla Co Ltd,0.0215
+030000,Cheil Worldwide Inc,0.0211
+GQG,GQG Partners Inc,0.0208
+029780,Samsung Card Co Ltd,0.0208
+MFG,Magellan Financial Group Ltd,0.0207
+006360,GS Engineering & Construction Corp,0.0204
+1316,Nexteer Automotive Group Ltd,0.0199
+088350,Hanwha Life Insurance Co Ltd,0.0198
+DMP,Domino's Pizza Enterprises Ltd,0.0197
+251270,Netmarble Corp,0.0193
+051600,KEPCO Plant Service & Engineering Co Ltd,0.019
+004370,NongShim Co Ltd,0.0189
+1999,Man Wah Holdings Ltd,0.0185
+302440,SK Bioscience Co Ltd,0.0184
+028670,Pan Ocean Co Ltd,0.0182
+023530,Lotte Shopping Co Ltd,0.0169
+000120,CJ Logistics Corp,0.0169
+000155,Doosan Co Ltd,0.0168
+880,SJM Holdings Ltd,0.0163
+004990,Lotte Corp,0.0159
+036460,Korea Gas Corp,0.0155
+018880,Hanon Systems,0.0154
+69,Shangri-La Asia Ltd,0.0154
+000815,Samsung Fire & Marine Insurance Co Ltd,0.0153
+066575,LG Electronics Inc,0.0153
+282330,BGF retail Co Ltd,0.0148
+00088K,Hanwha Corp,0.0145
+383220,F&F Co Ltd / New,0.0134
+2778,Champion REIT,0.0133
+006280,Green Cross Corp/South Korea,0.0133
+SIE,SIA Engineering Co Ltd,0.0131
+OLG,Olam Group Ltd,0.0119
+026960,Dongsuh Cos Inc,0.0119
+008930,Hanmi Science Co ltd,0.0119
+3918,NagaCorp Ltd,0.0115
+2356,Dah Sing Banking Group Ltd,0.0115
+007070,GS Retail Co Ltd,0.0111
+002790,AMOREPACIFIC Group,0.0108
+AIR,Air New Zealand Ltd,0.0106
+361610,SK IE Technology Co Ltd,0.0098
+000080,Hite Jinro Co Ltd,0.0086
+STH,StarHub Ltd,0.0086
+293490,Kakao Games Corp,0.0075
+007310,Ottogi Corp,0.0072
+9658,Super Hi International Holding Ltd,0.0072
+090435,Amorepacific Corp,0.0061
+636,KLN Logistics Group Ltd,0.0047
+006405,Samsung SDI Co Ltd,0.0046
+051905,LG H&H Co Ltd,0.0033
+097955,CJ CheilJedang Corp,0.0021
+001570,Kum Yang Co Ltd,0.0018

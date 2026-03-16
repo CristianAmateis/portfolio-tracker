@@ -1,0 +1,586 @@
+Ticker,Nome,Percentuale
+NVDA,NVIDIA Corp,6.641
+AAPL,Apple Inc,6.1675
+MSFT,Microsoft Corp,4.6644
+AMZN,Amazon.com Inc,3.2259
+GOOGL,Alphabet Inc,2.9019
+AVGO,Broadcom Inc,2.3633
+GOOG,Alphabet Inc,2.3606
+META,Meta Platforms Inc,2.2664
+TSLA,Tesla Inc,1.8187
+BRK/B,Berkshire Hathaway Inc,1.4714
+LLY,Eli Lilly & Co,1.3496
+JPM,JPMorgan Chase & Co,1.1957
+XOM,Exxon Mobil Corp,1.0317
+JNJ,Johnson & Johnson,0.9572
+WMT,Walmart Inc,0.8913
+V,Visa Inc,0.8629
+MU,Micron Technology Inc,0.7379
+COST,Costco Wholesale Corp,0.7183
+MA,Mastercard Inc,0.6663
+ABBV,AbbVie Inc,0.6584
+NFLX,Netflix Inc,0.6532
+PG,Procter & Gamble Co/The,0.6286
+HD,Home Depot Inc/The,0.6069
+GE,General Electric Co,0.57
+CVX,Chevron Corp,0.5603
+CAT,Caterpillar Inc,0.5507
+AMD,Advanced Micro Devices Inc,0.5164
+KO,Coca-Cola Co/The,0.5076
+CSCO,Cisco Systems Inc,0.5064
+MRK,Merck & Co Inc,0.4996
+BAC,Bank of America Corp,0.4964
+PLTR,Palantir Technologies Inc,0.4799
+AMAT,Applied Materials Inc,0.4783
+LRCX,Lam Research Corp,0.4703
+PM,Philip Morris International Inc,0.466
+RTX,RTX Corp,0.4339
+UNH,UnitedHealth Group Inc,0.4273
+WFC,Wells Fargo & Co,0.41
+ORCL,Oracle Corp,0.392
+MCD,McDonald's Corp,0.3903
+GEV,GE Vernova Inc,0.3825
+LIN,Linde PLC,0.3819
+RY,Royal Bank of Canada,0.3794
+GS,Goldman Sachs Group Inc/The,0.3788
+PEP,PepsiCo Inc,0.3723
+IBM,International Business Machines Corp,0.358
+VZ,Verizon Communications Inc,0.339
+AMGN,Amgen Inc,0.3343
+ABT,Abbott Laboratories,0.3226
+INTC,Intel Corp,0.3223
+KLAC,KLA Corp,0.3213
+TMO,Thermo Fisher Scientific Inc,0.3153
+NEE,NextEra Energy Inc,0.3132
+T,AT&T Inc,0.3099
+TXN,Texas Instruments Inc,0.3088
+DIS,Walt Disney Co/The,0.3075
+MS,Morgan Stanley,0.307
+GILD,Gilead Sciences Inc,0.2971
+CRM,Salesforce Inc,0.2913
+C,Citigroup Inc,0.2902
+TJX,TJX Cos Inc/The,0.2895
+APH,Amphenol Corp,0.2854
+ISRG,Intuitive Surgical Inc,0.2847
+ADI,Analog Devices Inc,0.2828
+BA,Boeing Co/The,0.2724
+AXP,American Express Co,0.2672
+TD,Toronto-Dominion Bank/The,0.2651
+SCHW,Charles Schwab Corp/The,0.2602
+BLK,BlackRock Funding Inc/DE,0.2597
+UNP,Union Pacific Corp,0.2538
+PFE,Pfizer Inc,0.2516
+HON,Honeywell International Inc,0.2481
+DE,Deere & Co,0.2464
+QCOM,QUALCOMM Inc,0.2464
+UBER,Uber Technologies Inc,0.2432
+LOW,Lowe's Cos Inc,0.2375
+ETN,Eaton Corp PLC,0.236
+SHOP,Shopify Inc,0.2336
+NEM,Newmont Corp,0.2289
+WELL,Welltower Inc,0.2281
+COP,ConocoPhillips,0.2273
+BKNG,Booking Holdings Inc,0.221
+ANET,Arista Networks Inc,0.2206
+LMT,Lockheed Martin Corp,0.2174
+SPGI,S&P Global Inc,0.2146
+SYK,Stryker Corp,0.2137
+DHR,Danaher Corp,0.2126
+PLD,Prologis Inc,0.2119
+ACN,Accenture PLC,0.2094
+VRTX,Vertex Pharmaceuticals Inc,0.2047
+PH,Parker-Hannifin Corp,0.2045
+BMY,Bristol-Myers Squibb Co,0.2037
+AEM,Agnico Eagle Mines Ltd,0.2009
+MDT,Medtronic PLC,0.2007
+PGR,Progressive Corp/The,0.2006
+CB,Chubb Ltd,0.1997
+MCK,McKesson Corp,0.1986
+COF,Capital One Financial Corp,0.197
+GLW,Corning Inc,0.1882
+MO,Altria Group Inc,0.1867
+PANW,Palo Alto Networks Inc,0.1862
+ENB,Enbridge Inc,0.1857
+CME,CME Group Inc,0.1842
+BSX,Boston Scientific Corp,0.1818
+CMCSA,Comcast Corp,0.1793
+INTU,Intuit Inc,0.179
+NOW,ServiceNow Inc,0.1789
+SBUX,Starbucks Corp,0.1787
+ADBE,Adobe Inc,0.1758
+SO,Southern Co/The,0.172
+HWM,Howmet Aerospace Inc,0.1688
+TMUS,T-Mobile US Inc,0.1677
+APP,AppLovin Corp,0.1662
+BMO,Bank of Montreal,0.1661
+CEG,Constellation Energy Corp,0.1657
+TT,Trane Technologies PLC,0.1652
+DUK,Duke Energy Corp,0.1632
+CVS,CVS Health Corp,0.1605
+NOC,Northrop Grumman Corp,0.1575
+FCX,Freeport-McMoRan Inc,0.1561
+VRT,Vertiv Holdings Co,0.1555
+JCI,Johnson Controls International plc,0.1527
+EQIX,Equinix Inc,0.1527
+WDC,Western Digital Corp,0.1526
+CM,Canadian Imperial Bank of Commerce,0.1522
+BNS,Bank of Nova Scotia/The,0.1519
+ICE,Intercontinental Exchange Inc,0.1502
+BN,Brookfield Corp,0.1488
+MRSH,Marsh & McLennan Cos Inc,0.1478
+CRWD,Crowdstrike Holdings Inc,0.1475
+WMB,Williams Cos Inc/The,0.1459
+GD,General Dynamics Corp,0.1447
+AMT,American Tower Corp,0.1439
+CNQ,Canadian Natural Resources Ltd,0.1434
+WM,Waste Management Inc,0.1429
+MMM,3M Co,0.1414
+ADP,Automatic Data Processing Inc,0.1401
+STX,Seagate Technology Holdings PLC,0.1385
+ABX,Barrick Mining Corp,0.138
+HCA,HCA Healthcare Inc,0.1377
+USB,US Bancorp,0.1369
+UPS,United Parcel Service Inc,0.1365
+EMR,Emerson Electric Co,0.1363
+ITW,Illinois Tool Works Inc,0.1351
+BX,Blackstone Inc,0.1348
+PNC,PNC Financial Services Group Inc/The,0.1345
+SHW,Sherwin-Williams Co/The,0.1342
+BK,Bank of New York Mellon Corp/The,0.1333
+FDX,FedEx Corp,0.1331
+PWR,Quanta Services Inc,0.133
+MELI,MercadoLibre Inc,0.1328
+CDNS,Cadence Design Systems Inc,0.1319
+CRH,CRH PLC,0.1305
+CMI,Cummins Inc,0.1289
+CSX,CSX Corp,0.1286
+MSI,Motorola Solutions Inc,0.1285
+MDLZ,Mondelez International Inc,0.128
+CL,Colgate-Palmolive Co,0.1274
+ORLY,O'Reilly Automotive Inc,0.1269
+REGN,Regeneron Pharmaceuticals Inc,0.1268
+CP,Canadian Pacific Kansas City Ltd,0.1268
+SPOT,Spotify Technology SA,0.1266
+RCL,Royal Caribbean Cruises Ltd,0.1264
+SLB,SLB Ltd,0.1236
+ECL,Ecolab Inc,0.1234
+MAR,Marriott International Inc/MD,0.123
+SNPS,Synopsys Inc,0.1226
+CI,Cigna Group/The,0.1225
+WPM,Wheaton Precious Metals Corp,0.1187
+MCO,Moody's Corp,0.1187
+GM,General Motors Co,0.1178
+TDG,TransDigm Group Inc,0.1156
+NKE,NIKE Inc,0.1154
+AEP,American Electric Power Co Inc,0.1149
+NSC,Norfolk Southern Corp,0.1141
+HLT,Hilton Worldwide Holdings Inc,0.1137
+AON,Aon PLC,0.1131
+MRVL,Marvell Technology Inc,0.1129
+CTAS,Cintas Corp,0.1105
+SU,Suncor Energy Inc,0.1102
+TRV,Travelers Cos Inc/The,0.1098
+ELV,Elevance Health Inc,0.1095
+TEL,TE Connectivity PLC,0.1093
+COR,Cencora Inc,0.1089
+EOG,EOG Resources Inc,0.1089
+LHX,L3Harris Technologies Inc,0.1088
+TRP,TC Energy Corp,0.1067
+SPG,Simon Property Group Inc,0.1056
+ROST,Ross Stores Inc,0.1052
+WBD,Warner Bros Discovery Inc,0.1049
+KMI,Kinder Morgan Inc,0.1039
+PCAR,PACCAR Inc,0.1039
+BKR,Baker Hughes Co,0.1035
+TFC,Truist Financial Corp,0.1017
+DASH,DoorDash Inc,0.1012
+SRE,Sempra,0.1009
+AZO,AutoZone Inc,0.1008
+CNR,Canadian National Railway Co,0.1002
+PSX,Phillips 66,0.0999
+VLO,Valero Energy Corp,0.0995
+APD,Air Products and Chemicals Inc,0.0983
+O,Realty Income Corp,0.0981
+DLR,Digital Realty Trust Inc,0.0979
+MFC,Manulife Financial Corp,0.0971
+MPC,Marathon Petroleum Corp,0.0964
+MNST,Monster Beverage Corp,0.0951
+KKR,KKR & Co Inc,0.095
+VST,Vistra Corp,0.094
+ZTS,Zoetis Inc,0.0935
+AJG,Arthur J Gallagher & Co,0.0925
+ABNB,Airbnb Inc,0.0919
+NXPI,NXP Semiconductors NV,0.0916
+ALL,Allstate Corp/The,0.0905
+HOOD,Robinhood Markets Inc,0.0897
+SNOW,Snowflake Inc,0.0884
+F,Ford Motor Co,0.0884
+AME,AMETEK Inc,0.0881
+CTVA,Corteva Inc,0.0876
+CAH,Cardinal Health Inc,0.0875
+National Bank of Canada,National Bank of Canada,0.0874
+AFL,Aflac Inc,0.0867
+D,Dominion Energy Inc,0.0866
+NET,Cloudflare Inc,0.0863
+FNV,Franco-Nevada Corp,0.0858
+URI,United Rentals Inc,0.0852
+FAST,Fastenal Co,0.0849
+KEYS,Keysight Technologies Inc,0.0846
+MPWR,Monolithic Power Systems Inc,0.0845
+ADSK,Autodesk Inc,0.0837
+IDXX,IDEXX Laboratories Inc,0.0836
+TGT,Target Corp,0.0831
+OKE,ONEOK Inc,0.0827
+CCO,Cameco Corp,0.0821
+CARR,Carrier Global Corp,0.0813
+BDX,Becton Dickinson & Co,0.0807
+EA,Electronic Arts Inc,0.0806
+FTNT,Fortinet Inc,0.0804
+LNG,Cheniere Energy Inc,0.0804
+NU,NU Holdings Ltd/Cayman Islands,0.0801
+TER,Teradyne Inc,0.0801
+TRGP,Targa Resources Corp,0.0801
+GWW,WW Grainger Inc,0.08
+EXC,Exelon Corp,0.08
+FERG,Ferguson Enterprises Inc,0.0797
+EW,Edwards Lifesciences Corp,0.0796
+XEL,Xcel Energy Inc,0.0789
+CMG,Chipotle Mexican Grill Inc,0.0783
+PSA,Public Storage,0.0775
+ETR,Entergy Corp,0.0765
+DELL,Dell Technologies Inc,0.0754
+YUM,Yum! Brands Inc,0.0753
+ATD,Alimentation Couche-Tard Inc,0.0749
+RSG,Republic Services Inc,0.0745
+ROK,Rockwell Automation Inc,0.0738
+CVNA,Carvana Co,0.0722
+AIG,American International Group Inc,0.0717
+WAB,Westinghouse Air Brake Technologies Corp,0.0716
+K,Kinross Gold Corp,0.0715
+FITB,Fifth Third Bancorp,0.0715
+WCN,Waste Connections Inc,0.0705
+CBRE,CBRE Group Inc,0.0702
+AMP,Ameriprise Financial Inc,0.0699
+SYY,Sysco Corp,0.0698
+APO,Apollo Global Management Inc,0.0689
+PEG,Public Service Enterprise Group Inc,0.0687
+RBLX,ROBLOX Corp,0.0681
+ALNY,Alnylam Pharmaceuticals Inc,0.0676
+DHI,DR Horton Inc,0.0674
+PCG,PG&E Corp,0.0669
+MSCI,MSCI Inc,0.0667
+GRMN,Garmin Ltd,0.0662
+KR,Kroger Co/The,0.0661
+VMC,Vulcan Materials Co,0.0659
+EBAY,eBay Inc,0.0656
+NUE,Nucor Corp,0.0649
+ED,Consolidated Edison Inc,0.0649
+MLM,Martin Marietta Materials Inc,0.0648
+AXON,Axon Enterprise Inc,0.0648
+VTR,Ventas Inc,0.0645
+MET,MetLife Inc,0.0642
+NDAQ,Nasdaq Inc,0.0637
+HIG,Hartford Financial Services Group Inc/The,0.0636
+PYPL,PayPal Holdings Inc,0.0632
+MCHP,Microchip Technology Inc,0.0631
+COIN,Coinbase Global Inc,0.0628
+KDP,Keurig Dr Pepper Inc,0.0627
+DOL,Dollarama Inc,0.0624
+CCI,Crown Castle Inc,0.0622
+GEHC,GE HealthCare Technologies Inc,0.0618
+TTWO,Take-Two Interactive Software Inc,0.0616
+EQT,EQT Corp,0.061
+WEC,WEC Energy Group Inc,0.0609
+FFH,Fairfax Financial Holdings Ltd,0.0606
+ODFL,Old Dominion Freight Line Inc,0.0605
+OXY,Occidental Petroleum Corp,0.0602
+ROP,Roper Technologies Inc,0.06
+RMD,ResMed Inc,0.0599
+IR,Ingersoll Rand Inc,0.0598
+KMB,Kimberly-Clark Corp,0.0595
+SLF,Sun Life Financial Inc,0.0592
+CSU,Constellation Software Inc/Canada,0.0588
+NTR,Nutrien Ltd,0.0587
+KVUE,Kenvue Inc,0.0585
+OTIS,Otis Worldwide Corp,0.0578
+STT,State Street Corp,0.0573
+ACGL,Arch Capital Group Ltd,0.0572
+DDOG,Datadog Inc,0.0559
+MSTR,Strategy Inc,0.0554
+IFC,Intact Financial Corp,0.0554
+A,Agilent Technologies Inc,0.0553
+PRU,Prudential Financial Inc,0.0551
+HSY,Hershey Co/The,0.055
+DG,Dollar General Corp,0.0549
+CCL,Carnival Corp,0.0544
+XYZ,Block Inc,0.0544
+HBAN,Huntington Bancshares Inc/OH,0.0542
+CPRT,Copart Inc,0.0539
+NRG,NRG Energy Inc,0.0538
+FISV,Fiserv Inc,0.0537
+MTB,M&T Bank Corp,0.0533
+FICO,Fair Isaac Corp,0.0529
+ADM,Archer-Daniels-Midland Co,0.0527
+FANG,Diamondback Energy Inc,0.0522
+IRM,Iron Mountain Inc,0.0511
+EXR,Extra Space Storage Inc,0.0509
+CLS,Celestica Inc,0.0508
+XYL,Xylem Inc/NY,0.0508
+TDY,Teledyne Technologies Inc,0.0505
+CBOE,Cboe Global Markets Inc,0.0502
+WAT,Waters Corp,0.0502
+CTSH,Cognizant Technology Solutions Corp,0.0497
+ULTA,Ulta Beauty Inc,0.0496
+CVE,Cenovus Energy Inc,0.0492
+DTE,DTE Energy Co,0.0491
+AEE,Ameren Corp,0.0489
+DOV,Dover Corp,0.0488
+TPL,Texas Pacific Land Corp,0.0484
+HAL,Halliburton Co,0.0483
+PAYX,Paychex Inc,0.0483
+IQV,IQVIA Holdings Inc,0.0482
+ATO,Atmos Energy Corp,0.0478
+WTW,Willis Towers Watson PLC,0.0466
+FTS,Fortis Inc/Canada,0.0466
+VICI,VICI Properties Inc,0.0466
+VRSK,Verisk Analytics Inc,0.0464
+WDAY,Workday Inc,0.0461
+PPL,PPL Corp,0.046
+DXCM,Dexcom Inc,0.0458
+EIX,Edison International,0.0455
+PAAS,Pan American Silver Corp,0.0455
+CNP,CenterPoint Energy Inc,0.0453
+ES,Eversource Energy,0.0453
+TECK/B,Teck Resources Ltd,0.0452
+HPE,Hewlett Packard Enterprise Co,0.045
+FE,FirstEnergy Corp,0.045
+MTD,Mettler-Toledo International Inc,0.0449
+BIIB,Biogen Inc,0.0447
+PPG,PPG Industries Inc,0.0442
+TSCO,Tractor Supply Co,0.0441
+HUBB,Hubbell Inc,0.0437
+RJF,Raymond James Financial Inc,0.0436
+OMC,Omnicom Group Inc,0.0436
+ON,ON Semiconductor Corp,0.0434
+POW,Power Corp of Canada,0.0433
+NTRS,Northern Trust Corp,0.043
+FIS,Fidelity National Information Services Inc,0.043
+EL,Estee Lauder Cos Inc/The,0.0429
+VEEV,Veeva Systems Inc,0.0429
+DVN,Devon Energy Corp,0.0427
+PHM,PulteGroup Inc,0.0427
+Q,Qnity Electronics Inc,0.0424
+AWK,American Water Works Co Inc,0.0424
+STLD,Steel Dynamics Inc,0.0422
+MDB,MongoDB Inc,0.0414
+L,Loblaw Cos Ltd,0.0413
+CFG,Citizens Financial Group Inc,0.0413
+MKL,Markel Group Inc,0.0413
+LYV,Live Nation Entertainment Inc,0.0411
+PPL,Pembina Pipeline Corp,0.0408
+EFX,Equifax Inc,0.0407
+EXPE,Expedia Group Inc,0.0404
+CINF,Cincinnati Financial Corp,0.0403
+CHD,Church & Dwight Co Inc,0.0403
+AVB,AvalonBay Communities Inc,0.0403
+DRI,Darden Restaurants Inc,0.04
+CPNG,Coupang Inc,0.0399
+SYF,Synchrony Financial,0.0398
+STE,STERIS PLC,0.0396
+RF,Regions Financial Corp,0.0393
+EXE,Expand Energy Corp,0.0392
+SW,Smurfit Westrock PLC,0.0392
+DLTR,Dollar Tree Inc,0.039
+WSM,Williams-Sonoma Inc,0.0389
+LH,Labcorp Holdings Inc,0.0386
+GIS,General Mills Inc,0.0386
+LPLA,LPL Financial Holdings Inc,0.0383
+EQR,Equity Residential,0.0383
+BAP,Credicorp Ltd,0.0381
+CMS,CMS Energy Corp,0.0378
+DGX,Quest Diagnostics Inc,0.0378
+VLTO,Veralto Corp,0.0371
+QSR,Restaurant Brands International Inc,0.0371
+FLEX,Flex Ltd,0.0371
+CTRA,Coterra Energy Inc,0.0369
+HUM,Humana Inc,0.0368
+IP,International Paper Co,0.0365
+LEN,Lennar Corp,0.0363
+AGI,Alamos Gold Inc,0.0361
+NI,NiSource Inc,0.0361
+STZ,Constellation Brands Inc,0.0359
+LDOS,Leidos Holdings Inc,0.0358
+AMCR,Amcor PLC,0.0356
+CPAY,Corpay Inc,0.0353
+CNC,Centene Corp,0.0352
+WSP,WSP Global Inc,0.0352
+LUN,Lundin Mining Corp,0.035
+DOW,Dow Inc,0.0347
+BR,Broadridge Financial Solutions Inc,0.0346
+SBAC,SBA Communications Corp,0.0345
+IFF,International Flavors & Fragrances Inc,0.0337
+ARES,Ares Management Corp,0.0337
+KHC,Kraft Heinz Co/The,0.0336
+DD,DuPont de Nemours Inc,0.0335
+WRB,W R Berkley Corp,0.0333
+PFG,Principal Financial Group Inc,0.0332
+BRO,Brown & Brown Inc,0.0331
+ILMN,Illumina Inc,0.033
+NVR,NVR Inc,0.0329
+PKG,Packaging Corp of America,0.0328
+TROW,T Rowe Price Group Inc,0.0327
+FM,First Quantum Minerals Ltd,0.0326
+FSLR,First Solar Inc,0.032
+PSTG,Pure Storage Inc,0.0319
+SNA,Snap-on Inc,0.0316
+ZM,Zoom Video Communications Inc,0.0315
+CHTR,Charter Communications Inc,0.0314
+KEY,KeyCorp,0.0313
+EXPD,Expeditors International of Washington Inc,0.0313
+ZBH,Zimmer Biomet Holdings Inc,0.0312
+BURL,Burlington Stores Inc,0.0308
+EVRG,Evergy Inc,0.0308
+FWONK,Liberty Media Corp-Liberty Formula One,0.0308
+LULU,Lululemon Athletica Inc,0.0307
+VRSN,VeriSign Inc,0.0304
+NTAP,NetApp Inc,0.0301
+FTV,Fortive Corp,0.03
+RBA,RB Global Inc,0.0299
+PTC,PTC Inc,0.0299
+CSGP,CoStar Group Inc,0.0298
+L,Loews Corp,0.0297
+LNT,Alliant Energy Corp,0.0297
+SCCO,Southern Copper Corp,0.0293
+BALL,Ball Corp,0.0291
+WST,West Pharmaceutical Services Inc,0.0291
+TSN,Tyson Foods Inc,0.0291
+MKC,McCormick & Co Inc/MD,0.0288
+RPRX,Royalty Pharma PLC,0.0288
+JBHT,JB Hunt Transport Services Inc,0.0286
+HPQ,HP Inc,0.0286
+BBD/B,Bombardier Inc,0.0286
+BAM,Brookfield Asset Management Ltd,0.0286
+HEI/A,HEICO Corp,0.0285
+WY,Weyerhaeuser Co,0.0284
+IMO,Imperial Oil Ltd,0.0284
+GPN,Global Payments Inc,0.0283
+LVS,Las Vegas Sands Corp,0.0278
+PODD,Insulet Corp,0.0276
+TOU,Tourmaline Oil Corp,0.0276
+TXT,Textron Inc,0.0276
+FCNCA,First Citizens BancShares Inc/NC,0.0275
+ROL,Rollins Inc,0.0274
+TWLO,Twilio Inc,0.0273
+DECK,Deckers Outdoor Corp,0.0273
+HOLX,Hologic Inc,0.027
+MG,Magna International Inc,0.0268
+SUI,Sun Communities Inc,0.0268
+FLUT,Flutter Entertainment PLC,0.0268
+COO,Cooper Cos Inc/The,0.0267
+SMCI,Super Micro Computer Inc,0.0266
+GPC,Genuine Parts Co,0.0265
+J,Jacobs Solutions Inc,0.0263
+ESS,Essex Property Trust Inc,0.0261
+INCY,Incyte Corp,0.026
+WPC,WP Carey Inc,0.0259
+PNR,Pentair PLC,0.0259
+INVH,Invitation Homes Inc,0.0259
+CDW,CDW Corp/DE,0.0258
+CF,CF Industries Holdings Inc,0.0257
+APTV,Aptiv Holdings Ltd,0.0256
+TRMB,Trimble Inc,0.0255
+IEX,IDEX Corp,0.0254
+SSNC,SS&C Technologies Holdings Inc,0.0252
+KIM,Kimco Realty Corp,0.0251
+EMA,Emera Inc,0.0251
+FFIV,F5 Inc,0.025
+MAA,Mid-America Apartment Communities Inc,0.0249
+CLX,Clorox Co/The,0.0247
+TRU,TransUnion,0.0245
+TYL,Tyler Technologies Inc,0.0243
+AVY,Avery Dennison Corp,0.0242
+MAS,Masco Corp,0.0238
+LYB,LyondellBasell Industries NV,0.0235
+ZS,Zscaler Inc,0.0235
+GIB/A,CGI Inc,0.023
+REG,Regency Centers Corp,0.0228
+EG,Everest Group Ltd,0.0223
+ALLE,Allegion plc,0.0222
+MRU,Metro Inc/CN,0.022
+HEI,HEICO Corp,0.0219
+H,Hydro One Ltd,0.0218
+FNF,Fidelity National Financial Inc,0.0218
+CG,Carlyle Group Inc/The,0.0218
+HUBS,HubSpot Inc,0.0216
+TRI,Thomson Reuters Corp,0.0212
+GWO,Great-West Lifeco Inc,0.0211
+ALGN,Align Technology Inc,0.0208
+CHKP,Check Point Software Technologies Ltd,0.0204
+DPZ,Domino's Pizza Inc,0.0201
+SOLS,Solstice Advanced Materials Inc,0.02
+TEAM,Atlassian Corp,0.0199
+UDR,UDR Inc,0.0197
+GIL,Gildan Activewear Inc,0.0197
+GEN,Gen Digital Inc,0.0197
+OKTA,Okta Inc,0.0195
+EQH,Equitable Holdings Inc,0.0194
+WCP,Whitecap Resources Inc,0.0193
+RIVN,Rivian Automotive Inc,0.0193
+BBY,Best Buy Co Inc,0.0192
+GFL,GFL Environmental Inc,0.0191
+JKHY,Jack Henry & Associates Inc,0.0188
+GDDY,GoDaddy Inc,0.0186
+IT,Gartner Inc,0.0186
+WN,George Weston Ltd,0.0184
+ATRL,AtkinsRealis Group Inc,0.0184
+FOXA,Fox Corp,0.0184
+BLDR,Builders FirstSource Inc,0.0182
+ZBRA,Zebra Technologies Corp,0.0181
+ARX,ARC Resources Ltd,0.0174
+DAL,Delta Air Lines Inc,0.0173
+CNH,CNH Industrial NV,0.0172
+TTD,Trade Desk Inc/The,0.0171
+STN,Stantec Inc,0.017
+IAG,iA Financial Corp Inc,0.0167
+BAX,Baxter International Inc,0.0167
+PINS,Pinterest Inc,0.016
+ALA,AltaGas Ltd,0.016
+EFN,Element Fleet Management Corp,0.0154
+CAE,CAE Inc,0.0152
+X,TMX Group Ltd,0.0152
+TFII,TFI International Inc,0.015
+ARE,Alexandria Real Estate Equities Inc,0.0148
+LUG,Lundin Gold Inc,0.0148
+NWSA,News Corp,0.0146
+DOCU,DocuSign Inc,0.0145
+IVN,Ivanhoe Mines Ltd,0.0143
+UAL,United Airlines Holdings Inc,0.014
+KEY,Keyera Corp,0.0138
+BRK/A,Berkshire Hathaway Inc,0.0137
+BCE,BCE Inc,0.0131
+BEN,Franklin Resources Inc,0.013
+FDS,FactSet Research Systems Inc,0.0129
+MOH,Molina Healthcare Inc,0.0126
+FOX,Fox Corp,0.0125
+SAP,Saputo Inc,0.0125
+HRL,Hormel Foods Corp,0.012
+Z,Zillow Group Inc,0.0111
+T,TELUS Corp,0.0111
+CTC/A,Canadian Tire Corp Ltd,0.011
+FSV,FirstService Corp,0.0104
+JBS,JBS NV,0.0102
+LUV,Southwest Airlines Co,0.0101
+OTEX,Open Text Corp,0.0097
+DSG,Descartes Systems Group Inc/The,0.009
+GFS,GLOBALFOUNDRIES Inc,0.0079
+VSNT,Versant Media Group Inc,0.0078
+BF/B,Brown-Forman Corp,0.0068
+NWS,News Corp,0.0056
+UI,Ubiquiti Inc,0.0053
+ZG,Zillow Group Inc,0.004
+FWONA,Liberty Media Corp-Liberty Formula One,0.003
+LEN/B,Lennar Corp,0.0028
+BF/A,Brown-Forman Corp,0.0021
+CNA,CNA Financial Corp,0.0017
+BBD/A,Bombardier Inc,0.0005
+2299955D,Constellation Software Inc/Canada,0.0

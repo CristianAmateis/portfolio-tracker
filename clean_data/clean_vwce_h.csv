@@ -1,0 +1,3825 @@
+Ticker,Nome,Percentuale
+NVDA,NVIDIA Corp,4.1278
+AAPL,Apple Inc,3.8318
+MSFT,Microsoft Corp,2.8991
+AMZN,Amazon.com Inc,2.0057
+GOOGL,Alphabet Inc,1.8065
+2330,Taiwan Semiconductor Manufacturing Co Ltd,1.5433
+AVGO,Broadcom Inc,1.4698
+GOOG,Alphabet Inc,1.4644
+META,Meta Platforms Inc,1.4096
+TSLA,Tesla Inc,1.1311
+LLY,Eli Lilly & Co,0.8393
+JPM,JPMorgan Chase & Co,0.7399
+BRK/B,Berkshire Hathaway Inc,0.7288
+005930,Samsung Electronics Co Ltd,0.7094
+XOM,Exxon Mobil Corp,0.6431
+JNJ,Johnson & Johnson,0.5937
+ASML,ASML Holding NV,0.5738
+WMT,Walmart Inc,0.5524
+V,Visa Inc,0.538
+MU,Micron Technology Inc,0.4601
+COST,Costco Wholesale Corp,0.4456
+MA,Mastercard Inc,0.4154
+700,Tencent Holdings Ltd,0.4112
+ABBV,AbbVie Inc,0.4102
+NFLX,Netflix Inc,0.4071
+000660,SK hynix Inc,0.3958
+PG,Procter & Gamble Co/The,0.3891
+HD,Home Depot Inc/The,0.378
+GE,General Electric Co,0.356
+CVX,Chevron Corp,0.3488
+CAT,Caterpillar Inc,0.3435
+ROG,Roche Holding AG,0.3297
+9988,Alibaba Group Holding Ltd,0.3246
+NOVN,Novartis AG,0.3233
+AMD,Advanced Micro Devices Inc,0.322
+HSBA,HSBC Holdings PLC,0.3206
+CSCO,Cisco Systems Inc,0.3151
+KO,Coca-Cola Co/The,0.3142
+AZN,AstraZeneca PLC,0.3122
+MRK,Merck & Co Inc,0.3114
+PLTR,Palantir Technologies Inc,0.2996
+AMAT,Applied Materials Inc,0.2961
+BAC,Bank of America Corp,0.2945
+LRCX,Lam Research Corp,0.2909
+PM,Philip Morris International Inc,0.2907
+NESN,Nestle SA,0.2752
+RTX,RTX Corp,0.2709
+UNH,UnitedHealth Group Inc,0.2667
+WFC,Wells Fargo & Co,0.2572
+7203,Toyota Motor Corp,0.257
+ORCL,Oracle Corp,0.245
+MCD,McDonald's Corp,0.2413
+SHEL,Shell PLC,0.2372
+GEV,GE Vernova Inc,0.2365
+LIN,Linde PLC,0.2351
+PEP,PepsiCo Inc,0.2319
+RY,Royal Bank of Canada,0.2307
+IBM,International Business Machines Corp,0.2239
+GS,Goldman Sachs Group Inc/The,0.2231
+SIE,Siemens AG,0.212
+VZ,Verizon Communications Inc,0.2092
+8306,Mitsubishi UFJ Financial Group Inc,0.2068
+AMGN,Amgen Inc,0.2068
+CBA,Commonwealth Bank of Australia,0.2061
+SAP,SAP SE,0.2056
+BHP,BHP Group Ltd,0.2021
+ABT,Abbott Laboratories,0.2021
+INTC,Intel Corp,0.1993
+KLAC,KLA Corp,0.1988
+TMO,Thermo Fisher Scientific Inc,0.1948
+TXN,Texas Instruments Inc,0.1938
+NEE,NextEra Energy Inc,0.1936
+T,AT&T Inc,0.1935
+DIS,Walt Disney Co/The,0.1917
+MS,Morgan Stanley,0.1913
+BRK/A,Berkshire Hathaway Inc,0.19
+SAN,Banco Santander SA,0.1863
+GILD,Gilead Sciences Inc,0.1835
+CRM,Salesforce Inc,0.1803
+TJX,TJX Cos Inc/The,0.1772
+APH,Amphenol Corp,0.1765
+ISRG,Intuitive Surgical Inc,0.1758
+SU,Schneider Electric SE,0.1753
+ADI,Analog Devices Inc,0.175
+C,Citigroup Inc,0.1728
+ALV,Allianz SE,0.1718
+BA,Boeing Co/The,0.1686
+TD,Toronto-Dominion Bank/The,0.1653
+AXP,American Express Co,0.1648
+MC,LVMH Moet Hennessy Louis Vuitton SE,0.1645
+SCHW,Charles Schwab Corp/The,0.1597
+BLK,BlackRock Funding Inc/DE,0.1588
+UNP,Union Pacific Corp,0.1587
+IBE,Iberdrola SA,0.1574
+PFE,Pfizer Inc,0.1558
+ULVR,Unilever PLC,0.1549
+HON,Honeywell International Inc,0.1529
+QCOM,QUALCOMM Inc,0.152
+DE,Deere & Co,0.1518
+RR/,Rolls-Royce Holdings PLC,0.1512
+UBER,Uber Technologies Inc,0.1503
+ETN,Eaton Corp PLC,0.1468
+6501,Hitachi Ltd,0.1465
+LOW,Lowe's Cos Inc,0.1464
+NEM,Newmont Corp,0.1462
+ENR,Siemens Energy AG,0.1454
+ABBN,ABB Ltd,0.145
+TTE,TotalEnergies SE,0.1449
+8316,Sumitomo Mitsui Financial Group Inc,0.1448
+SAF,Safran SA,0.1418
+COP,ConocoPhillips,0.1411
+WELL,Welltower Inc,0.1404
+LMT,Lockheed Martin Corp,0.1395
+6758,Sony Group Corp,0.1392
+DTE,Deutsche Telekom AG,0.1381
+ANET,Arista Networks Inc,0.1365
+BKNG,Booking Holdings Inc,0.1361
+SHOP,Shopify Inc,0.1351
+SPGI,S&P Global Inc,0.1344
+SYK,Stryker Corp,0.1328
+BATS,British American Tobacco PLC,0.1326
+DHR,Danaher Corp,0.1319
+BBVA,Banco Bilbao Vizcaya Argentaria SA,0.1312
+UBSG,UBS Group AG,0.1305
+PLD,Prologis Inc,0.1304
+AEM,Agnico Eagle Mines Ltd,0.1296
+ACN,Accenture PLC,0.1295
+UCG,UniCredit SpA,0.1287
+8035,Tokyo Electron Ltd,0.1278
+VRTX,Vertex Pharmaceuticals Inc,0.1271
+BMY,Bristol-Myers Squibb Co,0.1261
+AIR,Airbus SE,0.1259
+PGR,Progressive Corp/The,0.1256
+6857,Advantest Corp,0.1256
+PH,Parker-Hannifin Corp,0.1253
+MCK,McKesson Corp,0.124
+CB,Chubb Ltd,0.1235
+MDT,Medtronic PLC,0.1232
+COF,Capital One Financial Corp,0.1215
+NOVOB,Novo Nordisk A/S,0.1187
+GLW,Corning Inc,0.1172
+GSK,GSK PLC,0.1171
+MO,Altria Group Inc,0.1155
+1299,AIA Group Ltd,0.1154
+PANW,Palo Alto Networks Inc,0.115
+8058,Mitsubishi Corp,0.1145
+ENB,Enbridge Inc,0.1144
+CME,CME Group Inc,0.1141
+ADBE,Adobe Inc,0.1122
+BSX,Boston Scientific Corp,0.1115
+CMCSA,Comcast Corp,0.1114
+BNP,BNP Paribas SA,0.1109
+8411,Mizuho Financial Group Inc,0.1109
+NOW,ServiceNow Inc,0.1109
+INTU,Intuit Inc,0.1107
+SBUX,Starbucks Corp,0.1107
+HDFCB,HDFC Bank Ltd,0.1083
+CFR,Cie Financiere Richemont SA,0.1068
+ISP,Intesa Sanpaolo SpA,0.1064
+NAB,National Australia Bank Ltd,0.1059
+SO,Southern Co/The,0.1059
+ZURN,Zurich Insurance Group AG,0.1055
+HWM,Howmet Aerospace Inc,0.105
+WBC,Westpac Banking Corp,0.1033
+SAN,Sanofi SA,0.1033
+TMUS,T-Mobile US Inc,0.1029
+CEG,Constellation Energy Corp,0.1026
+APP,AppLovin Corp,0.1025
+7011,Mitsubishi Heavy Industries Ltd,0.1023
+RIO,Rio Tinto PLC,0.1023
+TT,Trane Technologies PLC,0.1023
+RELIANCE,Reliance Industries Ltd,0.1021
+9984,SoftBank Group Corp,0.102
+BMO,Bank of Montreal,0.1014
+DUK,Duke Energy Corp,0.1002
+BP/,BP PLC,0.0994
+CVS,CVS Health Corp,0.0987
+VRT,Vertiv Holdings Co,0.0985
+NOC,Northrop Grumman Corp,0.0977
+FCX,Freeport-McMoRan Inc,0.0973
+JCI,Johnson Controls International plc,0.0952
+EQIX,Equinix Inc,0.0945
+2317,Hon Hai Precision Industry Co Ltd,0.094
+WDC,Western Digital Corp,0.0939
+CM,Canadian Imperial Bank of Commerce,0.0937
+8001,ITOCHU Corp,0.0928
+8031,Mitsui & Co Ltd,0.0925
+MRSH,Marsh & McLennan Cos Inc,0.0923
+2454,MediaTek Inc,0.0922
+939,China Construction Bank Corp,0.0918
+BNS,Bank of Nova Scotia/The,0.0917
+BN,Brookfield Corp,0.0916
+ICE,Intercontinental Exchange Inc,0.0916
+CRWD,Crowdstrike Holdings Inc,0.0913
+ENEL,Enel SpA,0.0913
+WMB,Williams Cos Inc/The,0.0902
+NG/,National Grid PLC,0.0899
+AMT,American Tower Corp,0.0893
+ABX,Barrick Mining Corp,0.0892
+GD,General Dynamics Corp,0.089
+RHM,Rheinmetall AG,0.0885
+WM,Waste Management Inc,0.0884
+CNQ,Canadian Natural Resources Ltd,0.0882
+DBS,DBS Group Holdings Ltd,0.088
+STX,Seagate Technology Holdings PLC,0.088
+MMM,3M Co,0.0872
+HCA,HCA Healthcare Inc,0.0866
+ADP,Automatic Data Processing Inc,0.0861
+BA/,BAE Systems PLC,0.0853
+INGA,ING Groep NV,0.0852
+2308,Delta Electronics Inc,0.0851
+MUV2,Muenchener Rueckversicherungs-Gesellschaft AG in Muenchen,0.0844
+EMR,Emerson Electric Co,0.0844
+UPS,United Parcel Service Inc,0.0842
+ANZ,ANZ Group Holdings Ltd,0.0837
+BARC,Barclays PLC,0.0831
+BX,Blackstone Inc,0.0829
+PWR,Quanta Services Inc,0.0829
+USB,US Bancorp,0.0828
+CRH,CRH PLC,0.0824
+MELI,MercadoLibre Inc,0.0822
+FDX,FedEx Corp,0.0821
+PNC,PNC Financial Services Group Inc/The,0.0818
+CDNS,Cadence Design Systems Inc,0.0818
+ITW,Illinois Tool Works Inc,0.0817
+BK,Bank of New York Mellon Corp/The,0.0815
+DG,Vinci SA,0.0814
+SHW,Sherwin-Williams Co/The,0.0814
+MDLZ,Mondelez International Inc,0.0812
+LLOY,Lloyds Banking Group PLC,0.081
+RMS,Hermes International SCA,0.081
+CL,Colgate-Palmolive Co,0.0808
+MSI,Motorola Solutions Inc,0.0803
+CS,AXA SA,0.0802
+GLEN,Glencore PLC,0.0799
+SLB,SLB Ltd,0.0798
+CMI,Cummins Inc,0.0797
+CSX,CSX Corp,0.0797
+ICICIBC,ICICI Bank Ltd,0.0795
+ORLY,O'Reilly Automotive Inc,0.0791
+REGN,Regeneron Pharmaceuticals Inc,0.079
+005935,Samsung Electronics Co Ltd,0.0789
+CP,Canadian Pacific Kansas City Ltd,0.0787
+SPOT,Spotify Technology SA,0.0787
+RCL,Royal Caribbean Cruises Ltd,0.0784
+1810,Xiaomi Corp,0.0776
+PDD,PDD Holdings Inc,0.0775
+ECL,Ecolab Inc,0.0767
+MAR,Marriott International Inc/MD,0.0764
+6861,Keyence Corp,0.0763
+SNPS,Synopsys Inc,0.0763
+8766,Tokio Marine Holdings Inc,0.0762
+6503,Mitsubishi Electric Corp,0.0762
+CI,Cigna Group/The,0.0761
+ABI,Anheuser-Busch InBev SA/NV,0.0758
+EL,EssilorLuxottica SA,0.0757
+9983,Fast Retailing Co Ltd,0.0756
+WPM,Wheaton Precious Metals Corp,0.0747
+4063,Shin-Etsu Chemical Co Ltd,0.0735
+ITX,Industria de Diseno Textil SA,0.0735
+GM,General Motors Co,0.0723
+NKE,NIKE Inc,0.0718
+MCO,Moody's Corp,0.0718
+HLT,Hilton Worldwide Holdings Inc,0.0715
+AEP,American Electric Power Co Inc,0.0713
+EOG,EOG Resources Inc,0.0711
+IFX,Infineon Technologies AG,0.0707
+MRVL,Marvell Technology Inc,0.0706
+TDG,TransDigm Group Inc,0.0705
+NSC,Norfolk Southern Corp,0.0697
+AON,Aon PLC,0.0696
+TEL,TE Connectivity PLC,0.0692
+SU,Suncor Energy Inc,0.0688
+LHX,L3Harris Technologies Inc,0.0687
+CTAS,Cintas Corp,0.0678
+NWG,NatWest Group PLC,0.0669
+COR,Cencora Inc,0.0666
+TRV,Travelers Cos Inc/The,0.0664
+1398,Industrial & Commercial Bank of China Ltd,0.0663
+ROST,Ross Stores Inc,0.0653
+ELV,Elevance Health Inc,0.0651
+SPG,Simon Property Group Inc,0.065
+PCAR,PACCAR Inc,0.0649
+TRP,TC Energy Corp,0.0648
+WBD,Warner Bros Discovery Inc,0.0642
+KMI,Kinder Morgan Inc,0.064
+388,Hong Kong Exchanges & Clearing Ltd,0.064
+WES,Wesfarmers Ltd,0.0637
+CNR,Canadian National Railway Co,0.0636
+BKR,Baker Hughes Co,0.0635
+PRX,Prosus NV,0.0632
+005380,Hyundai Motor Co,0.0631
+DASH,DoorDash Inc,0.0631
+DBK,Deutsche Bank AG,0.0627
+DLR,Digital Realty Trust Inc,0.0626
+REL,RELX PLC,0.062
+ANG,Anglogold Ashanti Plc,0.062
+TFC,Truist Financial Corp,0.0618
+APD,Air Products and Chemicals Inc,0.0617
+GLE,Societe Generale SA,0.0617
+SRE,Sempra,0.0615
+MFC,Manulife Financial Corp,0.0613
+VLO,Valero Energy Corp,0.0609
+AZO,AutoZone Inc,0.0608
+PSX,Phillips 66,0.0608
+O,Realty Income Corp,0.0606
+VST,Vistra Corp,0.0603
+VALE3,Vale SA,0.0602
+MPC,Marathon Petroleum Corp,0.0598
+NDA,Nordea Bank Abp,0.0592
+LSEG,London Stock Exchange Group PLC,0.0589
+MNST,Monster Beverage Corp,0.0589
+KKR,KKR & Co Inc,0.0589
+6098,Recruit Holdings Co Ltd,0.0587
+4502,Takeda Pharmaceutical Co Ltd,0.0587
+7741,Hoya Corp,0.0587
+7974,Nintendo Co Ltd,0.0576
+AJG,Arthur J Gallagher & Co,0.0574
+ABNB,Airbnb Inc,0.0573
+NXPI,NXP Semiconductors NV,0.0573
+3690,Meituan,0.0572
+ZTS,Zoetis Inc,0.0571
+RKT,Reckitt Benckiser Group PLC,0.0569
+8002,Marubeni Corp,0.0564
+ALL,Allstate Corp/The,0.0559
+HOOD,Robinhood Markets Inc,0.0558
+OCBC,Oversea-Chinese Banking Corp Ltd,0.0557
+2318,Ping An Insurance Group Co of China Ltd,0.0556
+DHL,Deutsche Post AG,0.0554
+VOLVB,Volvo AB,0.0554
+SNOW,Snowflake Inc,0.0554
+NET,Cloudflare Inc,0.0553
+MPWR,Monolithic Power Systems Inc,0.055
+F,Ford Motor Co,0.0548
+KEYS,Keysight Technologies Inc,0.0544
+CAH,Cardinal Health Inc,0.0543
+CTVA,Corteva Inc,0.0542
+National Bank of Canada,National Bank of Canada,0.0542
+AME,AMETEK Inc,0.0541
+BN,Danone SA,0.0538
+AFL,Aflac Inc,0.0535
+FAST,Fastenal Co,0.0532
+D,Dominion Energy Inc,0.0531
+MBG,Mercedes-Benz Group AG,0.0529
+FNV,Franco-Nevada Corp,0.0524
+FTNT,Fortinet Inc,0.0522
+URI,United Rentals Inc,0.0522
+BAS,BASF SE,0.052
+CSL,CSL Ltd,0.0519
+SREN,Swiss Re AG,0.0519
+AAL,Anglo American PLC,0.0517
+MQG,Macquarie Group Ltd,0.0514
+CARR,Carrier Global Corp,0.0514
+ADSK,Autodesk Inc,0.0512
+RJHI,Al Rajhi Bank,0.051
+TER,Teradyne Inc,0.051
+DGE,Diageo PLC,0.0508
+INFO,Infosys Ltd,0.0508
+INVEB,Investor AB,0.0508
+CCO,Cameco Corp,0.0507
+TGT,Target Corp,0.0507
+GFI,Gold Fields Ltd,0.0507
+OKE,ONEOK Inc,0.0507
+IDXX,IDEXX Laboratories Inc,0.0506
+EXC,Exelon Corp,0.0505
+GWW,WW Grainger Inc,0.0505
+TRGP,Targa Resources Corp,0.0504
+DB1,Deutsche Boerse AG,0.0504
+BDX,Becton Dickinson & Co,0.0502
+EOAN,E.ON SE,0.0502
+LNG,Cheniere Energy Inc,0.0501
+ITUB4,Itau Unibanco Holding SA,0.05
+NU,NU Holdings Ltd/Cayman Islands,0.0499
+CPG,Compass Group PLC,0.0498
+EA,Electronic Arts Inc,0.0498
+5802,Sumitomo Electric Industries Ltd,0.0498
+BAYN,Bayer AG,0.0497
+XEL,Xcel Energy Inc,0.0496
+DSV,DSV A/S,0.0491
+EW,Edwards Lifesciences Corp,0.0489
+ATD,Alimentation Couche-Tard Inc,0.0488
+LONN,Lonza Group AG,0.0487
+FERG,Ferguson Enterprises Inc,0.0486
+CMG,Chipotle Mexican Grill Inc,0.0483
+ETR,Entergy Corp,0.0483
+ARGX,Argenx SE,0.0477
+HLN,Haleon PLC,0.0474
+PSA,Public Storage,0.0473
+LR,Legrand SA,0.0469
+YUM,Yum! Brands Inc,0.0469
+SGO,Cie de Saint-Gobain SA,0.0468
+9433,KDDI Corp,0.046
+ROK,Rockwell Automation Inc,0.046
+STAN,Standard Chartered PLC,0.0458
+DELL,Dell Technologies Inc,0.0456
+RSG,Republic Services Inc,0.0456
+WAB,Westinghouse Air Brake Technologies Corp,0.0453
+5803,Fujikura Ltd,0.0453
+K,Kinross Gold Corp,0.045
+AIG,American International Group Inc,0.045
+ENI,Eni SpA,0.045
+HOLN,Holcim AG,0.045
+ORA,Orange SA,0.0449
+BHARTIPP,Bharti Airtel Ltd,0.0447
+CABK,CaixaBank SA,0.0447
+SAND,Sandvik AB,0.0445
+CVNA,Carvana Co,0.0441
+RWE,RWE AG,0.0441
+3988,Bank of China Ltd,0.0441
+FITB,Fifth Third Bancorp,0.044
+AMP,Ameriprise Financial Inc,0.0437
+3711,ASE Technology Holding Co Ltd,0.0436
+AD,Koninklijke Ahold Delhaize NV,0.0435
+6981,Murata Manufacturing Co Ltd,0.0434
+SYY,Sysco Corp,0.0434
+9999,NetEase Inc,0.0434
+1211,BYD Co Ltd,0.0433
+CBRE,CBRE Group Inc,0.0433
+6301,Komatsu Ltd,0.0433
+4519,Chugai Pharmaceutical Co Ltd,0.0432
+2914,Japan Tobacco Inc,0.0431
+III,3i Group PLC,0.0429
+DHI,DR Horton Inc,0.0428
+NPN,Naspers Ltd,0.0427
+8053,Sumitomo Corp,0.0427
+ATCOB,Atlas Copco AB,0.0427
+6954,FANUC Corp,0.0426
+RACE,Ferrari NV,0.0426
+WCN,Waste Connections Inc,0.0423
+RIO,Rio Tinto Ltd,0.0422
+SSE,SSE PLC,0.0422
+PEG,Public Service Enterprise Group Inc,0.042
+APO,Apollo Global Management Inc,0.042
+TSCO,Tesco PLC,0.0417
+RBLX,ROBLOX Corp,0.0415
+6146,Disco Corp,0.0415
+ALC,Alcon AG,0.0415
+EBAY,eBay Inc,0.0414
+KR,Kroger Co/The,0.0414
+ED,Consolidated Edison Inc,0.0413
+MSCI,MSCI Inc,0.0412
+GMEXICOB,Grupo Mexico SAB de CV,0.0411
+AIRB,Air Liquide SA,0.0411
+KDP,Keurig Dr Pepper Inc,0.0411
+ALNY,Alnylam Pharmaceuticals Inc,0.041
+AI,Air Liquide SA,0.0409
+GRMN,Garmin Ltd,0.0408
+PCG,PG&E Corp,0.0407
+G,Generali,0.0403
+STT,State Street Corp,0.0402
+VMC,Vulcan Materials Co,0.0401
+GMG,Goodman Group,0.0401
+INVEA,Investor AB,0.0401
+ATCOA,Atlas Copco AB,0.0401
+ASSAB,Assa Abloy AB,0.04
+MET,MetLife Inc,0.0399
+9434,SoftBank Corp,0.0396
+OR,L'Oreal SA,0.0396
+MLM,Martin Marietta Materials Inc,0.0395
+AXON,Axon Enterprise Inc,0.0393
+ASM,ASM International NV,0.0393
+NUE,Nucor Corp,0.0392
+7267,Honda Motor Co Ltd,0.0392
+8591,ORIX Corp,0.0391
+NDAQ,Nasdaq Inc,0.0391
+8725,MS&AD Insurance Group Holdings Inc,0.0391
+402340,SK Square Co Ltd,0.039
+PRU,Prudential PLC,0.0389
+MCHP,Microchip Technology Inc,0.0388
+VTR,Ventas Inc,0.0388
+EQT,EQT Corp,0.0388
+OXY,Occidental Petroleum Corp,0.0387
+TTWO,Take-Two Interactive Software Inc,0.0386
+ARAMCO,Saudi Arabian Oil Co,0.0383
+HIG,Hartford Financial Services Group Inc/The,0.0382
+COIN,Coinbase Global Inc,0.0381
+NOKIA,Nokia Oyj,0.0381
+L'Oreal SA,L'Oreal SA,0.038
+6702,Fujitsu Ltd,0.038
+PYPL,PayPal Holdings Inc,0.0379
+FFH,Fairfax Financial Holdings Ltd,0.0379
+ODFL,Old Dominion Freight Line Inc,0.0379
+CCI,Crown Castle Inc,0.0378
+GEHC,GE HealthCare Technologies Inc,0.0377
+105560,KB Financial Group Inc,0.0377
+DOL,Dollarama Inc,0.0377
+LUMI,Bank Leumi Le-Israel BM,0.0373
+WDS,Woodside Energy Group Ltd,0.0373
+WEC,WEC Energy Group Inc,0.0366
+FER,Ferrovial SE,0.0366
+SLF,Sun Life Financial Inc,0.0363
+6752,Panasonic Holdings Corp,0.0363
+SDZ,Sandoz Group AG,0.0363
+8802,Mitsubishi Estate Co Ltd,0.0362
+ROP,Roper Technologies Inc,0.0362
+NTR,Nutrien Ltd,0.0362
+8801,Mitsui Fudosan Co Ltd,0.036
+RMD,ResMed Inc,0.0359
+IR,Ingersoll Rand Inc,0.0358
+CSU,Constellation Software Inc/Canada,0.0358
+KMB,Kimberly-Clark Corp,0.0358
+UCB,UCB SA,0.0357
+8750,Dai-ichi Life Holdings Inc,0.0356
+KVUE,Kenvue Inc,0.0356
+4568,Daiichi Sankyo Co Ltd,0.0354
+CCL,Carnival Corp,0.0353
+TEVA,Teva Pharmaceutical Industries Ltd,0.0353
+8630,Sompo Holdings Inc,0.0352
+ACGL,Arch Capital Group Ltd,0.0352
+IMB,Imperial Brands PLC,0.0349
+PRU,Prudential Financial Inc,0.0349
+6701,NEC Corp,0.0348
+8267,Aeon Co Ltd,0.0345
+9888,Baidu Inc,0.0345
+PRY,Prysmian SpA,0.0345
+OTIS,Otis Worldwide Corp,0.0344
+IQV,IQVIA Holdings Inc,0.0344
+IFC,Intact Financial Corp,0.0343
+6367,Daikin Industries Ltd,0.0342
+000270,Kia Corp,0.0342
+POLI,Bank Hapoalim BM,0.0342
+MM,Mahindra & Mahindra Ltd,0.0341
+A,Agilent Technologies Inc,0.034
+DDOG,Datadog Inc,0.0339
+MTB,M&T Bank Corp,0.0339
+MSTR,Strategy Inc,0.0337
+AXSB,Axis Bank Ltd,0.0336
+FISV,Fiserv Inc,0.0335
+PETR4,Petroleo Brasileiro SA,0.0334
+HSY,Hershey Co/The,0.0333
+DG,Dollar General Corp,0.0332
+7182,Japan Post Bank Co Ltd,0.0332
+9618,JD.com Inc,0.0332
+HBAN,Huntington Bancshares Inc/OH,0.0331
+PETR3,Petroleo Brasileiro SA,0.0329
+ADM,Archer-Daniels-Midland Co,0.0328
+KFH,Kuwait Finance House KSCP,0.0327
+EXPN,Experian PLC,0.0326
+NRG,NRG Energy Inc,0.0326
+2891,CTBC Financial Holding Co Ltd,0.0325
+8015,Toyota Tsusho Corp,0.0325
+EBS,Erste Group Bank AG,0.0324
+034020,Doosan Enerbility Co Ltd,0.0324
+FICO,Fair Isaac Corp,0.0321
+LT,Larsen & Toubro Ltd,0.0321
+CPRT,Copart Inc,0.0321
+SNB,Saudi National Bank/The,0.032
+DANSKE,Danske Bank A/S,0.032
+GFNORTEO,Grupo Financiero Banorte SAB de CV,0.032
+AMRZ,Amrize Ltd,0.0319
+CTSH,Cognizant Technology Solutions Corp,0.0319
+9961,Trip.com Group Ltd,0.0319
+FANG,Diamondback Energy Inc,0.0318
+GALD,Galderma Group AG,0.0316
+MTD,Mettler-Toledo International Inc,0.0316
+KBC,KBC Group NV,0.0315
+UOB,United Overseas Bank Ltd,0.0313
+CLS,Celestica Inc,0.0312
+CBOE,Cboe Global Markets Inc,0.0312
+3382,Seven & i Holdings Co Ltd,0.0312
+4578,Otsuka Holdings Co Ltd,0.0311
+AEE,Ameren Corp,0.0311
+4503,Astellas Pharma Inc,0.0311
+FSR,FirstRand Ltd,0.0311
+PAYX,Paychex Inc,0.031
+IRM,Iron Mountain Inc,0.031
+ERICB,Telefonaktiebolaget LM Ericsson,0.031
+CVE,Cenovus Energy Inc,0.031
+WAT,Waters Corp,0.031
+SWEDA,Swedbank AB,0.0309
+EXR,Extra Space Storage Inc,0.0308
+TCL,Transurban Group,0.0308
+TDY,Teledyne Technologies Inc,0.0305
+BAF,Bajaj Finance Ltd,0.0305
+ADS,adidas AG,0.0305
+SIKA,Sika AG,0.0305
+ULTA,Ulta Beauty Inc,0.0304
+6723,Renesas Electronics Corp,0.0304
+XYL,Xylem Inc/NY,0.0304
+SUNB,Sunbelt Rentals Holdings Inc,0.0303
+HAL,Halliburton Co,0.0302
+ST,Singapore Telecommunications Ltd,0.0301
+DOV,Dover Corp,0.03
+GIVN,Givaudan SA,0.03
+VAL,Valterra Platinum Ltd,0.03
+2628,China Life Insurance Co Ltd,0.03
+ADYEN,Adyen NV,0.03
+XYZ,Block Inc,0.0298
+WOW,Woolworths Group Ltd,0.0298
+ATO,Atmos Energy Corp,0.0296
+SLHN,Swiss Life Holding AG,0.0296
+2899,Zijin Mining Group Co Ltd,0.0294
+055550,Shinhan Financial Group Co Ltd,0.0293
+PAAS,Pan American Silver Corp,0.0293
+6762,TDK Corp,0.0292
+TPL,Texas Pacific Land Corp,0.0292
+SYF,Synchrony Financial,0.0292
+2802,Ajinomoto Co Inc,0.0291
+PPL,PPL Corp,0.029
+CNP,CenterPoint Energy Inc,0.0289
+FE,FirstEnergy Corp,0.0288
+DTE,DTE Energy Co,0.0287
+TCS,Tata Consultancy Services Ltd,0.0287
+PHM,PulteGroup Inc,0.0287
+TECK/B,Teck Resources Ltd,0.0287
+SEBA,Skandinaviska Enskilda Banken AB,0.0286
+BMW,Bayerische Motoren Werke AG,0.0286
+HEXAB,Hexagon AB,0.0285
+PPG,PPG Industries Inc,0.0284
+NST,Northern Star Resources Ltd,0.0284
+5108,Bridgestone Corp,0.0284
+VOD,Vodafone Group PLC,0.0283
+RJF,Raymond James Financial Inc,0.0283
+VRSK,Verisk Analytics Inc,0.0282
+CBK,Commerzbank AG,0.0282
+WTW,Willis Towers Watson PLC,0.0281
+9432,NTT Inc,0.0281
+DXCM,Dexcom Inc,0.028
+WDAY,Workday Inc,0.028
+TSCO,Tractor Supply Co,0.0279
+HEI,Heidelberg Materials AG,0.0279
+ON,ON Semiconductor Corp,0.0279
+EMAAR,Emaar Properties PJSC,0.0278
+5020,ENEOS Holdings Inc,0.0277
+EIX,Edison International,0.0277
+MT,ArcelorMittal SA,0.0277
+LDO,Leonardo SpA,0.0277
+ES,Eversource Energy,0.0276
+HUBB,Hubbell Inc,0.0274
+VICI,VICI Properties Inc,0.0274
+DVN,Devon Energy Corp,0.0274
+AV/,Aviva PLC,0.0274
+FTS,Fortis Inc/Canada,0.0273
+HPE,Hewlett Packard Enterprise Co,0.0273
+STLD,Steel Dynamics Inc,0.0273
+ML,Cie Generale des Etablissements Michelin SCA,0.0273
+012450,Hanwha Aerospace Co Ltd,0.0273
+MAADEN,Saudi Arabian Mining Co,0.0272
+VIE,Veolia Environnement SA,0.0272
+GEBN,Geberit AG,0.0272
+7269,Suzuki Motor Corp,0.0271
+6902,Denso Corp,0.027
+AMS,Amadeus IT Group SA,0.027
+BIIB,Biogen Inc,0.027
+OTP,OTP Bank Nyrt,0.0269
+RF,Regions Financial Corp,0.0268
+6273,SMC Corp,0.0268
+PKO,Powszechna Kasa Oszczednosci Bank Polski SA,0.0268
+SBK,Standard Bank Group Ltd,0.0267
+669,Techtronic Industries Co Ltd,0.0267
+OMC,Omnicom Group Inc,0.0267
+LEN,Lennar Corp,0.0266
+CFG,Citizens Financial Group Inc,0.0266
+8308,Resona Holdings Inc,0.0265
+REP,Repsol SA,0.0265
+CHD,Church & Dwight Co Inc,0.0265
+POW,Power Corp of Canada,0.0264
+6971,Kyocera Corp,0.0263
+FIS,Fidelity National Information Services Inc,0.0263
+HO,Thales SA,0.0263
+068270,Celltrion Inc,0.0262
+VEEV,Veeva Systems Inc,0.0262
+NTRS,Northern Trust Corp,0.0261
+PHIA,Koninklijke Philips NV,0.0261
+DELTA/F,Delta Electronics Thailand PCL,0.0261
+8604,Nomura Holdings Inc,0.026
+EL,Estee Lauder Cos Inc/The,0.026
+Q,Qnity Electronics Inc,0.0258
+AWK,American Water Works Co Inc,0.0258
+SAABB,Saab AB,0.0258
+AVB,AvalonBay Communities Inc,0.0258
+EXE,Expand Energy Corp,0.0256
+CINF,Cincinnati Financial Corp,0.0255
+FAB,First Abu Dhabi Bank PJSC,0.0255
+VWS,Vestas Wind Systems A/S,0.0254
+L,Loblaw Cos Ltd,0.0254
+MDB,MongoDB Inc,0.0254
+4901,FUJIFILM Holdings Corp,0.0254
+035420,NAVER Corp,0.0253
+KMB,Kotak Mahindra Bank Ltd,0.0252
+DTG,Daimler Truck Holding AG,0.0252
+7751,Canon Inc,0.0251
+LYV,Live Nation Entertainment Inc,0.025
+8309,Sumitomo Mitsui Trust Group Inc,0.025
+2303,United Microelectronics Corp,0.025
+9020,East Japan Railway Co,0.0249
+9022,Central Japan Railway Co,0.0249
+STE,STERIS PLC,0.0248
+ENGI,Engie SA,0.0248
+EXPE,Expedia Group Inc,0.0247
+HEIA,Heineken NV,0.0246
+DLTR,Dollar Tree Inc,0.0246
+NI,NiSource Inc,0.0246
+HLMA,Halma PLC,0.0246
+PPL,Pembina Pipeline Corp,0.0246
+SAMPO,Sampo Oyj,0.0246
+NBK,National Bank of Kuwait SAKP,0.0245
+EFX,Equifax Inc,0.0244
+857,PetroChina Co Ltd,0.0243
+GIS,General Mills Inc,0.0243
+2382,Quanta Computer Inc,0.0243
+WSM,Williams-Sonoma Inc,0.0243
+1,CK Hutchison Holdings Ltd,0.0243
+MKL,Markel Group Inc,0.0242
+FRE,Fresenius SE & Co KGaA,0.0242
+CPNG,Coupang Inc,0.0241
+DNB,DNB Bank ASA,0.024
+CPI,Capitec Bank Holdings Ltd,0.024
+PGHN,Partners Group Holding AG,0.0239
+AGI,Alamos Gold Inc,0.0238
+7013,IHI Corp,0.0238
+DRI,Darden Restaurants Inc,0.0237
+DGX,Quest Diagnostics Inc,0.0237
+BOL,Boliden AB,0.0237
+2388,BOC Hong Kong Holdings Ltd,0.0237
+285A,Kioxia Holdings Corp,0.0236
+QNBK,Qatar National Bank QPSC,0.0236
+SW,Smurfit Westrock PLC,0.0236
+PKG,Packaging Corp of America,0.0234
+LH,Labcorp Holdings Inc,0.0234
+AENA,Aena SME SA,0.0233
+2345,Accton Technology Corp,0.0233
+VNA,Vonovia SE,0.0233
+KER,Kering SA,0.0233
+BBDC4,Banco Bradesco SA,0.0233
+KNEBV,Kone Oyj,0.0233
+2383,Elite Material Co Ltd,0.0233
+BAP,Credicorp Ltd,0.0232
+LPLA,LPL Financial Holdings Inc,0.0232
+SCMN,Swisscom AG,0.0232
+MTX,MTU Aero Engines AG,0.0232
+MAY,Malayan Banking Bhd,0.0231
+3968,China Merchants Bank Co Ltd,0.0231
+BXB,Brambles Ltd,0.023
+VOW3,Volkswagen AG,0.023
+EQR,Equity Residential,0.023
+CTRA,Coterra Energy Inc,0.023
+QBE,QBE Insurance Group Ltd,0.0229
+LUN,Lundin Mining Corp,0.0229
+2881,Fubon Financial Holding Co Ltd,0.0229
+8830,Sumitomo Realty & Development Co Ltd,0.0229
+16,Sun Hung Kai Properties Ltd,0.0228
+1024,Kuaishou Technology,0.0227
+FLEX,Flex Ltd,0.0227
+FMG,Fortescue Ltd,0.0226
+086790,Hana Financial Group Inc,0.0226
+EVN,Evolution Mining Ltd,0.0225
+AIBG,AIB Group PLC,0.0225
+LDOS,Leidos Holdings Inc,0.0225
+BBCA,Bank Central Asia Tbk PT,0.0225
+VLTO,Veralto Corp,0.0225
+WSP,WSP Global Inc,0.0224
+4452,Kao Corp,0.0223
+PFG,Principal Financial Group Inc,0.0223
+MSIL,Maruti Suzuki India Ltd,0.0223
+HUM,Humana Inc,0.0223
+6178,Japan Post Holdings Co Ltd,0.0222
+1925,Daiwa House Industry Co Ltd,0.0222
+ACS,ACS Actividades de Construccion y Servicios SA,0.0222
+HUVR,Hindustan Unilever Ltd,0.0222
+QSR,Restaurant Brands International Inc,0.0222
+IP,International Paper Co,0.0221
+STMPA,STMicroelectronics NV,0.0221
+Air Liquide SA,Air Liquide SA,0.022
+CNC,Centene Corp,0.0219
+CCEP,Coca-Cola Europacific Partners PLC,0.0219
+6326,Kubota Corp,0.0219
+BHARTI,Bharti Airtel Ltd,0.0218
+AMCR,Amcor PLC,0.0217
+EQNR,Equinor ASA,0.0217
+9992,Pop Mart International Group Ltd,0.0217
+005490,POSCO Holdings Inc,0.0217
+ZBH,Zimmer Biomet Holdings Inc,0.0216
+DD,DuPont de Nemours Inc,0.0216
+STZ,Constellation Brands Inc,0.0216
+STC,Saudi Telecom Co,0.0215
+DOW,Dow Inc,0.0215
+BRO,Brown & Brown Inc,0.0215
+CMS,CMS Energy Corp,0.0214
+FTV,Fortive Corp,0.0214
+7012,Kawasaki Heavy Industries Ltd,0.0214
+EAND,Emirates Telecommunications Group Co PJSC,0.0213
+NXT,Next PLC,0.0213
+BAMI,Banco BPM SpA,0.0212
+ACA,Credit Agricole SA,0.0212
+MTN,MTN Group Ltd,0.0211
+BR,Broadridge Financial Solutions Inc,0.0211
+AMXB,America Movil SAB de CV,0.0211
+2885,Yuanta Financial Holding Co Ltd,0.0211
+CPAY,Corpay Inc,0.0211
+2882,Cathay Financial Holding Co Ltd,0.021
+KHC,Kraft Heinz Co/The,0.021
+UMG,Universal Music Group NV,0.021
+CLNX,Cellnex Telecom SA,0.0209
+KPN,Koninklijke KPN NV,0.0209
+SBAC,SBA Communications Corp,0.0209
+1802,Obayashi Corp,0.0209
+WRB,W R Berkley Corp,0.0208
+012330,Hyundai Mobis Co Ltd,0.0208
+TRMB,Trimble Inc,0.0207
+IHG,InterContinental Hotels Group PLC,0.0207
+NTPC,NTPC Ltd,0.0206
+FM,First Quantum Minerals Ltd,0.0206
+WRT1V,Wartsila OYJ Abp,0.0206
+1288,Agricultural Bank of China Ltd,0.0205
+1088,China Shenhua Energy Co Ltd,0.0205
+9987,Yum China Holdings Inc,0.0205
+ILMN,Illumina Inc,0.0205
+BMPS,Banca Monte dei Paschi di Siena SpA,0.0204
+JBHT,JB Hunt Transport Services Inc,0.0204
+1812,Kajima Corp,0.0204
+TROW,T Rowe Price Group Inc,0.0204
+COL,Coles Group Ltd,0.0204
+CHTR,Charter Communications Inc,0.0204
+FEMSAUBD,Fomento Economico Mexicano SAB de CV,0.0204
+FWONK,Liberty Media Corp-Liberty Formula One,0.0203
+028260,Samsung C&T Corp,0.0203
+IMP,Impala Platinum Holdings Ltd,0.0203
+HBAN,Helvetia Baloise Holding AG,0.0203
+IFF,International Flavors & Fragrances Inc,0.0203
+6201,Toyota Industries Corp,0.0203
+5713,Sumitomo Metal Mining Co Ltd,0.0202
+KEY,KeyCorp,0.0202
+BIRG,Bank of Ireland Group PLC,0.0202
+SBIN,State Bank of India,0.0202
+ARES,Ares Management Corp,0.0201
+NN,NN Group NV,0.02
+SGSN,SGS SA,0.02
+BALL,Ball Corp,0.0199
+KEP,Keppel Ltd,0.0199
+NSISB,Novonesis (Novozymes) B,0.0198
+5401,Nippon Steel Corp,0.0198
+PUB,Publicis Groupe SA,0.0197
+TOU,Tourmaline Oil Corp,0.0197
+2887,TS Financial Holding Co Ltd,0.0197
+ABN,ABN AMRO Bank NV,0.0196
+1605,Inpex Corp,0.0196
+ESSITYB,Essity AB,0.0195
+ESLT,Elbit Systems Ltd,0.0195
+CAP,Capgemini SE,0.0195
+FSLR,First Solar Inc,0.0195
+PBK,Public Bank Bhd,0.0194
+INVH,Invitation Homes Inc,0.0194
+SUNP,Sun Pharmaceutical Industries Ltd,0.0194
+7936,Asics Corp,0.0194
+4661,Oriental Land Co Ltd/Japan,0.0193
+PSTG,Pure Storage Inc,0.0192
+Engie SA,Engie SA,0.0192
+LULU,Lululemon Athletica Inc,0.0192
+INF,Informa PLC,0.0191
+WST,West Pharmaceutical Services Inc,0.0191
+BPE,BPER Banca SPA,0.0191
+2884,E.Sun Financial Holding Co Ltd,0.0191
+ZM,Zoom Video Communications Inc,0.019
+BBD/B,Bombardier Inc,0.019
+3407,Asahi Kasei Corp,0.019
+RO,Roche Holding AG,0.019
+NTAP,NetApp Inc,0.019
+EXPD,Expeditors International of Washington Inc,0.0189
+HEI/A,HEICO Corp,0.0189
+1801,Innovent Biologics Inc,0.0189
+LISN,Chocoladefabriken Lindt & Spruengli AG,0.0189
+BURL,Burlington Stores Inc,0.0188
+VACN,VAT Group AG,0.0188
+2412,Chunghwa Telecom Co Ltd,0.0188
+4543,Terumo Corp,0.0187
+FCNCA,First Citizens BancShares Inc/NC,0.0187
+MRK,Merck KGaA,0.0187
+TATA,Tata Steel Ltd,0.0187
+TNB,Tenaga Nasional Bhd,0.0187
+STO,Santos Ltd,0.0186
+9735,Secom Co Ltd,0.0186
+EVRG,Evergy Inc,0.0186
+1801,Taisei Corp,0.0186
+SHBA,Svenska Handelsbanken AB,0.0186
+LNT,Alliant Energy Corp,0.0186
+009150,Samsung Electro-Mechanics Co Ltd,0.0186
+3037,Unimicron Technology Corp,0.0185
+HNR1,Hannover Rueck SE,0.0185
+NVR,NVR Inc,0.0184
+SNA,Snap-on Inc,0.0184
+PKN,ORLEN SA,0.0184
+ALL,Aristocrat Leisure Ltd,0.0184
+TTAN,Titan Co Ltd,0.0183
+9531,Tokyo Gas Co Ltd,0.0183
+RBA,RB Global Inc,0.0183
+GMAB,Genmab A/S,0.0183
+WKL,Wolters Kluwer NV,0.0183
+ANTO,Antofagasta PLC,0.0182
+6160,BeOne Medicines Ltd,0.0182
+L'Oreal SA,L'Oreal SA,0.0182
+SAB,Banco de Sabadell SA,0.018
+2,CLP Holdings Ltd,0.018
+LVS,Las Vegas Sands Corp,0.018
+CEMEXCPO,Cemex SAB de CV,0.018
+BHE,Bharat Electronics Ltd,0.018
+CSGP,CoStar Group Inc,0.018
+386,China Petroleum & Chemical Corp,0.0179
+9532,Osaka Gas Co Ltd,0.0179
+SUI,Sun Communities Inc,0.0178
+VRSN,VeriSign Inc,0.0178
+MKC,McCormick & Co Inc/MD,0.0178
+LGEN,Legal & General Group PLC,0.0177
+300750,Contemporary Amperex Technology Co Ltd,0.0177
+BESI,BE Semiconductor Industries NV,0.0177
+TEF,Telefonica SA,0.0177
+RI,Pernod Ricard SA,0.0176
+HPQ,HP Inc,0.0176
+PTC,PTC Inc,0.0176
+TSN,Tyson Foods Inc,0.0175
+SCCO,Southern Copper Corp,0.0175
+PNR,Pentair PLC,0.0175
+DECK,Deckers Outdoor Corp,0.0175
+RPRX,Royalty Pharma PLC,0.0174
+BAM,Brookfield Asset Management Ltd,0.0174
+EQT,EQT AB,0.0174
+3017,Asia Vital Components Co Ltd,0.0173
+WY,Weyerhaeuser Co,0.0173
+B3SA3,B3 SA - Brasil Bolsa Balcao,0.0173
+TRN,Terna - Rete Elettrica Nazionale,0.0173
+GPN,Global Payments Inc,0.0172
+MG,Magna International Inc,0.0172
+TWLO,Twilio Inc,0.0171
+HOLX,Hologic Inc,0.0171
+SSNC,SS&C Technologies Holdings Inc,0.017
+WALMEX*,Wal-Mart de Mexico SAB de CV,0.017
+2269,Wuxi Biologics Cayman Inc,0.017
+SBSP3,Cia de Saneamento Basico do Estado de Sao Paulo SABESP,0.017
+600519,Kweichow Moutai Co Ltd,0.017
+FLUT,Flutter Entertainment PLC,0.017
+2886,Mega Financial Holding Co Ltd,0.017
+CF,CF Industries Holdings Inc,0.0169
+006400,Samsung SDI Co Ltd,0.0169
+EPIB,Epiroc AB,0.0169
+BAER,Julius Baer Group Ltd,0.0169
+INCY,Incyte Corp,0.0169
+PODD,Insulet Corp,0.0168
+BT/A,BT Group PLC,0.0168
+SCHP,Schindler Holding AG,0.0168
+2502,Asahi Group Holdings Ltd,0.0168
+TXT,Textron Inc,0.0168
+6988,Nitto Denko Corp,0.0168
+6361,Ebara Corp,0.0167
+JM,Jardine Matheson Holdings Ltd,0.0167
+COO,Cooper Cos Inc/The,0.0167
+MAS,Masco Corp,0.0166
+J,Jacobs Solutions Inc,0.0166
+267260,HD Hyundai Electric Co Ltd,0.0166
+2503,Kirin Holdings Co Ltd,0.0165
+EPIA,Epiroc AB,0.0165
+STLAM,Stellantis NV,0.0165
+EMA,Emera Inc,0.0164
+316140,Woori Financial Group Inc,0.0164
+6383,Daifuku Co Ltd,0.0164
+4507,Shionogi & Co Ltd,0.0164
+UTCEM,UltraTech Cement Ltd,0.0164
+2328,PICC Property & Casualty Co Ltd,0.0164
+UPM,UPM-Kymmene Oyj,0.0164
+L,Loews Corp,0.0164
+SHFL,Shriram Finance Ltd,0.0163
+9503,Kansai Electric Power Co Inc/The,0.0163
+IMO,Imperial Oil Ltd,0.0163
+MRU,Metro Inc/CN,0.0162
+KOG,Kongsberg Gruppen ASA,0.0162
+EMIRATES,Emirates NBD Bank PJSC,0.0162
+CDW,CDW Corp/DE,0.0162
+SMCI,Super Micro Computer Inc,0.0161
+WPC,WP Carey Inc,0.016
+FFIV,F5 Inc,0.016
+ROL,Rollins Inc,0.016
+HCLT,HCL Technologies Ltd,0.016
+CIMB,CIMB Group Holdings Bhd,0.016
+HEN3,Henkel AG & Co KGaA,0.0159
+7832,Bandai Namco Holdings Inc,0.0159
+8697,Japan Exchange Group Inc,0.0158
+APTV,Aptiv Holdings Ltd,0.0158
+1928,Sekisui House Ltd,0.0157
+FPH,Fisher & Paykel Healthcare Corp Ltd,0.0157
+IEX,IDEX Corp,0.0157
+2360,Chroma ATE Inc,0.0156
+ESS,Essex Property Trust Inc,0.0155
+MAA,Mid-America Apartment Communities Inc,0.0155
+AVY,Avery Dennison Corp,0.0155
+SGRO,Segro PLC,0.0155
+ALLE,Allegion plc,0.0155
+KYGA,Kerry Group PLC,0.0154
+DSCT,Israel Discount Bank Ltd,0.0154
+7735,SCREEN Holdings Co Ltd,0.0154
+6594,NIDEC CORP,0.0154
+KSP,Kingspan Group PLC,0.0154
+KIM,Kimco Realty Corp,0.0153
+4188,Mitsubishi Chemical Group Corp,0.0153
+005387,Hyundai Motor Co,0.0153
+S32,South32 Ltd,0.0153
+5016,JX Advanced Metals Corp,0.0152
+6920,Lasertec Corp,0.0152
+QIBK,Qatar Islamic Bank QPSC,0.0152
+BBRI,Bank Rakyat Indonesia Persero Tbk PT,0.0152
+PTT/F,PTT PCL,0.0152
+1113,CK Asset Holdings Ltd,0.0152
+LOGN,Logitech International SA,0.0151
+CLX,Clorox Co/The,0.0151
+1303,Nan Ya Plastics Corp,0.0151
+EDP,EDP SA,0.0151
+RTO,Rentokil Initial PLC,0.015
+GPC,Genuine Parts Co,0.015
+9101,Nippon Yusen KK,0.0149
+ITSA4,Itausa SA,0.0149
+TRU,TransUnion,0.0148
+9502,Chubu Electric Power Co Inc,0.0148
+ORG,Origin Energy Ltd,0.0148
+LYB,LyondellBasell Industries NV,0.0147
+AXIA3,Axia Energia,0.0147
+CNA,Centrica PLC,0.0147
+MONC,Moncler SpA,0.0147
+TYL,Tyler Technologies Inc,0.0147
+LISP,Chocoladefabriken Lindt & Spruengli AG,0.0147
+8795,T&D Holdings Inc,0.0146
+SN/,Smith & Nephew PLC,0.0146
+DSY,Dassault Systemes SE,0.0146
+TLS,Telstra Group Ltd,0.0145
+2020,ANTA Sports Products Ltd,0.0145
+CARLB,Carlsberg AS,0.0144
+HNDL,Hindalco Industries Ltd,0.0143
+7532,Pan Pacific International Holdings Corp,0.0143
+ENX,Euronext NV,0.0143
+BMRI,Bank Mandiri Persero Tbk PT,0.0143
+EG,Everest Group Ltd,0.0142
+FGR,Eiffage SA,0.0142
+SRG,Snam SpA,0.0141
+URW,Unibail-Rodamco-Westfield,0.0141
+TSEM,Tower Semiconductor Ltd,0.0141
+823,Link REIT,0.0141
+IMI,IMI PLC,0.0141
+ZS,Zscaler Inc,0.0141
+G1A,GEA Group AG,0.014
+2880,Hua Nan Financial Holdings Co Ltd,0.014
+SABIC,Saudi Basic Industries Corp,0.0139
+JHX,James Hardie Industries PLC,0.0139
+8601,Daiwa Securities Group Inc,0.0139
+009540,HD Korea Shipbuilding & Offshore Engineering Co Ltd,0.0139
+GWO,Great-West Lifeco Inc,0.0139
+ABEV3,Ambev SA,0.0138
+FNF,Fidelity National Financial Inc,0.0138
+ALDAR,Aldar Properties PJSC,0.0138
+ALFA,Alfa Laval AB,0.0137
+2883,KGI Financial Holding Co Ltd,0.0137
+SHL,Siemens Healthineers AG,0.0137
+KBX,Knorr-Bremse AG,0.0137
+27,Galaxy Entertainment Group Ltd,0.0137
+8593,Mitsubishi HC Capital Inc,0.0137
+ALGN,Align Technology Inc,0.0137
+AC,Accor SA,0.0137
+BPAC11,Banco BTG Pactual SA,0.0136
+H,Hydro One Ltd,0.0136
+4062,Ibiden Co Ltd,0.0136
+WCP,Whitecap Resources Inc,0.0136
+207940,Samsung Biologics Co Ltd,0.0136
+2890,SinoPac Financial Holdings Co Ltd,0.0136
+DSFIR,DSM-Firmenich AG,0.0135
+GIB/A,CGI Inc,0.0135
+3231,Wistron Corp,0.0134
+1378,China Hongqiao Group Ltd,0.0134
+METSO,Metso Oyj,0.0134
+2892,First Financial Holding Co Ltd,0.0134
+ADVANC/F,Advanced Info Service PCL,0.0134
+FBK,FinecoBank Banca Fineco SpA,0.0133
+601899,Zijin Mining Group Co Ltd,0.0133
+086520,Ecopro Co Ltd,0.0133
+3,Hong Kong & China Gas Co Ltd,0.0133
+035720,Kakao Corp,0.0132
+DPZ,Domino's Pizza Inc,0.0132
+CCH,Coca-Cola HBC AG,0.0132
+PWGR,Power Grid Corp of India Ltd,0.0131
+CG,Carlyle Group Inc/The,0.0131
+HEI,HEICO Corp,0.0131
+ETE,National Bank of Greece SA,0.0131
+STMN,Straumann Holding AG,0.0131
+HUBS,HubSpot Inc,0.013
+6841,Yokogawa Electric Corp,0.013
+WEGE3,WEG SA,0.013
+SCG,Scentre Group,0.013
+4307,Nomura Research Institute Ltd,0.0129
+032830,Samsung Life Insurance Co Ltd,0.0128
+329180,HD Hyundai Heavy Industries Co Ltd,0.0128
+ICT,International Container Terminal Services Inc,0.0128
+010140,Samsung Heavy Industries Co Ltd,0.0128
+NWSA,News Corp,0.0128
+1216,Uni-President Enterprises Corp,0.0128
+175,Geely Automobile Holdings Ltd,0.0128
+DAL,Delta Air Lines Inc,0.0127
+LYC,Lynas Rare Earths Ltd,0.0127
+EUROB,Eurobank SA,0.0126
+AGS,Ageas SA/NV,0.0126
+EQH,Equitable Holdings Inc,0.0126
+BEI,Beiersdorf AG,0.0126
+2327,Yageo Corp,0.0126
+3402,Toray Industries Inc,0.0126
+REG,Regency Centers Corp,0.0126
+ALA,AltaGas Ltd,0.0126
+NVMI,Nova Ltd,0.0126
+9868,XPeng Inc,0.0126
+042660,Hanwha Ocean Co Ltd,0.0126
+ORI,Orica Ltd,0.0125
+ABG,Absa Group Ltd,0.0125
+ADCB,Abu Dhabi Commercial Bank PJSC,0.0125
+ETERNAL,Zomato Ltd,0.0125
+CPU,Computershare Ltd,0.0124
+WEIR,Weir Group PLC,0.0124
+Air Liquide SA,Air Liquide SA,0.0124
+CHKP,Check Point Software Technologies Ltd,0.0124
+SOLS,Solstice Advanced Materials Inc,0.0124
+7186,Yokohama Financial Group Inc,0.0124
+GRASIM,Grasim Industries Ltd,0.0124
+SMIN,Smiths Group PLC,0.0123
+ADSEZ,Adani Ports & Special Economic Zone Ltd,0.0123
+033780,KT&G Corp,0.0123
+KGH,KGHM Polska Miedz SA,0.0123
+5706,Mitsui Kinzoku Co Ltd,0.0123
+VOLVA,Volvo AB,0.0123
+2601,China Pacific Insurance Group Co Ltd,0.0122
+9104,Mitsui OSK Lines Ltd,0.0122
+UDR,UDR Inc,0.0122
+051910,LG Chem Ltd,0.0122
+1109,China Resources Land Ltd,0.0122
+6504,Fuji Electric Co Ltd,0.0122
+6669,Wiwynn Corp,0.0121
+TRI,Thomson Reuters Corp,0.0121
+8473,SBI Holdings Inc,0.0121
+373220,LG Energy Solution Ltd,0.0121
+2344,Winbond Electronics Corp,0.0121
+GDDY,GoDaddy Inc,0.0121
+TEAM,Atlassian Corp,0.0121
+BVI,Bureau Veritas SA,0.0121
+FORTUM,Fortum Oyj,0.0121
+GEN,Gen Digital Inc,0.0121
+EMBJ3,Embraer SA,0.0121
+064350,Hyundai Rotem Co Ltd,0.0121
+PSPN,PSP Swiss Property AG,0.012
+SOON,Sonova Holding AG,0.012
+RIVN,Rivian Automotive Inc,0.012
+6,Power Assets Holdings Ltd,0.012
+VEDL,Vedanta Ltd,0.012
+QIA,QIAGEN NV,0.012
+1803,Shimizu Corp,0.012
+ALQ,ALS Ltd,0.012
+4004,Resonac Holdings Corp,0.0119
+PHOE,Phoenix Financial Ltd,0.0119
+HAR,Harmony Gold Mining Co Ltd,0.0119
+BBY,Best Buy Co Inc,0.0118
+7270,Subaru Corp,0.0118
+AGN,Aegon Ltd,0.0118
+OKTA,Okta Inc,0.0118
+SPSN,Swiss Prime Site AG,0.0117
+ORSTED,Orsted AS,0.0117
+JSTL,JSW Steel Ltd,0.0117
+7202,Isuzu Motors Ltd,0.0117
+JKHY,Jack Henry & Associates Inc,0.0117
+1179,H World Group Ltd,0.0117
+HEIO,Heineken Holding NV,0.0116
+SY1,Symrise AG,0.0116
+APNT,Asian Paints Ltd,0.0116
+ZBRA,Zebra Technologies Corp,0.0116
+KNIN,Kuehne + Nagel International AG,0.0115
+IAG,Insurance Australia Group Ltd,0.0115
+066570,LG Electronics Inc,0.0115
+SSW,Sibanye Stillwater Ltd,0.0115
+CA,Carrefour SA,0.0115
+ELE,Endesa SA,0.0115
+9021,West Japan Railway Co,0.0115
+BEZ,Beazley PLC,0.0115
+AKZA,Akzo Nobel NV,0.0115
+TEL2B,Tele2 AB,0.0115
+SGE,Sage Group PLC/The,0.0114
+COLOB,Coloplast A/S,0.0114
+034730,SK Inc,0.0114
+IAG,International Consolidated Airlines Group SA,0.0114
+EDV,Endeavour Mining PLC,0.0114
+9766,Konami Group Corp,0.0114
+4523,Eisai Co Ltd,0.0113
+196170,Alteogen Inc,0.0113
+9633,Nongfu Spring Co Ltd,0.0113
+288,WH Group Ltd,0.0113
+7453,Ryohin Keikaku Co Ltd,0.0113
+2015,Li Auto Inc,0.0113
+IT,Gartner Inc,0.0112
+BLDR,Builders FirstSource Inc,0.0112
+PLS,PLS Group Ltd,0.0112
+BG,BAWAG Group AG,0.0112
+ONGC,Oil & Natural Gas Corp Ltd,0.0112
+TMCV,Tata Motors Ltd /new,0.0111
+ATRL,AtkinsRealis Group Inc,0.0111
+EN,Bouygues SA,0.0111
+GIL,Gildan Activewear Inc,0.0111
+1093,CSPC Pharmaceutical Group Ltd,0.0111
+PEO,Bank Polska Kasa Opieki SA,0.0111
+DPLM,Diploma PLC,0.011
+CICT,CapitaLand Integrated Commercial Trust,0.011
+TEL,Telenor ASA,0.011
+042700,Hanmi Semiconductor Co Ltd,0.011
+EQTL3,Equatorial SA,0.011
+5801,Furukawa Electric Co Ltd,0.0109
+SLM,Sanlam Ltd,0.0109
+7259,Aisin Corp,0.0109
+ORK,Orkla ASA,0.0108
+8331,Chiba Bank Ltd/The,0.0108
+MOWI,Mowi ASA,0.0107
+TFII,TFI International Inc,0.0107
+9005,Tokyu Corp,0.0107
+MNG,M&G PLC,0.0107
+298040,Hyosung Heavy Industries Corp,0.0107
+ARX,ARC Resources Ltd,0.0107
+SGX,Singapore Exchange Ltd,0.0107
+PE&OLES*,Industrias Penoles SAB de CV,0.0107
+FRES,Fresnillo PLC,0.0106
+BAX,Baxter International Inc,0.0106
+2057,ZTO Express Cayman Inc,0.0106
+MAERSKB,AP Moller - Maersk A/S,0.0106
+UU/,United Utilities Group PLC,0.0105
+NHY,Norsk Hydro ASA,0.0105
+ADIB,Abu Dhabi Islamic Bank PJSC,0.0105
+SUN,Suncorp Group Ltd,0.0105
+TPEIR,Piraeus Bank SA,0.0104
+FOX,Fox Corp,0.0104
+6586,Makita Corp,0.0104
+7733,Olympus Corp,0.0104
+L'Oreal SA,L'Oreal SA,0.0104
+2301,Lite-On Technology Corp,0.0104
+GFL,GFL Environmental Inc,0.0104
+STN,Stantec Inc,0.0104
+MKS,Marks & Spencer Group PLC,0.0103
+TEN,Tenaris SA,0.0103
+STE,Singapore Technologies Engineering Ltd,0.0103
+TTD,Trade Desk Inc/The,0.0103
+000810,Samsung Fire & Marine Insurance Co Ltd,0.0103
+SKFB,SKF AB,0.0103
+2449,King Yuan Electronics Co Ltd,0.0103
+MRO,Melrose Industries PLC,0.0103
+BKT,Bankinter SA,0.0103
+INDIGO,InterGlobe Aviation Ltd,0.0103
+NESTE,Neste Oyj,0.0102
+EIM,Eicher Motors Ltd,0.0102
+83,Sino Land Co Ltd,0.0102
+6479,MINEBEA MITSUMI Inc,0.0102
+FOXA,Fox Corp,0.0102
+BEKE,KE Holdings Inc,0.0102
+ITC,ITC Ltd,0.0102
+ALINMA,Alinma Bank,0.0102
+SQM/B,Sociedad Quimica y Minera de Chile SA,0.0102
+3993,CMOC Group Ltd,0.0101
+ALO,Alstom SA,0.0101
+4684,Obic Co Ltd,0.0101
+TECHM,Tech Mahindra Ltd,0.0101
+TEMN,Temenos AG,0.0101
+3003,Hulic Co Ltd,0.0101
+RIBL,Riyad Bank,0.0101
+GBLB,Groupe Bruxelles Lambert NV,0.0101
+BVT,Bidvest Group Ltd,0.0101
+AKRBP,Aker BP ASA,0.0101
+OMV,OMV AG,0.01
+4204,Sekisui Chemical Co Ltd,0.01
+WN,George Weston Ltd,0.01
+ACWA,ACWA Power Co,0.01
+ITRK,Intertek Group PLC,0.01
+GALP,Galp Energia SGPS SA,0.01
+4911,Shiseido Co Ltd,0.01
+PST,Poste Italiane SpA,0.01
+015760,Korea Electric Power Corp,0.0099
+TIT,Telecom Italia SpA/Milano,0.0099
+047810,Korea Aerospace Industries Ltd,0.0099
+5831,Shizuoka Financial Group Inc,0.0099
+CHILE,Banco de Chile,0.0099
+COAL,Coal India Ltd,0.0098
+992,Lenovo Group Ltd,0.0098
+STJ,St James's Place PLC,0.0098
+267,CITIC Ltd,0.0098
+NEST,Nestle India Ltd,0.0098
+ACKB,Ackermans & van Haaren NV,0.0098
+TELIA,Telia Co AB,0.0098
+UNI,Unipol Gruppo SpA,0.0098
+CPALL/F,CP ALL PCL,0.0098
+LUG,Lundin Gold Inc,0.0097
+PINS,Pinterest Inc,0.0097
+XRO,Xero Ltd,0.0097
+APHS,Apollo Hospitals Enterprise Ltd,0.0097
+GAPB,Grupo Aeroportuario del Pacifico SAB de CV,0.0097
+IVN,Ivanhoe Mines Ltd,0.0097
+JIOFIN,Jio Financial Services Ltd,0.0097
+2357,Asustek Computer Inc,0.0097
+AC*,Arca Continental SAB de CV,0.0097
+NED,Nedbank Group Ltd,0.0097
+5411,JFE Holdings Inc,0.0097
+PRIO3,PRIO SA/Brazil,0.0096
+ASRNL,ASR Nederland NV,0.0096
+CNH,CNH Industrial NV,0.0096
+PZU,Powszechny Zaklad Ubezpieczen SA,0.0096
+CLAR,CapitaLand Ascendas REIT,0.0095
+BCI,Banco de Credito e Inversiones SA,0.0095
+QUB,Qube Holdings Ltd,0.0095
+9901,New Oriental Education & Technology Group Inc,0.0095
+SOF,Sofina SA,0.0095
+Engie SA,Engie SA,0.0095
+ERF,Eurofins Scientific SE,0.0094
+ADM,Admiral Group PLC,0.0094
+BCP,Banco Comercial Portugues SA,0.0094
+SHOP,Shopify Inc,0.0094
+3659,Nexon Co Ltd,0.0094
+IAG,iA Financial Corp Inc,0.0094
+000720,Hyundai Engineering & Construction Co Ltd,0.0094
+DSY,Discovery Ltd,0.0094
+RXL,Rexel SA,0.0093
+9697,Capcom Co Ltd,0.0093
+SAFCO,SABIC Agri-Nutrients Co,0.0093
+COH,Cochlear Ltd,0.0093
+SVT,Severn Trent PLC,0.0093
+8113,Unicharm Corp,0.0093
+7701,Shimadzu Corp,0.0093
+RENT3,Localiza Rent a Car SA,0.0093
+7167,Mebuki Financial Group Inc,0.0092
+5711,Mitsubishi Materials Corp,0.0092
+HMB,H & M Hennes & Mauritz AB,0.0092
+5332,TOTO Ltd,0.0092
+9866,NIO Inc,0.0092
+NPH,Northam Platinum Holdings Ltd,0.0092
+5019,Idemitsu Kosan Co Ltd,0.0091
+ARE,Alexandria Real Estate Equities Inc,0.0091
+6690,Haier Smart Home Co Ltd,0.0091
+5334,Niterra Co Ltd,0.0091
+1658,Postal Savings Bank of China Co Ltd,0.0091
+2408,Nanya Technology Corp,0.0091
+7912,Dai Nippon Printing Co Ltd,0.0091
+071050,Korea Investment Holdings Co Ltd,0.009
+6770,Powerchip Semiconductor Manufacturing Corp,0.009
+SAP,Saputo Inc,0.009
+6113,Amada Co Ltd,0.0089
+CAE,CAE Inc,0.0089
+SDLF,Standard Life PLC,0.0089
+SOBI,Swedish Orphan Biovitrum AB,0.0089
+8354,Fukuoka Financial Group Inc,0.0089
+KKC,Cummins India Ltd,0.0089
+CIPLA,Cipla Ltd/India,0.0089
+FME,Fresenius Medical Care AG,0.0089
+DOCU,DocuSign Inc,0.0088
+MZTF,Mizrahi Tefahot Bank Ltd,0.0088
+AL,Ashok Leyland Ltd,0.0088
+ALPHA,Alpha Bank SA,0.0088
+267250,HD Hyundai Co Ltd,0.0088
+BEAN,Belimo Holding AG,0.0088
+20,SenseTime Group Inc,0.0088
+HKL,Hongkong Land Holdings Ltd,0.0088
+SHL,Sonic Healthcare Ltd,0.0087
+ADANI,Adani Power Ltd,0.0087
+PMAH,Press Metal Aluminium Holdings Bhd,0.0087
+9660,Horizon Robotics,0.0087
+TLKM,Telkom Indonesia Persero Tbk PT,0.0087
+2338,Weichai Power Co Ltd,0.0087
+TRELB,Trelleborg AB,0.0087
+SKAB,Skanska AB,0.0087
+KGF,Kingfisher PLC,0.0087
+9926,Akeso Inc,0.0086
+TLC,Lottery Corp Ltd/The,0.0086
+5274,ASPEED Technology Inc,0.0086
+SECUB,Securitas AB,0.0086
+BID,Bid Corp Ltd,0.0086
+006800,Mirae Asset Securities Co Ltd,0.0086
+601318,Ping An Insurance Group Co of China Ltd,0.0085
+RED,Redeia Corp SA,0.0085
+STERV,Stora Enso Oyj,0.0085
+MOH,Molina Healthcare Inc,0.0085
+SCAB,Svenska Cellulosa AB SCA,0.0085
+TMPV,Tata Motors Passenger Vehicles Limited,0.0085
+KBANK/F,Kasikornbank PCL,0.0085
+SGP,Stockland,0.0085
+ORNBV,Orion Oyj,0.0085
+MAXHEALT,Max Healthcare Institute Ltd,0.0085
+PSON,Pearson PLC,0.0085
+ASELS,Aselsan Elektronik Sanayi Ve Ticaret AS,0.0084
+SBILIFE,SBI Life Insurance Co Ltd,0.0084
+SPIE,SPIE SA,0.0084
+TVSL,TVS Motor Co Ltd,0.0084
+TRYG,Tryg A/S,0.0084
+ANA,Acciona SA,0.0084
+BBAS3,Banco do Brasil SA,0.0084
+1339,People's Insurance Co Group of China Ltd/The,0.0084
+6618,JD Health International Inc,0.0084
+LI,Klepierre SA,0.0083
+3008,Largan Precision Co Ltd,0.0083
+GULF/F,Gulf Development PCL,0.0083
+2688,ENN Energy Holdings Ltd,0.0083
+2368,Gold Circuit Electronics Ltd,0.0083
+2801,Kikkoman Corp,0.0083
+EVO,Evolution AB,0.0083
+HEN,Henkel AG & Co KGaA,0.0083
+1519,J&T Global Express Ltd,0.0083
+X,TMX Group Ltd,0.0083
+9626,Bilibili Inc,0.0083
+BSL,BlueScope Steel Ltd,0.0083
+HSX,Hiscox Ltd,0.0082
+8951,Nippon Building Fund Inc,0.0082
+BIMAS,BIM Birlesik Magazalar AS,0.0082
+MOTHERSO,Samvardhana Motherson International Ltd,0.0082
+7911,TOPPAN Holdings Inc,0.0082
+CGF,Challenger Ltd,0.0082
+IPN,Ipsen SA,0.0082
+KEY,Keyera Corp,0.0081
+INDUC,Industrivarden AB,0.0081
+RDOR3,Rede D'Or Sao Luiz SA,0.0081
+GET,Getlink SE,0.0081
+300,Midea Group Co Ltd,0.0081
+EFN,Element Fleet Management Corp,0.0081
+REM,Remgro Ltd,0.0081
+6506,Yaskawa Electric Corp,0.0081
+2331,Li Ning Co Ltd,0.0081
+BNZL,Bunzl PLC,0.0081
+7272,Yamaha Motor Co Ltd,0.0081
+6473,JTEKT Corp,0.0081
+YAR,Yara International ASA,0.0081
+VMS,Venture Corp Ltd,0.0081
+SPX,Spirax Group PLC,0.0081
+ASII,Astra International Tbk PT,0.008
+HDFCLIFE,HDFC Life Insurance Co Ltd,0.008
+BNR,Brenntag SE,0.008
+BPCL,Bharat Petroleum Corp Ltd,0.008
+BARN,Barry Callebaut AG,0.008
+KESKOB,Kesko Oyj,0.008
+SHP,Shoprite Holdings Ltd,0.008
+3661,Alchip Technologies Ltd,0.008
+CON,Continental AG,0.008
+6845,Azbil Corp,0.008
+TRENT,Trent Ltd,0.008
+CLI,CapitaLand Investment Ltd/Singapore,0.008
+HMCL,Hero MotoCorp Ltd,0.0079
+BJFIN,Bajaj Finserv Ltd,0.0079
+SOL,Washington H Soul Pattinson & Co Ltd,0.0079
+VBBR3,Vibra Energia SA,0.0079
+UAL,United Airlines Holdings Inc,0.0079
+1347,Hua Hong Semiconductor Ltd,0.0079
+BJAUT,Bajaj Auto Ltd,0.0079
+HDFCAMC,HDFC Asset Management Co Ltd,0.0078
+4528,Ono Pharmaceutical Co Ltd,0.0078
+AIA,Auckland International Airport Ltd,0.0078
+3289,Tokyu Fudosan Holdings Corp,0.0078
+TPWR,Tata Power Co Ltd/The,0.0078
+IOCL,Indian Oil Corp Ltd,0.0078
+SCB/F,SCB X PCL,0.0078
+GPT,GPT Group/The,0.0078
+010120,LS Electric Co Ltd,0.0078
+ELI,Elia Group SA/NV,0.0078
+1301,Formosa Plastics Corp,0.0078
+1818,Zhaojin Mining Industry Co Ltd,0.0078
+600030,CITIC Securities Co Ltd,0.0078
+EEC,Etihad Etisalat Co,0.0078
+BMW3,Bayerische Motoren Werke AG,0.0078
+TLV,Banca Transilvania SA,0.0078
+LAND,Land Securities Group PLC,0.0078
+DIB,Dubai Islamic Bank PJSC,0.0077
+SIG,Sigma Healthcare Ltd,0.0077
+MICC,Magnum Ice Cream Co NV/The,0.0077
+VIVT3,Telefonica Brasil SA,0.0077
+FDS,FactSet Research Systems Inc,0.0077
+9843,Nitori Holdings Co Ltd,0.0077
+4612,Nippon Paint Holdings Co Ltd,0.0077
+SABB,Saudi Awwal Bank,0.0077
+4005,Sumitomo Chemical Co Ltd,0.0077
+DIVI,Divi's Laboratories Ltd,0.0077
+EXO,EXOR NV,0.0077
+Engie SA,Engie SA,0.0077
+998,China CITIC Bank Corp Ltd,0.0077
+ADDTB,AddTech AB,0.0076
+SUZB3,Suzano SA,0.0076
+247540,Ecopro BM Co Ltd,0.0076
+FHZN,Flughafen Zurich AG,0.0076
+788,China Tower Corp Ltd,0.0076
+3665,Bizlink Holding Inc,0.0076
+WISE,Wise PLC,0.0076
+2801,Chang Hwa Commercial Bank Ltd,0.0076
+INDT,Indutrade AB,0.0075
+BCE,BCE Inc,0.0075
+SBRY,J Sainsbury PLC,0.0075
+HWDN,Howden Joinery Group PLC,0.0075
+HOT,HOCHTIEF AG,0.0075
+5880,Taiwan Cooperative Financial Holding Co Ltd,0.0075
+ABF,Associated British Foods PLC,0.0075
+FB,Federal Bank Ltd,0.0075
+LNW,Light & Wonder Inc,0.0075
+MRL,Merlin Properties Socimi SA,0.0075
+9501,Tokyo Electric Power Co Holdings Inc,0.0075
+2002,China Steel Corp,0.0074
+000150,Doosan Co Ltd,0.0074
+LHA,Deutsche Lufthansa AG,0.0074
+6963,Rohm Co Ltd,0.0074
+4732,USS Co Ltd,0.0074
+VCX,Vicinity Ltd,0.0074
+8985,Japan Hotel REIT Investment Corp,0.0074
+YMM,Full Truck Alliance Co Ltd,0.0074
+RADL3,Raia Drogasil SA,0.0074
+3653,Jentech Precision Industrial Co Ltd,0.0073
+KTB/F,Krung Thai Bank PCL,0.0073
+IHH,IHH Healthcare Bhd,0.0073
+ELISA,Elisa Oyj,0.0073
+INDUSTOW,Indus Towers Ltd,0.0073
+FSV,FirstService Corp,0.0073
+CHC,Charter Hall Group,0.0073
+VZN,VZ Holding AG,0.0073
+SATS,SATS Ltd,0.0073
+CTC/A,Canadian Tire Corp Ltd,0.0073
+BRIT,Britannia Industries Ltd,0.0072
+5714,Dowa Holdings Co Ltd,0.0072
+SDG,SD Guthrie Bhd,0.0072
+2611,Guotai Junan Securities Co Ltd,0.0072
+NXSN,Next Vision Stabilized Systems Ltd,0.0072
+688,China Overseas Land & Investment Ltd,0.0072
+SULAIMAN,Dr Sulaiman Al Habib Medical Services Group Co,0.0072
+JBS,JBS NV,0.0072
+DRRD,Dr Reddy's Laboratories Ltd,0.0072
+1177,Sino Biopharmaceutical Ltd,0.0072
+BEIJB,Beijer Ref AB,0.0072
+TLX,Talanx AG,0.0072
+AKBNK,Akbank TAS,0.0072
+ASX,ASX Ltd,0.0072
+6525,Kokusai Electric Corp,0.0072
+ADE,Adani Enterprises Ltd,0.0072
+CAR,CAR Group Ltd,0.0071
+3088,MatsukiyoCocokara & Co,0.0071
+JINDALST,Jindal Steel Ltd,0.0071
+YZJSGD,Yangzijiang Shipbuilding Holdings Ltd,0.0071
+LPC,Lupin Ltd,0.0071
+SIA,Singapore Airlines Ltd,0.0071
+3481,Innolux Corp,0.0071
+CIFC,Cholamandalam Investment and Finance Co Ltd,0.0071
+ANDR,ANDRITZ AG,0.0071
+HARL,Harel Insurance Investments & Financial Services Ltd,0.0071
+ENLT,Enlight Renewable Energy Ltd,0.0071
+MIN,Mineral Resources Ltd,0.007
+BEZQ,Bezeq The Israeli Telecommunication Corp Ltd,0.007
+HNAL,Hindustan Aeronautics Ltd,0.007
+JMT,Jeronimo Martins SGPS SA,0.007
+8953,Japan Metropolitan Fund Invest,0.007
+SQN,Swissquote Group Holding SA,0.007
+PTTEP/F,PTT Exploration & Production PCL,0.007
+2875,Toyo Suisan Kaisha Ltd,0.007
+FIBRAPL,Prologis Property Mexico SA de CV,0.007
+MPL,Medibank Pvt Ltd,0.007
+WIL,Wilmar International Ltd,0.007
+8952,Japan Real Estate Investment Corp,0.007
+SGH,Seven Group Holdings Ltd,0.007
+4091,Nippon Sanso Holdings Corp,0.007
+TATACONS,Tata Consumer Products Ltd,0.007
+PSN,Persimmon PLC,0.0069
+NICE,Nice Ltd,0.0069
+BEN,Franklin Resources Inc,0.0069
+DSG,Descartes Systems Group Inc/The,0.0069
+3231,Nomura Real Estate Holdings Inc,0.0069
+TW/,Taylor Wimpey PLC,0.0069
+TME,Tencent Music Entertainment Group,0.0069
+002594,BYD Co Ltd,0.0069
+ADNOCGAS,Adnoc Gas PLC,0.0069
+7309,Shimano Inc,0.0069
+2313,Shenzhou International Group Holdings Ltd,0.0069
+4755,Rakuten Group Inc,0.0069
+086280,Hyundai Glovis Co Ltd,0.0068
+6645,Omron Corp,0.0068
+UHR,Swatch Group AG/The,0.0068
+BSF,Banque Saudi Fransi,0.0068
+HRL,Hormel Foods Corp,0.0068
+003550,LG Corp,0.0068
+VBL,Varun Beverages Ltd,0.0068
+4938,Pegatron Corp,0.0068
+RNO,Renault SA,0.0068
+688041,Hygon Information Technology Co Ltd,0.0068
+600036,China Merchants Bank Co Ltd,0.0068
+NXT,NEXTDC Ltd,0.0068
+IFT,Infratil Ltd,0.0068
+SCR,SCOR SE,0.0068
+ORDS,Ooredoo QPSC,0.0068
+600900,China Yangtze Power Co Ltd,0.0067
+CTEC,Convatec Group PLC,0.0067
+OTEX,Open Text Corp,0.0067
+2319,China Mengniu Dairy Co Ltd,0.0067
+138040,Meritz Financial Group Inc,0.0067
+2834,Taiwan Business Bank,0.0067
+SHBB,Svenska Handelsbanken AB,0.0067
+CRDA,Croda International PLC,0.0067
+PNDORA,Pandora A/S,0.0066
+BLND,British Land Co PLC/The,0.0066
+GGBR4,Gerdau SA,0.0066
+DEWA,Dubai Electricity & Water Authority PJSC,0.0066
+AOT/F,Airports of Thailand PCL,0.0066
+MAERSKA,AP Moller - Maersk A/S,0.0066
+AM,Dassault Aviation SA,0.0066
+APA,APA Group,0.0066
+2379,Realtek Semiconductor Corp,0.0065
+T,TELUS Corp,0.0065
+1911,Sumitomo Forestry Co Ltd,0.0065
+1336,New China Life Insurance Co Ltd,0.0065
+LUV,Southwest Airlines Co,0.0065
+FORH,Fortis Healthcare Ltd,0.0065
+REC,Recordati Industria Chimica e Farmaceutica SpA,0.0065
+LPP,LPP SA,0.0065
+CLIS,Clal Insurance Enterprises Holdings Ltd,0.0065
+HUB,HUB24 Ltd,0.0065
+POWF,Power Finance Corp Ltd,0.0065
+MAXF,Max Financial Services Ltd,0.0065
+GF,Georg Fischer AG,0.0064
+LIFCOB,Lifco AB,0.0064
+ASURB,Grupo Aeroportuario del Sureste SAB de CV,0.0064
+601138,Foxconn Industrial Internet Co Ltd,0.0064
+6724,Seiko Epson Corp,0.0064
+IG,Italgas SpA,0.0064
+SSABB,SSAB AB,0.0064
+JBH,JB Hi-Fi Ltd,0.0064
+PPH,Pepkor Holdings Ltd,0.0064
+TUPRS,Turkiye Petrol Rafinerileri AS,0.0064
+BDMS/F,Bangkok Dusit Medical Services PCL,0.0064
+1326,Formosa Chemicals & Fibre Corp,0.0063
+3443,Global Unichip Corp,0.0063
+7752,Ricoh Co Ltd,0.0063
+5201,AGC Inc,0.0063
+CGPOWER,CG Power & Industrial Solutions Ltd,0.0063
+ALD,Ampol Ltd,0.0063
+IH,Indian Hotels Co Ltd/The,0.0063
+BIMBOA,Grupo Bimbo SAB de CV,0.0063
+3034,Novatek Microelectronics Corp,0.0063
+2768,Sojitz Corp,0.0063
+THYAO,Turk Hava Yollari AO,0.0063
+EMSN,EMS-Chemie Holding AG,0.0063
+SPL,Santander Bank Polska SA,0.0062
+2059,King Slide Works Co Ltd,0.0062
+DMART,Avenue Supermarts Ltd,0.0062
+SIGN,SIG Group AG,0.0062
+BHFC,Bharat Forge Ltd,0.0062
+AZRG,Azrieli Group Ltd,0.0062
+CEZ,CEZ AS,0.0062
+PTG,Petronas Gas Bhd,0.0062
+SCHN,Schindler Holding AG,0.0062
+NTGY,Naturgy Energy Group SA,0.0062
+8136,Sanrio Co Ltd,0.0062
+1590,Airtac International Group,0.0062
+OPCE,OPC Energy Ltd,0.0062
+66,MTR Corp Ltd,0.0062
+8729,Sony Financial Group Inc,0.0062
+005830,DB Insurance Co Ltd,0.0061
+G24,Scout24 SE,0.0061
+GAM,Gamuda Bhd,0.0061
+ADP,Aeroports de Paris SA,0.0061
+MEL,Meridian Energy Ltd,0.0061
+UOL,UOL Group Ltd,0.0061
+TRP,Torrent Pharmaceuticals Ltd,0.0061
+KOMB,Komercni Banka AS,0.0061
+1808,Haseko Corp,0.0061
+CLS,Clicks Group Ltd,0.0061
+603993,CMOC Group Ltd,0.0061
+QAN,Qantas Airways Ltd,0.0061
+010130,Korea Zinc Co Ltd,0.0061
+NIBEB,Nibe Industrier AB,0.0061
+9107,Kawasaki Kisen Kaisha Ltd,0.006
+WTB,Whitbread PLC,0.006
+MRCO,Marico Ltd,0.006
+272210,Hanwha Systems Co Ltd,0.006
+KOFUBL,Coca-Cola Femsa SAB de CV,0.006
+PSYS,Persistent Systems Ltd,0.006
+2356,Inventec Corp,0.006
+7261,Mazda Motor Corp,0.006
+CPN/F,Central Pattana PCL,0.006
+WTC,WiseTech Global Ltd,0.006
+RICHT,Richter Gedeon Nyrt,0.006
+6446,PharmaEssentia Corp,0.006
+3099,Isetan Mitsukoshi Holdings Ltd,0.0059
+GJF,Gjensidige Forsikring ASA,0.0059
+CPR,Davide Campari-Milano NV,0.0059
+ZAL,Zalando SE,0.0059
+3563,Food & Life Cos Ltd,0.0059
+PFCIBEST,Grupo Cibest SA,0.0059
+ACEM,Ambuja Cements Ltd,0.0059
+ICG,ICG PLC,0.0059
+RBI,Raiffeisen Bank International AG,0.0059
+ALE,Allegro.eu SA,0.0059
+AVOL,Avolta AG,0.0059
+BIM,BioMerieux,0.0059
+COMI,Commercial International Bank - Egypt (CIB),0.0059
+REA,REA Group Ltd,0.0059
+IMCD,IMCD NV,0.0059
+1101,TCC Group Holdings Co Ltd,0.0059
+NRP,NEPI Rockcastle NV,0.0059
+1919,COSCO SHIPPING Holdings Co Ltd,0.0058
+GFINBURO,Grupo Financiero Inbursa SAB de CV,0.0058
+1898,China Coal Energy Co Ltd,0.0058
+9508,Kyushu Electric Power Co Inc,0.0058
+5876,Shanghai Commercial & Savings Bank Ltd/The,0.0058
+PIDI,Pidilite Industries Ltd,0.0058
+VALMT,Valmet Oyj,0.0058
+JDEP,JDE Peet's NV,0.0058
+BOUBYAN,Boubyan Bank KSCP,0.0058
+SOL,Sasol Ltd,0.0058
+1308,SITC International Holdings Co Ltd,0.0058
+3861,Oji Holdings Corp,0.0057
+MGR,Mirvac Group,0.0057
+2382,Sunny Optical Technology Group Co Ltd,0.0057
+BSE,BSE Ltd,0.0057
+UNITDSPR,United Spirits Ltd,0.0057
+JARIR,Jarir Marketing Co,0.0057
+358,Jiangxi Copper Co Ltd,0.0057
+EDEN,Edenred SE,0.0057
+BTRW,Barratt Redrow PLC,0.0057
+1963,JGC Holdings Corp,0.0057
+ALMARAI,Almarai Co JSC,0.0057
+AMMN,Amman Mineral Internasional PT,0.0057
+BKG,Berkeley Group Holdings PLC,0.0057
+RHC,Ramsay Health Care Ltd,0.0056
+1208,MMG Ltd,0.0056
+LEG,LEG Immobilien SE,0.0056
+SUEL,Suzlon Energy Ltd,0.0056
+GCPL,Godrej Consumer Products Ltd,0.0056
+HAG,Hensoldt AG,0.0056
+601369,Xi'An Shaangu Power Co Ltd,0.0056
+DSSA,Dian Swastatika Sentosa Tbk PT,0.0056
+BSAN,Banco Santander Chile,0.0056
+352820,HYBE Co Ltd,0.0056
+6471,NSK Ltd,0.0056
+BDO,BDO Unibank Inc,0.0056
+TNE,Technology One Ltd,0.0056
+601288,Agricultural Bank of China Ltd,0.0056
+RAA,Rational AG,0.0056
+BRBY,Burberry Group PLC,0.0056
+9143,SG Holdings Co Ltd,0.0056
+9042,Hankyu Hanshin Holdings Inc,0.0056
+1928,Sands China Ltd,0.0056
+3281,GLP J-Reit,0.0056
+CBQK,Commercial Bank PSQC/The,0.0056
+MTLN,Metlen Energy & Metals PLC,0.0056
+IQCD,Industries Qatar QSC,0.0055
+601398,Industrial & Commercial Bank of China Ltd,0.0055
+DNP,Dino Polska SA,0.0055
+FALAB,Falabella SA,0.0055
+MLSR,Melisron Ltd,0.0055
+BMED,Banca Mediolanum SpA,0.0055
+300308,Zhongji Innolight Co Ltd,0.0055
+9962,MISUMI Group Inc,0.0055
+4689,LY Corp,0.0054
+WPRO,Wipro Ltd,0.0054
+CAMT,Camtek Ltd/Israel,0.0054
+SALM,Salmar ASA,0.0054
+GAIL,GAIL India Ltd,0.0054
+6869,Yangtze Optical Fibre & Cable Joint Stock Ltd Co,0.0054
+2603,Evergreen Marine Corp Taiwan Ltd,0.0054
+ICICIGI,ICICI Lombard General Insurance Co Ltd,0.0054
+CWY,Cleanaway Waste Management Ltd,0.0054
+MOTV3,Motiva Infraestrutura de Mobilidade SA,0.0054
+GVTD,GE Vernova T&D India Ltd,0.0054
+IDFCFB,IDFC First Bank Ltd,0.0054
+POLICYBZ,PB Fintech Ltd,0.0054
+7181,Japan Post Insurance Co Ltd,0.0054
+SCI,Sembcorp Industries Ltd,0.0054
+MNDI,Mondi PLC,0.0054
+4042,Tosoh Corp,0.0054
+003670,POSCO Future M Co Ltd,0.0054
+AAK,AAK AB,0.0054
+8359,Hachijuni Nagano Bank Ltd,0.0053
+EVD,CTS Eventim AG & Co KGaA,0.0053
+GFS,GLOBALFOUNDRIES Inc,0.0053
+7201,Nissan Motor Co Ltd,0.0053
+3328,Bank of Communications Co Ltd,0.0053
+DIM,Sartorius Stedim Biotech,0.0053
+5333,NGK Insulators Ltd,0.0053
+MOL,MOL Hungarian Oil & Gas PLC,0.0053
+Z,Zillow Group Inc,0.0053
+LTM,Latam Airlines Group SA,0.0053
+BPI,Bank of the Philippine Islands,0.0053
+INDUA,Industrivarden AB,0.0053
+1787,Shandong Gold Mining Co Ltd,0.0053
+2331,ALSOK Co Ltd,0.0053
+BOB,Bank of Baroda,0.0053
+HAVL,Havells India Ltd,0.0052
+DXS,Dexus,0.0052
+1171,Yankuang Energy Group Co Ltd,0.0052
+DHER,Delivery Hero SE,0.0052
+096770,SK Innovation Co Ltd,0.0052
+AUTO,Autotrader Group PLC,0.0052
+600109,Sinolink Securities Co Ltd,0.0052
+SRF,SRF Ltd,0.0052
+ISB,Islandsbanki HF,0.0052
+9147,NIPPON EXPRESS HOLDINGS INC,0.0052
+291,China Resources Beer Holdings Co Ltd,0.0052
+2269,MEIJI Holdings Co Ltd,0.0052
+SDR,Schroders PLC,0.0052
+BZ,Kanzhun Ltd,0.0051
+2324,Compal Electronics Inc,0.0051
+CAST,Castellum AB,0.0051
+KGX,KION Group AG,0.0051
+DIE,D'ieteren Group,0.0051
+836,China Resources Power Holdings Co Ltd,0.0051
+BOS,Bosch Ltd,0.0051
+COPEC,Empresas Copec SA,0.0051
+1988,China Minsheng Banking Corp Ltd,0.0051
+259960,Krafton Inc,0.0051
+8963,Invincible Investment Corp,0.0051
+AMM,AMMB Holdings Bhd,0.0051
+016360,Samsung Securities Co Ltd,0.0051
+ALBI,Bank AlBilad,0.0051
+9435,Hikari Tsushin Inc,0.005
+A2A,A2A SpA,0.005
+601108,Caitong Securities Co Ltd,0.005
+601328,Bank of Communications Co Ltd,0.005
+2413,M3 Inc,0.005
+12,Henderson Land Development Co Ltd,0.005
+R3NK,RENK Group AG,0.005
+1530,3SBio Inc,0.005
+601375,Central China Securities Co Ltd,0.0049
+SMPH,SM Prime Holdings Inc,0.0049
+MALLPLAZ,Plaza SA,0.0049
+PAYTM,One 97 Communications Ltd,0.0049
+OTOEL,Autohellas Tourist and Trading SA,0.0049
+YES,Yes Bank Ltd,0.0049
+002202,Goldwind Science & Technology Co Ltd,0.0049
+6370,Kurita Water Industries Ltd,0.0049
+SAGAB,Sagax AB,0.0049
+INFOE,Info Edge India Ltd,0.0049
+2359,WuXi AppTec Co Ltd,0.0049
+002460,Ganfeng Lithium Group Co Ltd,0.0049
+NWS,News Corp,0.0049
+DCC,DCC PLC,0.0049
+3529,eMemory Technology Inc,0.0049
+AC,Ayala Corp,0.0049
+BZU,Buzzi SpA,0.0048
+3462,Nomura Real Estate Master Fund Inc,0.0048
+079550,LIG Nex1 Co Ltd,0.0048
+6919,Caliway Biopharmaceuticals Co Ltd,0.0048
+1766,CRRC Corp Ltd,0.0048
+CSG,CSG NV,0.0048
+DLFU,DLF Ltd,0.0048
+LTM,LTIMindtree Ltd,0.0048
+BALDB,Fastighets AB Balder,0.0048
+VOLT,Voltas Ltd,0.0048
+600276,Jiangsu Hengrui Pharmaceuticals Co Ltd,0.0047
+ADNOCDIS,Abu Dhabi National Oil Co for Distribution PJSC,0.0047
+HTO,Hellenic Telecommunications Organization SA,0.0047
+CPLE3,Cia Paranaense de Energia - Copel,0.0047
+COFORGE,Coforge Ltd,0.0047
+CMIG4,Cia Energetica de Minas Gerais,0.0047
+018260,Samsung SDS Co Ltd,0.0047
+BF/B,Brown-Forman Corp,0.0047
+6869,Sysmex Corp,0.0047
+RNI,Reinet Investments SCA,0.0047
+RYA,Ryanair Holdings PLC,0.0047
+2897,Nissin Foods Holdings Co Ltd,0.0047
+WOR,Worley Ltd,0.0047
+ADEN,Adecco Group AG,0.0047
+CEN,Contact Energy Ltd,0.0047
+601166,Industrial Bank Co Ltd,0.0047
+006405,Samsung SDI Co Ltd,0.0047
+TEVA,Teva Pharmaceutical Industries Ltd,0.0047
+2588,BOC Aviation Ltd,0.0047
+GFC,Gecina SA,0.0047
+ARNB,Arab National Bank,0.0047
+8972,KDX Realty Investment Corp,0.0047
+7550,Zensho Holdings Co Ltd,0.0047
+5101,Yokohama Rubber Co Ltd/The,0.0046
+603259,WuXi AppTec Co Ltd,0.0046
+2600,Aluminum Corp of China Ltd,0.0046
+TAL,TAL Education Group,0.0046
+688256,Cambricon Technologies Corp Ltd,0.0046
+TITR,Telecom Italia SpA/Milano,0.0046
+POLYCAB,Polycab India Ltd,0.0046
+KCHOL,KOC Holding AS,0.0046
+1402,Far Eastern New Century Corp,0.0046
+4088,Air Water Inc,0.0046
+RMV,Rightmove PLC,0.0046
+VSNT,Versant Media Group Inc,0.0046
+XYZ,Block Inc,0.0046
+RECL,REC Ltd,0.0046
+WDP,Warehouses De Pauw CVA,0.0046
+3436,SUMCO Corp,0.0046
+000100,Yuhan Corp,0.0046
+FUNO11,Fibra Uno Administracion SA de CV,0.0045
+AGL,AGL Energy Ltd,0.0045
+HPCL,Hindustan Petroleum Corp Ltd,0.0045
+000166,Shenwan Hongyuan Group Co Ltd,0.0045
+000858,Wuliangye Yibin Co Ltd,0.0045
+ENT,Entain PLC,0.0045
+AZJ,Aurizon Holdings Ltd,0.0045
+EVK,Evonik Industries AG,0.0045
+SYENS,Syensqo SA,0.0045
+8334,Gunma Bank Ltd/The,0.0045
+EGIE3,Engie Brasil Energia SA,0.0045
+GETIB,Getinge AB,0.0045
+601688,Huatai Securities Co Ltd,0.0045
+SAPR11,Cia De Sanena Do Parana,0.0045
+VER,Verbund AG,0.0045
+NEM,Nemetschek SE,0.0045
+UPLL,UPL Ltd,0.0045
+SBID,State Bank of India,0.0045
+VIPS,Vipshop Holdings Ltd,0.0045
+024110,Industrial Bank of Korea,0.0044
+5844,Kyoto Financial Group Inc,0.0044
+8804,Tokyo Tatemono Co Ltd,0.0044
+2016,China Zheshang Bank Co Ltd,0.0044
+3692,Hansoh Pharmaceutical Group Co Ltd,0.0044
+PME,Pro Medicus Ltd,0.0044
+4,Wharf Holdings Ltd/The,0.0044
+4186,Tokyo Ohka Kogyo Co Ltd,0.0044
+QGTS,Qatar Gas Transport Co Ltd,0.0044
+6181,Laopu Gold Co Ltd,0.0044
+AYV,Ayvens SA,0.0044
+EDPR,EDP Renovaveis SA,0.0044
+BCVN,Banque Cantonale Vaudoise,0.0044
+A2M,a2 Milk Co Ltd/The,0.0044
+241,Alibaba Health Information Technology Ltd,0.0044
+4751,CyberAgent Inc,0.0043
+8960,United Urban Investment Corp,0.0043
+032640,LG Uplus Corp,0.0043
+AKE,Arkema SA,0.0043
+HYUNDAI,Hyundai Motor India Ltd,0.0043
+TOTS3,TOTVS SA,0.0043
+VOD,Vodacom Group Ltd,0.0043
+SEK,SEEK Ltd,0.0043
+MUTH,Muthoot Finance Ltd,0.0043
+CLGT,Colgate-Palmolive India Ltd,0.0043
+MCX,Multi Commodity Exchange of India Ltd,0.0043
+5105,Toyo Tire Corp,0.0043
+9698,GDS Holdings Ltd,0.0043
+5830,Iyogin Holdings Inc,0.0043
+8069,E Ink Holdings Inc,0.0043
+EMAARDEV,Emaar Development PJSC,0.0043
+3800,GCL Technology Holdings Ltd,0.0043
+BIG,Big Shopping Centers Ltd,0.0043
+GENS,Genting Singapore Ltd,0.0043
+1816,CGN Power Co Ltd,0.0043
+000776,GF Securities Co Ltd,0.0043
+300760,Shenzhen Mindray Bio-Medical Electronics Co Ltd,0.0043
+5347,Vanguard International Semiconductor Corp,0.0043
+CD,ComfortDelGro Corp Ltd,0.0043
+SUF,Sundaram Finance Ltd,0.0043
+1997,Wharf Real Estate Investment Co Ltd,0.0042
+6965,Hamamatsu Photonics KK,0.0042
+DIXON,Dixon Technologies India Ltd,0.0042
+MER,Manila Electric Co,0.0042
+ELM,Elm Co,0.0042
+RHBBANK,RHB Bank Bhd,0.0042
+600958,Orient Securities Co Ltd/China,0.0042
+6239,Powertech Technology Inc,0.0042
+3045,Taiwan Mobile Co Ltd,0.0042
+3036,WT Microelectronics Co Ltd,0.0042
+ZG,Zillow Group Inc,0.0042
+BBSE3,BB Seguridade Participacoes SA,0.0042
+RAIL3,Rumo SA,0.0042
+9513,Electric Power Development Co Ltd,0.0042
+ALPHADHA,Alpha Dhabi Holding PJSC,0.0042
+BUPA,Bupa Arabia for Cooperative Insurance Co,0.0042
+LAURUS,Laurus Labs Ltd,0.0042
+WPP,WPP PLC,0.0042
+3293,International Games System Co Ltd,0.0042
+BC,Brunello Cucinelli SpA,0.0041
+BKW,BKW AG,0.0041
+AXIA7,Axia Energia,0.0041
+RACE,Ferrari NV,0.0041
+1944,Kinden Corp,0.0041
+601601,China Pacific Insurance Group Co Ltd,0.0041
+1519,Fortune Electric Co Ltd,0.0041
+SWB,Sunway Bhd,0.0041
+CENCOSUD,Cencosud SA,0.0041
+UNBK,Union Bank of India Ltd,0.0041
+WHC,Whitehaven Coal Ltd,0.0041
+9602,Toho Co Ltd/Tokyo,0.0041
+300059,East Money Information Co Ltd,0.0041
+2501,Sapporo Holdings Ltd,0.004
+ADNOCDRI,ADNOC Drilling Co PJSC,0.004
+028300,HLB Inc,0.004
+002475,Luxshare Precision Industry Co Ltd,0.004
+BOL,Bollore SE,0.004
+9009,Keisei Electric Railway Co Ltd,0.004
+MLT,Mapletree Logistics Trust,0.004
+9506,Tohoku Electric Power Co Inc,0.004
+OMU,Old Mutual Ltd,0.004
+1878,Daito Trust Construction Co Ltd,0.004
+2409,AUO Corp,0.004
+TIMS3,TIM SA/Brazil,0.004
+LOTB,Lotus Bakeries NV,0.004
+000725,BOE Technology Group Co Ltd,0.004
+522,ASMPT Ltd,0.004
+601857,PetroChina Co Ltd,0.004
+MINT,Mapletree Industrial Trust,0.004
+6881,China Galaxy Securities Co Ltd,0.004
+IPRU,ICICI Prudential Life Insurance Co Ltd,0.004
+9024,Seibu Holdings Inc,0.0039
+2018,AAC Technologies Holdings Inc,0.0039
+RAND,Randstad NV,0.0039
+5929,Sanwa Holdings Corp,0.0039
+INPST,InPost SA,0.0039
+VESTA*,Corp Inmobiliaria Vesta SAB de CV,0.0039
+VOW,Volkswagen AG,0.0039
+2610,China Airlines Ltd,0.0039
+3360,Far East Horizon Ltd,0.0039
+4021,Nissan Chemical Corp,0.0039
+6269,Modec Inc,0.0039
+3908,China International Capital Corp Ltd,0.0039
+4324,Dentsu Group Inc,0.0039
+2207,Hotai Motor Co Ltd,0.0039
+011200,HMM Co Ltd,0.0039
+1038,CK Infrastructure Holdings Ltd,0.0039
+PHNX,Phoenix Mills Ltd/The,0.0039
+6532,BayCurrent Inc,0.0038
+BC8,Bechtle AG,0.0038
+601878,Zheshang Securities Co Ltd,0.0038
+BOCHGR,Bank of Cyprus Holdings PLC,0.0038
+2618,Eva Airways Corp,0.0038
+009830,Hanwha Solutions Corp,0.0038
+5631,Japan Steel Works Ltd/The,0.0038
+GRF,Grifols SA,0.0038
+3197,Skylark Holdings Co Ltd,0.0038
+FRA,Fraport AG Frankfurt Airport Services Worldwide,0.0038
+268,Kingdee International Software Group Co Ltd,0.0038
+TCELL,Turkcell Iletisim Hizmetleri AS,0.0038
+SWIGGY,Swiggy Ltd,0.0038
+1942,Kandenko Co Ltd,0.0038
+4704,Trend Micro Inc/Japan,0.0037
+MPHL,Mphasis Ltd,0.0037
+MODON,Modon Holding PSC,0.0037
+CLAS,CapitaLand Ascott Trust,0.0037
+2353,Acer Inc,0.0037
+2633,Taiwan High Speed Rail Corp,0.0037
+600989,Ningxia Baofeng Energy Group Co Ltd,0.0037
+425,Minth Group Ltd,0.0037
+IP,Interpump Group SpA,0.0037
+144,China Merchants Port Holdings Co Ltd,0.0037
+EMBASSY,Embassy Office Parks REIT,0.0037
+601600,Aluminum Corp of China Ltd,0.0037
+AMUN,Amundi SA,0.0037
+MGDL,Migdal Insurance & Financial Holdings Ltd,0.0037
+1605,Walsin Lihwa Corp,0.0037
+OPAP,OPAP Holding SA,0.0037
+7747,Asahi Intecc Co Ltd,0.0037
+9684,Square Enix Holdings Co Ltd,0.0037
+SWECB,Sweco AB,0.0037
+3092,ZOZO Inc,0.0037
+1972,Swire Properties Ltd,0.0036
+3283,Nippon Prologis REIT Inc,0.0036
+601888,China Tourism Group Duty Free Corp Ltd,0.0036
+3606,Fuyao Glass Industry Group Co Ltd,0.0036
+SDF,Steadfast Group Ltd,0.0036
+ITUB3,Itau Unibanco Holding SA,0.0036
+6030,CITIC Securities Co Ltd,0.0036
+3808,Sinotruk Hong Kong Ltd,0.0036
+MRP,Mr Price Group Ltd,0.0036
+3533,Lotes Co Ltd,0.0036
+6674,GS Yuasa Corp,0.0036
+9023,Tokyo Metro Co Ltd,0.0036
+000869,Yantai Changyu Pioneer Wine Co Ltd,0.0036
+2376,Gigabyte Technology Co Ltd,0.0036
+SANB11,Banco Santander Brasil SA,0.0036
+BELA,JUMBO SA,0.0036
+003230,Samyang Foods Co Ltd,0.0036
+OUT,OUTsurance Group Ltd,0.0036
+338,Sinopec Shanghai Petrochemical Co Ltd,0.0036
+3105,Win Semiconductors Corp,0.0036
+006260,LS Corp,0.0036
+FPE3,FUCHS SE,0.0036
+3288,Open House Group Co Ltd,0.0035
+000623,Jilin Aodong Pharmaceutical Group Co Ltd,0.0035
+IGO,IGO Ltd,0.0035
+4536,Santen Pharmaceutical Co Ltd,0.0035
+AUBANK,AU Small Finance Bank Ltd,0.0035
+BEN,Bendigo & Adelaide Bank Ltd,0.0035
+2267,Yakult Honsha Co Ltd,0.0035
+DOW,Downer EDI Ltd,0.0035
+300502,Eoptolink Technology Inc Ltd,0.0035
+000012,CSG Holding Co Ltd,0.0035
+LUNDB,L E Lundbergforetagen AB,0.0035
+SEBC,Skandinaviska Enskilda Banken AB,0.0035
+000088,Shenzhen Yan Tian Port Holding Co Ltd,0.0035
+6448,Brother Industries Ltd,0.0035
+4527,Rohto Pharmaceutical Co Ltd,0.0035
+3626,TIS Inc,0.0035
+VEND,Schibsted ASA,0.0035
+BHEL,Bharat Heavy Electricals Ltd,0.0035
+3405,Kuraray Co Ltd,0.0035
+MCDCO,Makkah Construction & Development Co,0.0035
+PPC,Public Power Corp SA,0.0035
+600999,China Merchants Securities Co Ltd,0.0035
+KLK,Kuala Lumpur Kepong Bhd,0.0035
+AXIA6,Axia Energia,0.0035
+TBS,Tiger Brands Ltd,0.0035
+LATOB,Investment AB Latour,0.0035
+1044,Hengan International Group Co Ltd,0.0034
+UI,Ubiquiti Inc,0.0034
+3391,Tsuruha Holdings Inc,0.0034
+6302,Sumitomo Heavy Industries Ltd,0.0034
+ADANIENS,Adani Energy Solutions Ltd,0.0034
+9041,Kintetsu Group Holdings Co Ltd,0.0034
+ENEV3,Eneva SA,0.0034
+BH/F,Bumrungrad Hospital PCL,0.0034
+MMHD,Menora Mivtachim Holdings Ltd,0.0034
+2181,Persol Holdings Co Ltd,0.0034
+4904,Far EasTone Telecommunications Co Ltd,0.0034
+002004,Huapont Life Sciences Co Ltd,0.0034
+3888,Kingsoft Corp Ltd,0.0034
+ICL,ICL Group Ltd,0.0034
+1969,Takasago Thermal Engineering Co Ltd,0.0034
+SAHOL,Haci Omer Sabanci Holding AS,0.0034
+COV,Covivio SA/France,0.0034
+1951,EXEO Group Inc,0.0034
+BBNI,Bank Negara Indonesia Persero Tbk PT,0.0033
+135,Kunlun Energy Co Ltd,0.0033
+148,Kingboard Holdings Ltd,0.0033
+IIB,IndusInd Bank Ltd,0.0033
+MASAR,Umm Al Qura for Development & Construction Co,0.0033
+4183,Mitsui Chemicals Inc,0.0033
+RY,Royal Bank of Canada,0.0033
+ZAIN,Mobile Telecommunications Co KSCP,0.0033
+TEP,Teleperformance SE,0.0033
+9863,Zhejiang Leapmotor Technology Co Ltd,0.0033
+MAP,Mapfre SA,0.0033
+FIBI,First International Bank Of Israel Ltd/The,0.0033
+000063,ZTE Corp,0.0033
+4958,Zhen Ding Technology Holding Ltd,0.0033
+SOIL,Solar Industries India Ltd,0.0033
+MISC,MISC Bhd,0.0033
+2607,Shanghai Pharmaceuticals Holding Co Ltd,0.0033
+JOMAR,Jabal Omar Development Co,0.0033
+601633,Great Wall Motor Co Ltd,0.0033
+9072,Nikkon Holdings Co Ltd,0.0033
+2579,Coca-Cola Bottlers Japan Holdings Inc,0.0033
+SONACOMS,Sona Blw Precision Forgings Ltd,0.0033
+GCARSOA1,Grupo Carso SAB de CV,0.0033
+SAE,Shufersal Ltd,0.0033
+9904,Pou Chen Corp,0.0032
+5444,Yamato Kogyo Co Ltd,0.0032
+2268,WuXi XDC Cayman Inc,0.0032
+SNP,OMV Petrom SA,0.0032
+6856,Horiba Ltd,0.0032
+GOTO,GoTo Gojek Tokopedia Tbk PT,0.0032
+PINFRA*,Promotora y Operadora de Infraestructura SAB de CV,0.0032
+600663,Shanghai Lujiazui Finance & Trade Zone Development Co Ltd,0.0032
+966,China Taiping Insurance Holdings Co Ltd,0.0032
+HER,Hera SpA,0.0032
+4626,Taiyo Holdings Co Ltd,0.0032
+HVN,Harvey Norman Holdings Ltd,0.0032
+BOMH,Bank of Maharashtra,0.0032
+6770,Alps Alpine Co Ltd,0.0032
+300274,Sungrow Power Supply Co Ltd,0.0032
+1102,Asia Cement Corp,0.0032
+GMRAIRPO,GMR Airports Infrastructure Ltd,0.0032
+1209,China Resources Mixc Lifestyle Services Ltd,0.0032
+1504,Teco Electric and Machinery Co Ltd,0.0032
+5871,Chailease Holding Co Ltd,0.0032
+ENELCHIL,Enel Chile SA,0.0032
+AIRARABI,Air Arabia PJSC,0.0031
+BJHI,Bajaj Holdings & Investment Ltd,0.0031
+600019,Baoshan Iron & Steel Co Ltd,0.0031
+600309,Wanhua Chemical Group Co Ltd,0.0031
+TIINDIA,Tube Investments of India Ltd,0.0031
+257,China Everbright Environment Group Ltd,0.0031
+STM,Seatrium Ltd,0.0031
+KIMBERA,Kimberly-Clark de Mexico SAB de CV,0.0031
+MINT/F,Minor International PCL,0.0031
+IOB,Indian Overseas Bank,0.0031
+LTM,Latam Airlines Group SA,0.0031
+POWERIND,Hitachi Energy India Ltd,0.0031
+300394,Suzhou TFC Optical Communication Co Ltd,0.0031
+KDCREIT,Keppel DC REIT,0.0031
+4182,Mitsubishi Gas Chemical Co Inc,0.0031
+4631,DIC Corp,0.0031
+021240,Coway Co Ltd,0.0031
+7313,TS Tech Co Ltd,0.0031
+EDV,Endeavour Group Ltd/Australia,0.0031
+TPW,Torrent Power Ltd,0.0031
+601880,Liaoning Port Co Ltd,0.0031
+6976,Taiyo Yuden Co Ltd,0.003
+5838,Rakuten Bank Ltd,0.003
+MANKIND,Mankind Pharma Ltd,0.003
+9007,Odakyu Electric Railway Co Ltd,0.003
+SALIK,Salik Co PJSC,0.003
+YKBNK,Yapi ve Kredi Bankasi AS,0.003
+3086,J Front Retailing Co Ltd,0.003
+3750,Contemporary Amperex Technology Co Ltd,0.003
+MBRF3,MBRF Global Foods Co SA,0.003
+4151,Kyowa Kirin Co Ltd,0.003
+600000,Shanghai Pudong Development Bank Co Ltd,0.003
+2333,Great Wall Motor Co Ltd,0.003
+002371,NAURA Technology Group Co Ltd,0.003
+LREN3,Lojas Renner SA,0.003
+3249,Industrial & Infrastructure Fund Investment Corp,0.003
+TTB/F,TMBThanachart Bank PCL,0.003
+FDJU,La Francaise des Jeux SAEM,0.003
+QIIK,Qatar International Islamic Bank QSC,0.003
+6415,Silergy Corp,0.003
+NYKAA,FSN E-Commerce Ventures Ltd,0.003
+603501,OmniVision Integrated Circuits Group Inc,0.003
+2809,Kewpie Corp,0.003
+390,China Railway Group Ltd,0.0029
+KLBN11,Klabin SA,0.0029
+2282,NH Foods Ltd,0.0029
+028050,Samsung E&A Co Ltd,0.0029
+IOI,IOI Corp Bhd,0.0029
+7649,Sugi Holdings Co Ltd,0.0029
+6488,Globalwafers Co Ltd,0.0029
+ABB,ABB India Ltd,0.0029
+MEGACPO,Megacable Holdings SAB de CV,0.0029
+HDBFS,HDB Financial Services Ltd,0.0029
+6481,THK Co Ltd,0.0029
+2395,Advantech Co Ltd,0.0029
+6465,Hoshizaki Corp,0.0029
+AXFO,Axfood AB,0.0029
+142,First Pacific Co Ltd,0.0029
+2845,Far Eastern International Bank,0.0029
+OMAB,Grupo Aeroportuario del Centro Norte SAB de CV,0.0029
+HOLMB,Holmen AB,0.0029
+ADANIGR,Adani Green Energy Ltd,0.0029
+AAF,Airtel Africa PLC,0.0029
+601919,COSCO SHIPPING Holdings Co Ltd,0.0029
+1717,Eternal Materials Co Ltd,0.0029
+LTF,L&T Finance Ltd,0.0029
+360ONE,360 ONE WAM Ltd,0.0029
+4768,Otsuka Corp,0.0029
+489,Dongfeng Motor Group Co Ltd,0.0029
+APR,Apar Industries Ltd,0.0029
+7729,Tokyo Seimitsu Co Ltd,0.0029
+CDB,CELCOMDIGI BHD,0.0028
+600111,China Northern Rare Earth Group High-Tech Co Ltd,0.0028
+780,Tongcheng Travel Holdings Ltd,0.0028
+003490,Korean Air Lines Co Ltd,0.0028
+8253,Credit Saison Co Ltd,0.0028
+6368,Organo Corp,0.0028
+5406,Kobe Steel Ltd,0.0028
+AMP,AMP Ltd,0.0028
+LODHA,Lodha Developers Ltd,0.0028
+CNA,CNA Financial Corp,0.0028
+APAT,APL Apollo Tubes Ltd,0.0028
+GENTERA*,Gentera SAB de CV,0.0028
+ALARKAN,Dar Al Arkan Real Estate Development Co,0.0028
+2587,Suntory Beverage & Food Ltd,0.0028
+600362,Jiangxi Copper Co Ltd,0.0028
+MARK,Masraf Al Rayan QSC,0.0028
+4403,NOF Corp,0.0028
+6305,Hitachi Construction Machinery Co Ltd,0.0028
+ISDMR,Iskenderun Demir ve Celik AS,0.0028
+ARBP,Aurobindo Pharma Ltd,0.0028
+161390,Hankook Tire & Technology Co Ltd,0.0027
+000060,Shenzhen Zhongjin Lingnan Nonfemet Co Ltd,0.0027
+00088K,Hanwha Corp,0.0027
+MBK,mBank SA,0.0027
+MRF,MRF Ltd,0.0027
+600196,Shanghai Fosun Pharmaceutical Group Co Ltd,0.0027
+2474,Catcher Technology Co Ltd,0.0027
+1913,PRADA SpA,0.0027
+3064,MonotaRO Co Ltd,0.0027
+GNP,Glenmark Pharmaceuticals Ltd,0.0027
+600600,Tsingtao Brewery Co Ltd,0.0027
+6806,Hirose Electric Co Ltd,0.0027
+WAAREEEN,WAAREE Energies Ltd,0.0027
+BLSTR,Blue Star Ltd,0.0027
+168,Tsingtao Brewery Co Ltd,0.0027
+IDEA,Vodafone Idea Ltd,0.0027
+285,BYD Electronic International Co Ltd,0.0027
+ITCHOTEL,New Issuer: BB Company ID:183206,0.0027
+601985,China National Nuclear Power Co Ltd,0.0027
+OPTIMA,Optima bank SA,0.0027
+BBDC3,Banco Bradesco SA,0.0027
+AMV0,Aumovio SE,0.0027
+600031,Sany Heavy Industry Co Ltd,0.0027
+PI,PI Industries Ltd,0.0027
+DABUR,Dabur India Ltd,0.0027
+1721,COMSYS Holdings Corp,0.0027
+SKBN,Shikun & Binui Ltd,0.0027
+1910,Samsonite International SA,0.0027
+7731,Nikon Corp,0.0027
+H2O,Societatea De Producere A Energiei Electrice in Hidrocentrale Hidroelectrica SA,0.0027
+8439,Tokyo Century Corp,0.0027
+8954,Orix JREIT Inc,0.0027
+000815,Samsung Fire & Marine Insurance Co Ltd,0.0026
+1929,Chow Tai Fook Jewellery Group Ltd,0.0026
+097955,CJ CheilJedang Corp,0.0026
+INW,Infrastrutture Wireless Italiane SpA,0.0026
+CIT,City Developments Ltd,0.0026
+ENKAI,Enka Insaat ve Sanayi AS,0.0026
+KEII,KEI Industries Ltd,0.0026
+ASAI3,Sendas Distribuidora S/A,0.0026
+600690,Haier Smart Home Co Ltd,0.0026
+6862,Haidilao International Holding Ltd,0.0026
+5344,Maruwa Co Ltd/Aichi,0.0026
+4980,Dexerials Corp,0.0026
+ANN,Ansell Ltd,0.0026
+0126Z0,Samsung Episholdings Co Ltd,0.0026
+600585,Anhui Conch Cement Co Ltd,0.0026
+6417,Sankyo Co Ltd,0.0026
+SRCM,Shree Cement Ltd,0.0026
+8955,Japan Prime Realty Investment Corp,0.0026
+300476,Victory Giant Technology Huizhou Co Ltd,0.0026
+1959,Kraftia Corp,0.0026
+VSURE,Verisure Group Topholding AB,0.0026
+DNL,Incitec Pivot Ltd,0.0026
+00680K,Mirae Asset Securities Co Ltd,0.0026
+8046,Nan Ya Printed Circuit Board Corp,0.0026
+1357,Meitu Inc,0.0026
+5233,Taiheiyo Cement Corp,0.0026
+BOQ,Bank of Queensland Ltd,0.0026
+4506,Sumitomo Pharma Co Ltd,0.0026
+IFL,Insignia Financial Ltd,0.0026
+LEN/B,Lennar Corp,0.0026
+CVC,CVC Capital Partners PLC,0.0026
+8233,Takashimaya Co Ltd,0.0026
+UGPA3,Ultrapar Participacoes SA,0.0026
+960,Longfor Group Holdings Ltd,0.0025
+064400,LG CNS Co Ltd,0.0025
+5832,Chugin Financial Group Inc,0.0025
+7337,Hirogin Holdings Inc,0.0025
+SIEM,Siemens Ltd,0.0025
+PIRC,Pirelli & C SpA,0.0025
+NACL,National Aluminium Co Ltd,0.0025
+001040,CJ Corp,0.0025
+5901,Toyo Seikan Group Holdings Ltd,0.0025
+TRUE/F,True Corp PCL,0.0025
+1882,Haitian International Holdings Ltd,0.0025
+600875,Dongfang Electric Corp Ltd,0.0025
+6936,SF Holding Co Ltd,0.0025
+600489,Zhongjin Gold Corp Ltd,0.0025
+670,China Eastern Airlines Corp Ltd,0.0025
+JKCE,JK Cement Ltd,0.0025
+VPK,Koninklijke Vopak NV,0.0025
+2912,President Chain Store Corp,0.0025
+ISA,Interconexion Electrica SA ESP,0.0025
+7951,Yamaha Corp,0.0025
+FBU,Fletcher Building Ltd,0.0025
+002340,GEM Co Ltd,0.0025
+600623,Shanghai Huayi Group Co Ltd,0.0025
+6818,China Everbright Bank Co Ltd,0.0025
+8984,Daiwa House REIT Investment Corp,0.0025
+916,China Longyuan Power Group Corp Ltd,0.0025
+6969,Smoore International Holdings Ltd,0.0025
+WARBABAN,Warba Bank KSCP,0.0025
+011070,LG Innotek Co Ltd,0.0025
+PEP,PPB Group Bhd,0.0025
+4203,Sumitomo Bakelite Co Ltd,0.0025
+MDKA,Merdeka Copper Gold Tbk PT,0.0024
+914,Anhui Conch Cement Co Ltd,0.0024
+STR,Strabag SE,0.0024
+3309,Sekisui House Reit Inc,0.0024
+5393,Nichias Corp,0.0024
+002916,Shennan Circuits Co Ltd,0.0024
+SBICARD,SBI Cards & Payment Services Ltd,0.0024
+T,Telekom Malaysia Bhd,0.0024
+4887,Sawai Group Holdings Co Ltd,0.0024
+6005,Capital Securities Corp,0.0024
+323410,KakaoBank Corp,0.0024
+036570,NCSoft Corp,0.0024
+UHRN,Swatch Group AG/The,0.0024
+MF,Wendel SE,0.0024
+SCC/F,Siam Cement PCL/The,0.0024
+ALX,Atlas Arteria Ltd,0.0024
+9001,Tobu Railway Co Ltd,0.0024
+SPK,Spark New Zealand Ltd,0.0024
+180640,Hanjin Kal Corp,0.0024
+CBK,Canara Bank,0.0024
+600406,NARI Technology Co Ltd,0.0024
+JDSL,Jindal Stainless Ltd,0.0024
+SCC-R,Siam Cement PCL/The,0.0024
+BIOS,Biocon Ltd,0.0024
+CHOLAHLD,Cholamandalam Financial Holdings Ltd,0.0024
+VMM,Vishal Mega Mart Ltd,0.0024
+MCY,Mercury NZ Ltd,0.0024
+ALOS3,Allos SA,0.0024
+8418,Yamaguchi Financial Group Inc,0.0024
+REH,Reece Ltd,0.0024
+6990,Sichuan Kelun-Biotech Biopharmaceutical Co Ltd,0.0024
+CRIN,Coromandel International Ltd,0.0024
+3702,WPG Holdings Ltd,0.0024
+9533,Toho Gas Co Ltd,0.0024
+TWE,Treasury Wine Estates Ltd,0.0023
+JD/,JD Sports Fashion PLC,0.0023
+JSW,JSW Energy Ltd,0.0023
+2049,Hiwin Technologies Corp,0.0023
+136,China Ruyi Holdings Ltd,0.0023
+8304,Aozora Bank Ltd,0.0023
+1099,Sinopharm Group Co Ltd,0.0023
+PEPL,Prestige Estates Projects Ltd,0.0023
+3038,Kobe Bussan Co Ltd,0.0023
+YANSAB,Yanbu National Petrochemical Co,0.0023
+9064,Yamato Holdings Co Ltd,0.0023
+SECO,Saudi Energy Co,0.0023
+322,Tingyi Cayman Islands Holding Corp,0.0023
+600460,Hangzhou Silan Microelectronics Co Ltd,0.0023
+BRPT,Barito Pacific Tbk PT,0.0023
+688271,Shanghai United Imaging Healthcare Co Ltd,0.0023
+ISCTR,Turkiye Is Bankasi AS,0.0023
+3323,China National Building Material Co Ltd,0.0023
+6526,Socionext Inc,0.0023
+UTG,UNITE Group PLC/The,0.0023
+902,Huaneng Power International Inc,0.0023
+600703,Sanan Optoelectronics Co Ltd,0.0023
+CENOMICE,Arabian Centres Co,0.0023
+SIGMAFA,Sigma Foods SAB de CV,0.0023
+3269,Advance Residence Investment Corp,0.0023
+1157,Zoomlion Heavy Industry Science and Technology Co Ltd,0.0022
+600688,Sinopec Shanghai Petrochemical Co Ltd,0.0022
+VAR,Var Energi ASA,0.0022
+3226,Mitsui Fudosan Accommodations Fund Inc,0.0022
+MB,Mediobanca Banca di Credito Finanziario SpA,0.0022
+600959,Jiangsu Broadcasting Cable Information Network Corp Ltd,0.0022
+5076,INFRONEER Holdings Inc,0.0022
+6728,Ulvac Inc,0.0022
+ARION,Arion Banki HF,0.0022
+13,HUTCHMED China Ltd,0.0022
+9896,MINISO Group Holding Ltd,0.0022
+GEKTERNA,GEK TERNA SA,0.0022
+PNB,Punjab National Bank,0.0022
+PARKIN,Parkin Co PJSC,0.0022
+ALI,Ayala Land Inc,0.0022
+KRDMD,Kardemir Karabuk Demir Celik Sanayi ve Ticaret AS,0.0022
+3998,Bosideng International Holdings Ltd,0.0022
+CPF/F,Charoen Pokphand Foods PCL,0.0022
+SI,Supreme Industries Ltd,0.0022
+ALUP11,Alupar Investimento SA,0.0022
+601066,CSC Financial Co Ltd,0.0022
+MFT,Mainfreight Ltd,0.0022
+5110,Sumitomo Rubber Industries Ltd,0.0022
+ENGI11,Energisa S/A,0.0022
+8252,Marui Group Co Ltd,0.0022
+19,Swire Pacific Ltd,0.0022
+QNNS,Qatar Navigation QSC,0.0022
+1802,Taiwan Glass Industry Corp,0.0022
+600409,Tangshan Sanyou Chemical Industries Co Ltd,0.0022
+6268,Nabtesco Corp,0.0022
+5021,Cosmo Energy Holdings Co Ltd,0.0022
+3769,GMO Payment Gateway Inc,0.0022
+601869,Yangtze Optical Fibre & Cable Joint Stock Ltd Co,0.0022
+ALKEM,Alkem Laboratories Ltd,0.0022
+090430,Amorepacific Corp,0.0022
+002493,Rongsheng Petrochemical Co Ltd,0.0022
+2615,Wan Hai Lines Ltd,0.0022
+HIK,Hikma Pharmaceuticals PLC,0.0022
+128940,Hanmi Pharm Co Ltd,0.0021
+2002,Nisshin Seifun Group Inc,0.0021
+GPL,Godrej Properties Ltd,0.0021
+051915,LG Chem Ltd,0.0021
+RRTL,RTL Group SA,0.0021
+REY,Reply SpA,0.0021
+DKSH,DKSH Holding AG,0.0021
+SAIL,Steel Authority of India Ltd,0.0021
+7867,Tomy Co Ltd,0.0021
+MMFS,Mahindra & Mahindra Financial Services Ltd,0.0021
+THBEV,Thai Beverage PCL,0.0021
+PCHEM,Petronas Chemicals Group Bhd,0.0021
+MPACT,Mapletree Pan Asia Commercial Trust,0.0021
+PAG,Page Industries Ltd,0.0021
+601336,New China Life Insurance Co Ltd,0.0021
+WHL,Woolworths Holdings Ltd/South Africa,0.0021
+601868,China Energy Engineering Corp Ltd,0.0021
+HZ,Hindustan Zinc Ltd,0.0021
+EREGL,Eregli Demir ve Celik Fabrikalari TAS,0.0021
+2347,Synnex Technology International Corp,0.0021
+ENRIN,Siemens Energy India Ltd,0.0021
+AMP,Amplifon SpA,0.0021
+2871,Nichirei Corp,0.0021
+000001,Ping An Bank Co Ltd,0.0021
+200725,BOE Technology Group Co Ltd,0.0021
+9899,Cloud Music Inc,0.0021
+2702,McDonald's Holdings Co Japan Ltd,0.0021
+002463,WUS Printed Circuit Kunshan Co Ltd,0.0021
+005385,Hyundai Motor Co,0.0021
+HAGA,Hagar hf,0.0021
+000513,Livzon Pharmaceutical Group Inc,0.0021
+2371,Tatung Co Ltd,0.0021
+4613,Kansai Paint Co Ltd,0.0021
+TTKOM,Turk Telekomunikasyon AS,0.002
+6923,Stanley Electric Co Ltd,0.002
+2212,Yamazaki Baking Co Ltd,0.002
+ANDINAB,Embotelladora Andina SA,0.002
+4385,Mercari Inc,0.002
+443060,HD Hyundai Marine Solution Co Ltd,0.002
+7988,Nifco Inc/Japan,0.002
+600219,Shandong Nanshan Aluminum Co Ltd,0.002
+763,ZTE Corp,0.002
+EXX,Exxaro Resources Ltd,0.002
+034220,LG Display Co Ltd,0.002
+BRAV3,Brava Energia,0.002
+3350,Red Planet Japan Inc,0.002
+GRUMAB,Gruma SAB de CV,0.002
+DLEKG,Delek Group Ltd,0.002
+8TRA,Traton SE,0.002
+4912,Lion Corp,0.002
+138930,BNK Financial Group Inc,0.002
+9202,ANA Holdings Inc,0.002
+2105,Cheng Shin Rubber Industry Co Ltd,0.002
+600150,China CSSC Holdings Ltd,0.002
+270,Guangdong Investment Ltd,0.002
+SIE,SIA Engineering Co Ltd,0.002
+002714,Muyuan Foods Co Ltd,0.002
+IJM,IJM Corp Bhd,0.002
+600919,Bank of Jiangsu Co Ltd,0.002
+6886,Huatai Securities Co Ltd,0.002
+DEMANT,Demant A/S,0.002
+867,China Medical System Holdings Ltd,0.002
+9945,Ruentex Development Co Ltd,0.002
+5991,NHK Spring Co Ltd,0.002
+ROCKB,ROCKWOOL A/S,0.002
+300124,Shenzhen Inovance Technology Co Ltd,0.002
+OINL,Oil India Ltd,0.002
+8227,Shimamura Co Ltd,0.002
+2609,Yang Ming Marine Transport Corp,0.002
+151,Want Want China Holdings Ltd,0.002
+NWL,Netwealth Group Ltd,0.002
+9142,Kyushu Railway Co,0.0019
+9987,Suzuken Co Ltd/Aichi Japan,0.0019
+605499,Eastroc Beverage Group Co Ltd,0.0019
+6460,Sega Sammy Holdings Inc,0.0019
+066970,L&F Co Ltd,0.0019
+3898,Zhuzhou CRRC Times Electric Co Ltd,0.0019
+TAWUNIYA,Co for Cooperative Insurance/The,0.0019
+MAXIS,Maxis Bhd,0.0019
+7180,Kyushu Financial Group Inc,0.0019
+6409,Voltronic Power Technology Corp,0.0019
+7276,Koito Manufacturing Co Ltd,0.0019
+SW,Sodexo SA,0.0019
+MOH,Motor Oil Hellas Corinth Refineries SA,0.0019
+RIYADHCA,Riyadh Cables Group Co,0.0019
+6141,DMG Mori Co Ltd,0.0019
+AMRT,Sumber Alfaria Trijaya Tbk PT,0.0019
+010950,S-Oil Corp,0.0019
+601211,Guotai Junan Securities Co Ltd,0.0019
+1548,Genscript Biotech Corp,0.0019
+8,PCCW Ltd,0.0019
+9076,Seino Holdings Co Ltd,0.0019
+631,Sany Heavy Equipment International Holdings Co Ltd,0.0019
+1776,GF Securities Co Ltd,0.0019
+GRT,Growthpoint Properties Ltd,0.0019
+601228,Guangzhou Port Co Ltd,0.0019
+688012,Advanced Micro-Fabrication Equipment Inc China,0.0019
+APN,Aspen Pharmacare Holdings Ltd,0.0019
+INBK,Indian Bank,0.0019
+2618,JD Logistics Inc,0.0019
+1476,Eclat Textile Co Ltd,0.0019
+2727,Shanghai Electric Group Co Ltd,0.0019
+1138,COSCO SHIPPING Energy Transportation Co Ltd,0.0019
+NDA,Nordea Bank Abp,0.0019
+600547,Shandong Gold Mining Co Ltd,0.0019
+004020,Hyundai Steel Co,0.0019
+9688,Zai Lab Ltd,0.0019
+ADNOCLS,ADNOC Logistics & Services,0.0019
+6005,Miura Co Ltd,0.0019
+BANB,Bachem Holding AG,0.0018
+002938,Avary Holding Shenzhen Co Ltd,0.0018
+HYPE3,Hypera SA,0.0018
+002384,Suzhou Dongshan Precision Manufacturing Co Ltd,0.0018
+601668,China State Construction Engineering Corp Ltd,0.0018
+SIME,Sime Darby Bhd,0.0018
+6323,Rorze Corp,0.0018
+NAM,Nippon Life India Asset Management Ltd,0.0018
+AJP,Ajanta Pharma Ltd,0.0018
+384,China Gas Holdings Ltd,0.0018
+307950,Hyundai Autoever Corp,0.0018
+2367,Giant Biogene Holding Co ltd,0.0018
+BBAJIOO,Banco del Bajio SA,0.0018
+047050,Posco International Corp,0.0018
+TADAWULG,Saudi Tadawul Group Holding Co,0.0018
+YTL,YTL Corp Bhd,0.0018
+326030,SK Biopharmaceuticals Co Ltd,0.0018
+4540,Tsumura & Co,0.0018
+DSTKF,Destek Finans Faktoring AS,0.0018
+PLNG,Petronet LNG Ltd,0.0018
+ECOPETL,Ecopetrol SA,0.0018
+MTELEKOM,Magyar Telekom Telecommunications PLC,0.0018
+8YZ,Yangzijiang Maritime Development Ltd,0.0018
+9201,Japan Airlines Co Ltd,0.0018
+968,Xinyi Solar Holdings Ltd,0.0018
+600267,Zhejiang Hisun Pharmaceutical Co Ltd,0.0018
+MBT,Metropolitan Bank & Trust Co,0.0018
+NEXI,Nexi SpA,0.0018
+3900,Greentown China Holdings Ltd,0.0018
+JCNC,Jardine Cycle & Carriage Ltd,0.0018
+EBO,EBOS Group Ltd,0.0018
+MPHC,Mesaieed Petrochemical Holding Co,0.0018
+002010,Transfar Zhilian Co Ltd,0.0018
+271560,Orion Corp/Republic of Korea,0.0018
+TRUE-R,True Corp PCL,0.0018
+CEMARGOS,Cementos Argos SA,0.0018
+241560,Doosan Bobcat Inc,0.0018
+IPCA,Ipca Laboratories Ltd,0.0018
+PTTGC/F,PTT Global Chemical PCL,0.0018
+7984,Kokuyo Co Ltd,0.0018
+2784,Alfresa Holdings Corp,0.0018
+EMMN,Emmi AG,0.0018
+1114,Brilliance China Automotive Holdings Ltd,0.0018
+9995,Remegen Co Ltd,0.0018
+NMDC,NMDC Ltd,0.0018
+TAIBA,Taiba Investments Co,0.0017
+ALSEA*,Alsea SAB de CV,0.0017
+601225,Shaanxi Coal Industry Co Ltd,0.0017
+ZYDUSLIF,Zydus Lifesciences Ltd,0.0017
+PIRAMALF,Piramal Finance Ltd,0.0017
+000792,Qinghai Salt Lake Industry Co Ltd,0.0017
+1193,China Resources Gas Group Ltd,0.0017
+7459,Medipal Holdings Corp,0.0017
+300033,Hithink RoyalFlush Information Network Co Ltd,0.0017
+2492,Walsin Technology Corp,0.0017
+UNOMINDA,UNO Minda Ltd,0.0017
+1888,Kingboard Laminates Holdings Ltd,0.0017
+EGCO/F,Electricity Generating PCL,0.0017
+AXIATA,Axiata Group Bhd,0.0017
+MTS,Metcash Ltd,0.0017
+CXSE3,Caixa Seguridade Participacoes S/A,0.0017
+035250,Kangwon Land Inc,0.0017
+179,Johnson Electric Holdings Ltd,0.0017
+KBANK-R,Kasikornbank PCL,0.0017
+NHPC,NHPC Ltd,0.0017
+LLOYDSME,Lloyds Metals & Energy Ltd,0.0017
+002926,Huaxi Securities Co Ltd,0.0017
+VFQS,Vodafone Qatar PQSC,0.0017
+600418,Anhui Jianghuai Automobile Group Corp Ltd,0.0017
+4202,Daicel Corp,0.0017
+2799,China CITIC Financial Asset Management Co Ltd,0.0017
+ESCORTS,Escorts Kubota Ltd,0.0017
+3048,Bic Camera Inc,0.0017
+TEL,PLDT Inc,0.0017
+8410,Seven Bank Ltd,0.0017
+GARAN,Turkiye Garanti Bankasi AS,0.0017
+2POINTZE,Two Point Zero Group PJSC,0.0017
+ILU,Iluka Resources Ltd,0.0017
+TITC,Titan Cement International SA,0.0017
+600809,Shanxi Xinghuacun Fen Wine Factory Co Ltd,0.0017
+DWS,DWS Group GmbH & Co KGaA,0.0017
+000157,Zoomlion Heavy Industry Science and Technology Co Ltd,0.0017
+5947,Rinnai Corp,0.0017
+000338,Weichai Power Co Ltd,0.0017
+900926,Shanghai Baosight Software Co Ltd,0.0017
+9504,Chugoku Electric Power Co Inc/The,0.0016
+603986,GigaDevice Semiconductor Inc,0.0016
+002129,TCL Zhonghuan Renewable Energy Technology Co Ltd,0.0016
+688008,Montage Technology Co Ltd,0.0016
+MVNE,Mivne Real Estate KD Ltd,0.0016
+2385,Chicony Electronics Co Ltd,0.0016
+600026,COSCO SHIPPING Energy Transportation Co Ltd,0.0016
+600660,Fuyao Glass Industry Group Co Ltd,0.0016
+ATHM,Autohome Inc,0.0016
+FROTO,Ford Otomotiv Sanayi AS,0.0016
+9831,Yamada Holdings Co Ltd,0.0016
+GRF/P,Grifols SA,0.0016
+868,Xinyi Glass Holdings Ltd,0.0016
+1503,Shihlin Electric & Engineering Corp,0.0016
+MABANEE,Mabanee Co KPSC,0.0016
+9008,Keio Corp,0.0016
+8088,Iwatani Corp,0.0016
+ASTRA,Astral Ltd,0.0016
+MRDIY,MR DIY Group M Bhd,0.0016
+9468,Kadokawa Corp,0.0016
+8012,Nagase & Co Ltd,0.0016
+JUBI,Jubilant Foodworks Ltd,0.0016
+002506,GCL System Integration Technology Co Ltd,0.0016
+586,China Conch Venture Holdings Ltd,0.0016
+CRC/F,Central Retail Corp PCL,0.0016
+5938,Lixil Corp,0.0016
+NTPCGREE,NTPC Green Energy Ltd,0.0016
+9412,SKY Perfect JSAT Holdings Inc,0.0016
+MAZDOCKS,Mazagon Dock Shipbuilders Ltd,0.0016
+005940,NH Investment & Securities Co Ltd,0.0016
+6060,ZhongAn Online P&C Insurance Co Ltd,0.0016
+ADES,Ades Holding Co,0.0016
+300433,Lens Technology Co Ltd,0.0016
+600028,China Petroleum & Chemical Corp,0.0016
+UNTR,United Tractors Tbk PT,0.0015
+3311,China State Construction International Holdings Ltd,0.0015
+ENELAM,Enel Americas SA,0.0015
+FLT,Frasers Logistics & Commercial Trust,0.0015
+051900,LG H&H Co Ltd,0.0015
+1860,Toda Corp,0.0015
+7564,Workman Co Ltd,0.0015
+SGM,Sims Ltd,0.0015
+600415,Zhejiang China Commodities City Group Co Ltd,0.0015
+4680,Round One Corp,0.0015
+000783,Changjiang Securities Co Ltd,0.0015
+Q*,Qualitas Controladora SAB de CV,0.0015
+011780,Kumho Petrochemical Co Ltd,0.0015
+RVNL,Rail Vikas Nigam Ltd,0.0015
+2327,NS Solutions Corp,0.0015
+CTPNV,CTP NV,0.0015
+9364,Kamigumi Co Ltd,0.0015
+4733,OBIC Business Consultants Co Ltd,0.0015
+5483,Sino-American Silicon Products Inc,0.0015
+600188,Yankuang Energy Group Co Ltd,0.0015
+002027,Focus Media Information Technology Co Ltd,0.0015
+316,Orient Overseas International Ltd,0.0015
+000039,China International Marine Containers Group Co Ltd,0.0015
+KLRHO,Kiler Holding AS,0.0015
+FNH,Fraser & Neave Holdings Bhd,0.0015
+2371,Kakaku.com Inc,0.0015
+TLX,Telix Pharmaceuticals Ltd,0.0015
+600352,Zhejiang Longsheng Group Co Ltd,0.0015
+600195,China Animal Husbandry Industry Co Ltd,0.0015
+ORA,Orora Ltd,0.0015
+6186,China Feihe Ltd,0.0015
+OFSS,Oracle Financial Services Software Ltd,0.0015
+066575,LG Electronics Inc,0.0015
+300296,Leyard Optoelectronic Co Ltd,0.0015
+8464,Nien Made Enterprise Co Ltd,0.0015
+YTLP,YTL Power International Bhd,0.0015
+SMFT3,Smartfit Escola de Ginastica e Danca SA,0.0015
+2354,Foxconn Technology Co Ltd,0.0014
+7211,Mitsubishi Motors Corp,0.0014
+TCOM,Tata Communications Ltd,0.0014
+177,Jiangsu Expressway Co Ltd,0.0014
+RLX,RLX Technology Inc,0.0014
+6436,Amano Corp,0.0014
+551,Yue Yuen Industrial Holdings Ltd,0.0014
+4666,Park24 Co Ltd,0.0014
+KALYANKJ,Kalyan Jewellers India Ltd,0.0014
+900912,Shanghai Waigaoqiao Free Trade Zone Group Co Ltd,0.0014
+900948,Inner Mongolia Yitai Coal Co Ltd,0.0014
+3132,Macnica Holdings Inc,0.0014
+KAYNES,Kaynes Technology India Ltd,0.0014
+FLT,Flight Centre Travel Group Ltd,0.0014
+1585,Yadea Group Holdings Ltd,0.0014
+000568,Luzhou Laojiao Co Ltd,0.0014
+DIA,DiaSorin SpA,0.0014
+TAVHL,TAV Havalimanlari Holding AS,0.0014
+TFG,Foschini Group Ltd,0.0014
+PETKM,Petkim Petrokimya Holding AS,0.0014
+6324,Harmonic Drive Systems Inc,0.0014
+417A,Blue Zones Holdings Co Ltd,0.0014
+VOLCARB,Volvo Car AB,0.0014
+4516,Nippon Shinyaku Co Ltd,0.0014
+SISE,Turkiye Sise ve Cam Fabrikalari AS,0.0014
+CUAN,Petrindo Jaya Kreasi Tbk PT,0.0014
+PGOLD,Puregold Price Club Inc,0.0014
+DALBHARA,Dalmia Bharat Ltd,0.0014
+ABCAP,Aditya Birla Capital Ltd,0.0014
+7282,Toyoda Gosei Co Ltd,0.0014
+1513,Livzon Pharmaceutical Group Inc,0.0014
+2009,BBMG Corp,0.0014
+600176,China Jushi Co Ltd,0.0014
+1385,Shanghai Fudan Microelectronics Group Co Ltd,0.0014
+600320,Shanghai Zhenhua Heavy Industries Co Ltd,0.0014
+1359,China Cinda Asset Management Co Ltd,0.0014
+011790,SKC Co Ltd,0.0014
+1772,Ganfeng Lithium Group Co Ltd,0.0014
+081660,Fila Holdings Corp,0.0014
+3401,Teijin Ltd,0.0014
+IRFC,Indian Railway Finance Corp Ltd,0.0014
+PATANJAL,Patanjali Foods Ltd,0.0014
+600887,Inner Mongolia Yili Industrial Group Co Ltd,0.0014
+8056,BIPROGY Inc,0.0014
+6505,Formosa Petrochemical Corp,0.0014
+BBL/F,Bangkok Bank PCL,0.0014
+17,New World Development Co Ltd,0.0014
+NATU3,Natura Cosmeticos SA,0.0014
+2883,China Oilfield Services Ltd,0.0014
+4902,Konica Minolta Inc,0.0014
+9045,Keihan Holdings Co Ltd,0.0014
+CRISIL,CRISIL Ltd,0.0014
+4194,Visional Inc,0.0014
+3635,Koei Tecmo Holdings Co Ltd,0.0014
+BAJAJHFL,New Issuer: BB Company ID:27928662,0.0014
+CPIN,Charoen Pokphand Indonesia Tbk PT,0.0013
+1833,Ping An Healthcare and Technology Co Ltd,0.0013
+BIL,Balkrishna Industries Ltd,0.0013
+HLUNB,H Lundbeck A/S,0.0013
+LLC,Lendlease Corp Ltd,0.0013
+ALDREES,Aldrees Petroleum and Transport Services Co,0.0013
+CMPC,Empresas CMPC SA,0.0013
+002038,Beijing SL Pharmaceutical Co Ltd,0.0013
+QEWS,Nebras Energy,0.0013
+GICRE,General Insurance Corp of India,0.0013
+HLBK,Hong Leong Bank Bhd,0.0013
+ZAINKSA,Mobile Telecommunications Co Saudi Arabia,0.0013
+1066,Shandong Weigao Group Medical Polymer Co Ltd,0.0013
+601127,Seres Group Co Ltd,0.0013
+002352,SF Holding Co Ltd,0.0013
+BHARTIHE,New Issuer: BB Company ID:21672911,0.0013
+601088,China Shenhua Energy Co Ltd,0.0013
+489790,Hanwha Industrial Solutions Co Ltd/ New,0.0013
+3291,Iida Group Holdings Co Ltd,0.0013
+GBK,Gulf Bank KSCP,0.0013
+2433,Hakuhodo DY Holdings Inc,0.0013
+AGILITY,Agility Global PLC,0.0013
+GGPS3,GPS Participacoes e Empreendimentos SA,0.0013
+078930,GS Holdings Corp,0.0013
+601998,China CITIC Bank Corp Ltd,0.0013
+OBER,Oberoi Realty Ltd,0.0013
+853,Microport Scientific Corp,0.0013
+600886,SDIC Power Holdings Co Ltd,0.0013
+BEM/F,Bangkok Expressway & Metro PCL,0.0013
+002380,KCC Corp,0.0013
+QFIN,Qfin Holdings Inc,0.0013
+9989,Sundrug Co Ltd,0.0013
+002203,Zhejiang Hailiang Co Ltd,0.0013
+JOYY,JOYY Inc,0.0013
+ACC,ACC Ltd,0.0013
+FTAL,Fattal Holdings 1998 Ltd,0.0013
+300442,Range Intelligent Computing Technology Group Co Ltd,0.0013
+772,China Literature Ltd,0.0013
+051905,LG H&H Co Ltd,0.0013
+TELX,Tata Elxsi Ltd,0.0012
+688521,Verisilicon Microelectronics Shanghai Co Ltd,0.0012
+8986,Daiwa Securities Living Investments Corp,0.0012
+600516,Fangda Carbon New Material Co Ltd,0.0012
+POONAWAL,Poonawalla Fincorp Ltd,0.0012
+9065,Sankyu Inc,0.0012
+4716,Oracle Corp Japan,0.0012
+6849,Nihon Kohden Corp,0.0012
+9006,Keikyu Corp,0.0012
+INDF,Indofood Sukses Makmur Tbk PT,0.0012
+6655,Huaxin Building Materials Group Co Ltd,0.0012
+1908,C&D International Investment Group Ltd,0.0012
+RA,Regional SAB de CV,0.0012
+DLG,Dialog Group Bhd,0.0012
+IRCTC,Indian Railway Catering & Tourism Corp Ltd,0.0012
+ASTOR,Astor Transformator Enerji Turizm Insaat Ve Petrol Sanayi Ticaret AS,0.0012
+DIF/F,Digital Telecommunications Infrastructure Fund,0.0012
+CCOLA,Coca-Cola Icecek AS,0.0012
+NHC,New Hope Corp Ltd,0.0012
+300408,Chaozhou Three-Circle Group Co Ltd,0.0012
+CDSL,Central Depository Services India Ltd,0.0012
+601608,CITIC Heavy Industries Co Ltd,0.0012
+601816,Beijing-Shanghai High Speed Railway Co Ltd,0.0012
+601238,Guangzhou Automobile Group Co Ltd,0.0012
+600183,Shengyi Technology Co Ltd,0.0012
+1797,East Buy Holding Ltd,0.0012
+601111,Air China Ltd,0.0012
+2196,Shanghai Fosun Pharmaceutical Group Co Ltd,0.0012
+688111,Beijing Kingsoft Office Software Inc,0.0012
+601808,China Oilfield Services Ltd,0.0012
+COCHIN,Cochin Shipyard Ltd,0.0012
+600436,Zhangzhou Pientzehuang Pharmaceutical Co Ltd,0.0012
+3397,Toridoll Holdings Corp,0.0012
+CMIG3,Cia Energetica de Minas Gerais,0.0012
+SIIG,Saudi Industrial Investment Group,0.0012
+601881,China Galaxy Securities Co Ltd,0.0012
+601995,China International Capital Corp Ltd,0.0012
+300015,Aier Eye Hospital Group Co Ltd,0.0012
+9706,Japan Airport Terminal Co Ltd,0.0012
+601100,Jiangsu Hengli Hydraulic Co Ltd,0.0012
+6098,Country Garden Services Holdings Co Ltd,0.0012
+3349,Cosmos Pharmaceutical Corp,0.0012
+MONET,Moneta Money Bank AS,0.0012
+601788,Everbright Securities Co Ltd,0.0012
+392,Beijing Enterprises Holdings Ltd,0.0012
+2380,China Power International Development Ltd,0.0012
+006280,Green Cross Corp/South Korea,0.0012
+PUREHEAL,Pure Health Holding PJSC,0.0012
+CCRI,Container Corp Of India Ltd,0.0012
+NESZ,Nestle Malaysia Bhd,0.0012
+293,Cathay Pacific Airways Ltd,0.0012
+ATGL,Adani Total Gas Ltd,0.0012
+BRGR,Berger Paints India Ltd,0.0012
+3774,Internet Initiative Japan Inc,0.0011
+601988,Bank of China Ltd,0.0011
+87,Swire Pacific Ltd,0.0011
+1055,China Southern Airlines Co Ltd,0.0011
+8964,Frontier Real Estate Investment Corp,0.0011
+8111,Goldwin Inc,0.0011
+3396,Legend Holdings Corp,0.0011
+8967,Japan Logistics Fund Inc,0.0011
+SIBC,Saudi Investment Bank/The,0.0011
+6088,FIT Hon Teng Ltd,0.0011
+603288,Foshan Haitian Flavouring & Food Co Ltd,0.0011
+CIBEST,Grupo Cibest SA,0.0011
+600893,AECC Aviation Power Co Ltd,0.0011
+5463,Maruichi Steel Tube Ltd,0.0011
+688385,Shanghai Fudan Microelectronics Group Co Ltd,0.0011
+AGUAS/A,Aguas Andinas SA,0.0011
+GP,Godfrey Phillips India Ltd,0.0011
+AMR,Americana Restaurants International PLC - Foreign Co,0.0011
+2811,Kagome Co Ltd,0.0011
+23,Bank of East Asia Ltd/The,0.0011
+1072,Dongfang Electric Corp Ltd,0.0011
+600295,Inner Mongolia ERDOS Resources Co Ltd,0.0011
+DUBK,Dukhan Bank,0.0011
+SCHFL,Schaeffler India Ltd,0.0011
+2357,AviChina Industry & Technology Co Ltd,0.0011
+TOP/F,Thai Oil PCL,0.0011
+601012,LONGi Green Energy Technology Co Ltd,0.0011
+BOI,Bank of India,0.0011
+601577,Bank of Changsha Co Ltd,0.0011
+EMPOWER,Emirates Central Cooling Systems Corp,0.0011
+2377,Micro-Star International Co Ltd,0.0011
+600016,China Minsheng Banking Corp Ltd,0.0011
+1318,Mao Geping Cosmetics Co LTD,0.0011
+3M,3M India Ltd,0.0011
+CCU,Cia Cervecerias Unidas SA,0.0011
+450080,Ecopro Materials Co Ltd,0.0011
+BDL,Bharat Dynamics Ltd,0.0011
+000685,Zhongshan Public Utilities Group Co Ltd,0.0011
+5269,ASMedia Technology Inc,0.0011
+ARI,African Rainbow Minerals Ltd,0.0011
+QFLS,Qatar Fuel QSC,0.0011
+FIE,Fielmann Group AG,0.0011
+INKP,Indah Kiat Pulp & Paper Tbk PT,0.0011
+1958,BAIC Motor Corp Ltd,0.0011
+DANHOS13,Concentradora Fibra Danhos SA de CV,0.0011
+3471,Mitsui Fudosan Logistics Park Inc,0.0011
+2050,Zhejiang Sanhua Intelligent Controls Co Ltd,0.0011
+6066,CSC Financial Co Ltd,0.001
+5214,Nippon Electric Glass Co Ltd,0.001
+INL,Investec Ltd,0.001
+2689,Nine Dragons Paper Holdings Ltd,0.001
+FLUOROCH,Gujarat Fluorochemicals Ltd,0.001
+BANDHAN,Bandhan Bank Ltd,0.001
+GLO,Globe Telecom Inc,0.001
+4967,Kobayashi Pharmaceutical Co Ltd,0.001
+600089,TBEA Co Ltd,0.001
+601222,Jiangsu Linyang Energy Co Ltd,0.001
+9048,Nagoya Railroad Co Ltd,0.001
+SAL,SAL Saudi Logistics Services,0.001
+377300,Kakaopay Corp,0.001
+300014,Eve Energy Co Ltd,0.001
+6951,Jeol Ltd,0.001
+Eurazeo SE,Eurazeo SE,0.001
+601766,CRRC Corp Ltd,0.001
+204320,HL Mando Co Ltd,0.001
+Sodexo SA,Sodexo SA,0.001
+BDMS-R,Bangkok Dusit Medical Services PCL,0.001
+KPITTECH,KPIT Technologies Ltd,0.001
+300498,Wens Foodstuff Group Co Ltd,0.001
+RGN,Region RE Ltd,0.001
+KREIT,Keppel REIT,0.001
+4922,Kose Holdings Corp,0.001
+600010,Inner Mongolia BaoTou Steel Union Co Ltd,0.001
+600674,Sichuan Chuantou Energy Co Ltd,0.001
+PETD,Petronas Dagangan Bhd,0.001
+URC,Universal Robina Corp,0.001
+ICBP,Indofood CBP Sukses Makmur Tbk PT,0.001
+030000,Cheil Worldwide Inc,0.001
+000625,Chongqing Changan Automobile Co Ltd,0.001
+601021,Spring Airlines Co Ltd,0.001
+002050,Zhejiang Sanhua Intelligent Controls Co Ltd,0.001
+2531,Takara Holdings Inc,0.001
+BJAZ,Bank Al-Jazira,0.001
+NETLINK,NETLINK NBN TRUST,0.001
+371,Beijing Enterprises Water Group Ltd,0.001
+YAL,Yancoal Australia Ltd,0.001
+1060,Damai Entertainment Holdings Ltd,0.001
+CHDRAUIB,Grupo Comercial Chedraui SA de CV,0.001
+AKSEN,Aksa Enerji Uretim AS,0.001
+AFX,Carl Zeiss Meditec AG,0.001
+ASTRA,Astra Industrial Group,0.001
+000425,XCMG Construction Machinery Co Ltd,0.001
+603799,Zhejiang Huayou Cobalt Co Ltd,0.001
+IGL,Indraprastha Gas Ltd,0.001
+DMP,Domino's Pizza Enterprises Ltd,0.001
+601969,Hainan Mining Co Ltd,0.001
+MOUWASAT,Mouwasat Medical Services Co,0.001
+139480,E-MART Inc,0.001
+601360,360 Security Technology Inc,0.001
+NARH,Narayana Hrudayalaya Ltd,0.001
+4530,Hisamitsu Pharmaceutical Co Inc,0.001
+600029,China Southern Airlines Co Ltd,0.001
+000547,Addsino Co Ltd,0.001
+263750,Pearl Abyss Corp,0.001
+1071,Huadian Power International Corp Ltd,0.001
+RYM,Ryman Healthcare Ltd,0.001
+601298,Qingdao Port International Co Ltd,0.001
+ELPE,HELLENiQ ENERGY Holdings S.A.,0.0009
+PREMIERE,New Issuer: BB Company ID:20732815,0.0009
+MOFS,Motilal Oswal Financial Services Ltd,0.0009
+9910,Feng TAY Enterprise Co Ltd,0.0009
+ARCLK,Arcelik AS,0.0009
+002304,Jiangsu Yanghe Distillery Co Ltd,0.0009
+303,VTech Holdings Ltd,0.0009
+EXID,Exide Industries Ltd,0.0009
+1COV,Covestro AG,0.0009
+600025,Huaneng Lancang River Hydropower Inc,0.0009
+921,Hisense Home Appliances Group Co Ltd,0.0009
+BPT,Beach Energy Ltd,0.0009
+BOROUGE,Borouge PLC,0.0009
+ENRG,Energix-Renewable Energies Ltd,0.0009
+000408,Zangge Mining Co Ltd,0.0009
+600820,Shanghai Tunnel Engineering Co Ltd,0.0009
+601689,Ningbo Tuopu Group Co Ltd,0.0009
+EKGYO,Emlak Konut Gayrimenkul Yatirim Ortakligi AS,0.0009
+101,Hang Lung Properties Ltd,0.0009
+SIPCHEM,Sahara International Petrochemical Co,0.0009
+817,China Jinmao Holdings Group Ltd,0.0009
+000651,Gree Electric Appliances Inc of Zhuhai,0.0009
+600673,Guangdong HEC Technology Holding Co Ltd,0.0009
+DQ,Daqo New Energy Corp,0.0009
+3618,Chongqing Rural Commercial Bank Co Ltd,0.0009
+022100,Posco DX Co Ltd,0.0009
+QUINENC,Quinenco SA,0.0009
+011170,Lotte Chemical Corp,0.0009
+GOAU4,Metalurgica Gerdau SA,0.0009
+ORBIA*,Orbia Advance Corp SAB de CV,0.0009
+300751,Suzhou Maxwell Technologies Co Ltd,0.0009
+002625,Kuang-Chi Technologies Co Ltd,0.0009
+GENT,Genting Bhd,0.0009
+6781,Advanced Energy Solution Holding Co Ltd,0.0009
+JFC,Jollibee Foods Corp,0.0009
+YZJFH,Yangzijiang Financial Holding Ltd,0.0009
+9301,Mitsubishi Logistics Corp,0.0009
+JAMJOOMP,Jamjoom Pharmaceuticals Factory Co,0.0009
+CATERING,Catrion Catering Holding Co,0.0009
+CSAN3,Cosan SA,0.0009
+PPT,Perpetual Ltd,0.0009
+ISAT,Indosat Tbk PT,0.0009
+753,Air China Ltd,0.0009
+656,Fosun International Ltd,0.0009
+200596,Anhui Gujing Distillery Co Ltd,0.0009
+PGSUS,Pegasus Hava Tasimaciligi AS,0.0009
+601006,Daqin Railway Co Ltd,0.0009
+2202,China Vanke Co Ltd,0.0009
+KLBF,Kalbe Farma Tbk PT,0.0009
+4114,Nippon Shokubai Co Ltd,0.0009
+9696,Tianqi Lithium Corp,0.0009
+PGAS,Perusahaan Gas Negara Persero Tbk PT,0.0009
+600011,Huaneng Power International Inc,0.0009
+600648,Shanghai Waigaoqiao Free Trade Zone Group Co Ltd,0.0009
+2282,MGM China Holdings Ltd,0.0009
+IVL/F,Indorama Ventures PCL,0.0009
+AIAE,AIA Engineering Ltd,0.0009
+002142,Bank of Ningbo Co Ltd,0.0009
+DIC,Dubai Investments PJSC,0.0009
+JGS,JG Summit Holdings Inc,0.0009
+600905,China Three Gorges Renewables Group Co Ltd,0.0009
+1276,Jiangsu Hengrui Pharmaceuticals Co Ltd,0.0009
+688347,Hua Hong Semiconductor Ltd,0.0009
+2451,Transcend Information Inc,0.0009
+605117,Ningbo Deye Technology Co Ltd,0.0009
+GCC*,GCC SAB de CV,0.0009
+BBL-R,Bangkok Bank PCL,0.0009
+LIIL,Linde India Ltd,0.0008
+600808,Maanshan Iron & Steel Co Ltd,0.0008
+002600,Lingyi iTech Guangdong Co,0.0008
+002966,Bank of Suzhou Co Ltd,0.0008
+2386,Sinopec Engineering Group Co Ltd,0.0008
+EMTK,Elang Mahkota Teknologi Tbk PT,0.0008
+4966,Parade Technologies Ltd,0.0008
+200012,CSG Holding Co Ltd,0.0008
+ARTO,Aarti Industries Ltd,0.0008
+688072,Piotech Inc,0.0008
+LH/F,Land & Houses PCL,0.0008
+601212,Baiyin Nonferrous Group Co Ltd,0.0008
+1876,Budweiser Brewing Co APAC Ltd,0.0008
+600350,Shandong Hi-speed Co Ltd,0.0008
+002466,Tianqi Lithium Corp,0.0008
+8282,K's Holdings Corp,0.0008
+301308,Shenzhen Longsys Electronics Co Ltd,0.0008
+600104,SAIC Motor Corp Ltd,0.0008
+9044,Nankai Electric Railway Co Ltd,0.0008
+023530,Lotte Shopping Co Ltd,0.0008
+ADPORTS,Abu Dhabi Ports Co PJSC,0.0008
+MGROS,Migros Ticaret AS,0.0008
+IRB,IRB Infrastructure Developers Ltd,0.0008
+3759,Pharmaron Beijing Co Ltd,0.0008
+HMPRO/F,Home Product Center PCL,0.0008
+HMN,Emami Ltd,0.0008
+1508,China Reinsurance Group Corp,0.0008
+GQG,GQG Partners Inc,0.0008
+002390,Guizhou Xinbang Pharmaceutical Co Ltd,0.0008
+000089,Shenzhen Airport Co Ltd,0.0008
+ADRO,Adaro Energy Indonesia Tbk PT,0.0008
+548,Shenzhen Expressway Corp Ltd,0.0008
+600050,China United Network Communications Ltd,0.0008
+002230,Iflytek Co Ltd,0.0008
+600037,Beijing Gehua CATV Network Co Ltd,0.0008
+600085,Beijing Tong Ren Tang Co Ltd,0.0008
+GLXO,GlaxoSmithKline Pharmaceuticals Ltd,0.0008
+DFI,DFI Retail Group Holdings Ltd,0.0008
+KTC/F,Krungthai Card PCL,0.0008
+KRDMA,Kardemir Karabuk Demir Celik Sanayi ve Ticaret AS,0.0008
+AEFES,Anadolu Efes Biracilik Ve Malt Sanayii AS,0.0008
+Eurazeo SE,Eurazeo SE,0.0008
+RYSAS,Reysas Tasimacilik ve Lojistik Ticaret AS,0.0008
+600160,Zhejiang Juhua Co Ltd,0.0008
+PASEU,New Issuer: BB Company ID:67720311,0.0008
+RF,Eurazeo SE,0.0008
+6693,Chifeng Jilong Gold Mining Co Ltd,0.0008
+RBK,RBL Bank Ltd,0.0008
+DWNI,Deutsche Wohnen SE,0.0008
+6963,Sunshine Insurance Group Co Ltd,0.0008
+OR/F,PTT Oil & Retail Business PCL,0.0008
+SYNG,Syngene International Ltd,0.0008
+HUDCO,Housing & Urban Development Corp Ltd,0.0008
+CPAXT/F,CP AXTRA PCL,0.0008
+220,Uni-President China Holdings Ltd,0.0008
+2264,Morinaga Milk Industry Co Ltd,0.0008
+3996,China Energy Engineering Corp Ltd,0.0008
+001450,Hyundai Marine & Fire Insurance Co Ltd,0.0008
+SUN,Suntec Real Estate Investment Trust,0.0008
+TU/F,Thai Union Group PCL,0.0008
+5471,Daido Steel Co Ltd,0.0008
+BANPU/F,Banpu PCL,0.0008
+GUBRF,Gubre Fabrikalari TAS,0.0008
+3994,Money Forward Inc,0.0008
+BRES,Barwa Real Estate Co,0.0008
+1579,Yihai International Holding Ltd,0.0008
+601009,Bank of Nanjing Co Ltd,0.0008
+000728,Guoyuan Securities Co Ltd,0.0007
+6110,Topsports International Holdings Ltd,0.0007
+LUBEREF,Saudi Aramco Base Oil Co,0.0007
+4816,Toei Animation Co Ltd,0.0007
+6806,Shenwan Hongyuan Group Co Ltd,0.0007
+467,United Energy Group Ltd,0.0007
+DALLAH,Dallah Healthcare Co,0.0007
+300251,Beijing Enlight Media Co Ltd,0.0007
+ISAE4,CTEEP-Cia de Transmissao de Energia Eletrica Paulista,0.0007
+000538,Yunnan Baiyao Group Co Ltd,0.0007
+002080,Sinoma Science & Technology Co Ltd,0.0007
+SOLUTION,Arabian Internet & Communications Services Co,0.0007
+601229,Bank of Shanghai Co Ltd,0.0007
+TALABAT,New Issuer: BB Company ID:72035566,0.0007
+SEB SA,SEB SA,0.0007
+090435,Amorepacific Corp,0.0007
+874,Guangzhou Baiyunshan Pharmaceutical Holdings Co Ltd,0.0007
+EYDAP,Athens Water Supply & Sewage Co SA,0.0007
+200581,Weifu High-Technology Group Co Ltd,0.0007
+956,China Suntien Green Energy Corp Ltd,0.0007
+001965,China Merchants Expressway Network & Technology Holdings Co Ltd,0.0007
+300757,RoboTechnik Intelligent Technology Co Ltd,0.0007
+600346,Hengli Petrochemical Co Ltd,0.0007
+2222,Kotobuki Spirits Co Ltd,0.0007
+000807,Yunnan Aluminium Co Ltd,0.0007
+3279,Activia Properties Inc,0.0007
+601607,Shanghai Pharmaceuticals Holding Co Ltd,0.0007
+881,Zhongsheng Group Holdings Ltd,0.0007
+6178,Everbright Securities Co Ltd,0.0007
+SASA,Sasa Polyester Sanayi AS,0.0007
+251270,Netmarble Corp,0.0007
+1999,Man Wah Holdings Ltd,0.0007
+SGS,Saudi Ground Services Co,0.0007
+NMDC,NMDC Group PJSC,0.0007
+DN,Deepak Nitrite Ltd,0.0007
+002236,Zhejiang Dahua Technology Co Ltd,0.0007
+3347,Hangzhou Tigermed Consulting Co Ltd,0.0007
+UNVR,Unilever Indonesia Tbk PT,0.0007
+LICHF,LIC Housing Finance Ltd,0.0007
+1128,Wynn Macau Ltd,0.0007
+AKER,Aker ASA,0.0007
+688235,BeOne Medicines Ltd,0.0007
+601872,China Merchants Energy Shipping Co Ltd,0.0007
+4587,PeptiDream Inc,0.0007
+300604,Hangzhou Chang Chuan Technology Co Ltd,0.0007
+2606,U-Ming Marine Transport Corp,0.0007
+600438,Tongwei Co Ltd,0.0007
+165,China Everbright Ltd,0.0007
+NLC,NLC India Ltd,0.0007
+GPSC/F,Global Power Synergy PCL,0.0007
+6952,Casio Computer Co Ltd,0.0007
+STARHEAL,Star Health & Allied Insurance Co Ltd,0.0007
+DLPL,Dr Lal PathLabs Ltd,0.0007
+CBG/F,Carabao Group PCL,0.0007
+IQ,iQIYI Inc,0.0007
+000066,China Greatwall Technology Group Co Ltd,0.0007
+6592,Mabuchi Motor Co Ltd,0.0007
+002241,GoerTek Inc,0.0007
+002958,Qingdao Rural Commercial Bank Corp,0.0007
+600177,Youngor Fashion Co Ltd,0.0007
+1316,Nexteer Automotive Group Ltd,0.0006
+MAGEN,Margun Enerji Uretim Sanayi VE Ticaret AS,0.0006
+2498,HTC Corp,0.0006
+600012,Anhui Expressway Co Ltd,0.0006
+002311,Guangdong Haid Group Co Ltd,0.0006
+601865,Flat Glass Group Co Ltd,0.0006
+600848,Shanghai Lingang Holdings Corp Ltd,0.0006
+688331,Remegen Co Ltd,0.0006
+9921,Giant Manufacturing Co Ltd,0.0006
+AWL,Adani Wilmar Ltd,0.0006
+MTEL,Dayamitra Telekomunikasi PT,0.0006
+002709,Guangzhou Tinci Materials Technology Co Ltd,0.0006
+002353,Yantai Jereh Oilfield Services Group Co Ltd,0.0006
+3466,LaSalle Logiport REIT,0.0006
+4205,Zeon Corp,0.0006
+ARCCI,Al Rajhi Co for Co-operative Insurance,0.0006
+2607,Fuji Oil Holdings Inc,0.0006
+601898,China Coal Energy Co Ltd,0.0006
+004370,NongShim Co Ltd,0.0006
+688126,National Silicon Industry Group Co Ltd,0.0006
+ERICA,Telefonaktiebolaget LM Ericsson,0.0006
+3969,China Railway Signal & Communication Corp Ltd,0.0006
+601077,Chongqing Rural Commercial Bank Co Ltd,0.0006
+SAVOLA,Savola Group/The,0.0006
+IREDA,Indian Renewable Energy Development Agency Ltd,0.0006
+MAVI,Mavi Giyim Sanayi Ve Ticaret AS,0.0006
+000559,Wanxiang Qianchao Co Ltd,0.0006
+ANE,Corp ACCIONA Energias Renovables SA,0.0006
+RESEARCH,Saudi Research & Media Group,0.0006
+KAYAN,Saudi Kayan Petrochemical Co,0.0006
+601696,BOC International China Co Ltd,0.0006
+GENM,Genting Malaysia Bhd,0.0006
+HEXT,Hexaware Technologies Ltd,0.0006
+SLCE3,SLC Agricola SA,0.0006
+1618,Metallurgical Corp of China Ltd,0.0006
+UBBL,United Breweries Ltd,0.0006
+282330,BGF retail Co Ltd,0.0006
+EL,Societatea Energetica Electrica SA,0.0006
+000880,Hanwha Corp,0.0006
+601179,China XD Electric Co Ltd,0.0006
+TMX,Thermax Ltd,0.0006
+002385,Beijing Dabeinong Technology Group Co Ltd,0.0006
+EXCL,XL Axiata Tbk PT,0.0006
+MFG,Magellan Financial Group Ltd,0.0006
+LTTS,L&T Technology Services Ltd,0.0006
+4272,Nippon Kayaku Co Ltd,0.0006
+002195,Shanghai Stonehill Technology Co Ltd,0.0006
+603369,Jiangsu King's Luck Brewery JSC Ltd,0.0006
+603893,Rockchip Electronics Co Ltd,0.0006
+NAHDI,Nahdi Medical Co,0.0006
+601669,Power Construction Corp of China Ltd,0.0006
+CZG,Colt CZ Group SE,0.0006
+000977,IEIT Systems Co Ltd,0.0006
+002036,LianChuang Electronic Technology Co Ltd,0.0006
+598,Sinotrans Ltd,0.0006
+SADAFCO,Saudia Dairy & Foodstuff Co,0.0006
+603296,Huaqin Technology Co Ltd,0.0006
+LU,Lufax Holding Ltd,0.0006
+CSTRL,Castrol India Ltd,0.0006
+7164,Zenkoku Hosho Co Ltd,0.0006
+WHIRL,Whirlpool of India Ltd,0.0006
+4483,JMDC Inc,0.0006
+TOPG,Top Glove Corp Bhd,0.0006
+6753,Sharp Corp/Japan,0.0006
+TLI/F,Thai Life Insurance PCL,0.0006
+688249,Nexchip Semiconductor Corp,0.0006
+036460,Korea Gas Corp,0.0006
+COLBUN,Colbun SA,0.0006
+TRMET,TR Anadolu Metal Madencilik Isletmeleri AS,0.0006
+Z,Zee Entertainment Enterprises Ltd,0.0006
+MKHZN,Agility Public Warehousing Co KSCC,0.0006
+600835,Shanghai Mechanical and Electrical Industry Co Ltd,0.0006
+AGHOL,AG Anadolu Grubu Holding AS,0.0006
+000596,Anhui Gujing Distillery Co Ltd,0.0006
+600021,Shanghai Electric Power Co Ltd,0.0006
+AURE3,Auren Energia SA,0.0006
+302440,SK Bioscience Co Ltd,0.0005
+688036,Shenzhen Transsion Holdings Co Ltd,0.0005
+6103,OKUMA Corp,0.0005
+EXTRA,United Electronics Co,0.0005
+002429,Shenzhen MTC Co Ltd,0.0005
+OSP/F,Osotspa PCL,0.0005
+002558,Giant Network Group Co Ltd,0.0005
+AWC/F,Asset World Corp PCL,0.0005
+8060,Canon Marketing Japan Inc,0.0005
+7240,NOK Corp,0.0005
+991,Datang International Power Generation Co Ltd,0.0005
+002044,Meinian Onehealth Healthcare Holdings Co Ltd,0.0005
+123,Yuexiu Property Co Ltd,0.0005
+688002,Raytron Technology Co Ltd,0.0005
+600096,Yunnan Yuntianhua Co Ltd,0.0005
+900947,Shanghai Zhenhua Heavy Industries Co Ltd,0.0005
+601992,BBMG Corp,0.0005
+CENER,Cenergy Holdings SA,0.0005
+600795,GD Power Development Co Ltd,0.0005
+3234,Mori Hills REIT Investment Corp,0.0005
+600588,Yonyou Network Technology Co Ltd,0.0005
+000009,China Baoan Group Co Ltd,0.0005
+RATCH/F,Ratch Group PCL,0.0005
+NCKL,Trimegah Bangun Persada Tbk PT,0.0005
+002001,Zhejiang NHU Co Ltd,0.0005
+ALVO,Alvotech SA,0.0005
+PHX,Phoenix Group PLC,0.0005
+688702,New Issuer: BB Company ID:37276143,0.0005
+004990,Lotte Corp,0.0005
+ENDU,Endurance Technologies Ltd,0.0005
+PSSA3,Porto Seguro SA,0.0005
+000988,Hgtech Co Ltd,0.0005
+000831,China Rare Earth Resources And Technology Co Ltd,0.0005
+9898,Weibo Corp,0.0005
+2039,China International Marine Containers Group Co Ltd,0.0005
+300803,Beijing Compass Technology Development Co Ltd,0.0005
+FLYNAS,flynas Co SJSC,0.0005
+AOTHAIM,Abdullah Al Othaim Markets Co,0.0005
+TATATECH,Tata Technologies Ltd,0.0005
+4118,Kaneka Corp,0.0005
+4208,UBE Corp,0.0005
+CSNA3,Cia Siderurgica Nacional SA,0.0005
+STRS,Strauss Group Ltd,0.0005
+570,China Traditional Chinese Medicine Holdings Co Ltd,0.0005
+1199,COSCO SHIPPING Ports Ltd,0.0005
+603228,Shenzhen Kinwong Electronic Co Ltd,0.0005
+576,Zhejiang Expressway Co Ltd,0.0005
+002156,TongFu Microelectronics Co Ltd,0.0005
+RYGYO,Reysas Gayrimenkul Yatirim Ortakligi AS,0.0005
+601727,Shanghai Electric Group Co Ltd,0.0005
+ALARABIA,Arabian Contracting Services Co,0.0005
+2186,Luye Pharma Group Ltd,0.0005
+Sodexo SA,Sodexo SA,0.0005
+600918,Zhongtai Securities Co Ltd,0.0005
+MPARK,MLP Saglik Hizmetleri AS,0.0005
+APPC,Advanced Petrochemical Co,0.0005
+139130,DGB Financial Group Inc,0.0005
+8086,Nipro Corp,0.0005
+002459,JA Solar Technology Co Ltd,0.0005
+PFGRUPSU,Grupo de Inversiones Suramericana SA,0.0005
+1414,SHO-BOND Holdings Co Ltd,0.0005
+688223,Jinko Solar Co Ltd,0.0005
+GMAT3,Grupo Mateus SA,0.0005
+SJVN,SJVN Ltd,0.0005
+2206,Ezaki Glico Co Ltd,0.0005
+INTP,Indocement Tunggal Prakarsa Tbk PT,0.0005
+4743,Oneness Biotech Co Ltd,0.0005
+688047,Loongson Technology Corp Ltd,0.0005
+000617,CNPC Capital Co Ltd,0.0005
+3697,SHIFT Inc,0.0005
+008770,Hotel Shilla Co Ltd,0.0005
+600039,Sichuan Road and Bridge Group Co Ltd,0.0005
+688506,Sichuan Biokin Pharmaceutical Co Ltd,0.0005
+900909,Shanghai Huayi Group Co Ltd,0.0005
+6613,Lens Technology Co Ltd,0.0005
+1368,Xtep International Holdings Ltd,0.0005
+600580,Wolong Electric Group Co Ltd,0.0005
+FAKEEHCA,New Issuer: BB Company ID:71589552,0.0005
+601991,Datang International Power Generation Co Ltd,0.0005
+PRESIGHT,Presight AI Holding PLC,0.0005
+GDSP,Godrej Industries Ltd,0.0005
+SRE*,Sempra,0.0005
+BRSAN,Borusan Birlesik Boru Fabrikalari Sanayi ve Ticaret AS,0.0005
+301269,Empyrean Technology Co Ltd,0.0005
+688183,Shengyi Electronics Co Ltd,0.0005
+CENCOMAL,Cencosud Shopping SA,0.0005
+FESTI,Festi hf,0.0005
+VAPORES,Cia Sud Americana de Vapores SA,0.0005
+LEEJAM,Leejam Sports Co JSC,0.0005
+639,Shougang Fushan Resources Group Ltd,0.0005
+BTS/F,BTS Group Holdings PCL,0.0005
+TAEE11,Transmissora Alianca de Energia Eletrica S/A,0.0005
+300454,Sangfor Technologies Inc,0.0005
+600233,YTO Express Group Co Ltd,0.0005
+QLG,QL Resources Bhd,0.0005
+ALPEKA,Alpek SAB de CV,0.0005
+000975,Shanjin International Gold Co Ltd,0.0005
+601377,Industrial Securities Co Ltd,0.0005
+002920,Huizhou Desay Sv Automotive Co Ltd,0.0005
+2127,Nihon M&A Center Holdings Inc,0.0004
+552,China Communications Services Corp Ltd,0.0004
+683,Kerry Properties Ltd,0.0004
+MULT3,Multiplan Empreendimentos Imobiliarios SA,0.0004
+688472,CSI Solar Co Ltd,0.0004
+688120,Hwatsing Technology Co Ltd,0.0004
+002287,Tibet Cheezheng Tibetan Medicine Co Ltd,0.0004
+5301,Tokai Carbon Co Ltd,0.0004
+ECILC,EIS Eczacibasi Ilac ve Sinai ve Finansal Yatirimlar Sanayi ve Ticaret AS,0.0004
+600988,Chifeng Jilong Gold Mining Co Ltd,0.0004
+9507,Shikoku Electric Power Co Inc,0.0004
+CPFE3,CPFL Energia SA,0.0004
+M,MED Life SA,0.0004
+600221,Hainan Airlines Holding Co Ltd,0.0004
+MARAFIQ,Power & Water Utility Co for Jubail & Yanbu,0.0004
+4676,Fuji Media Holdings Inc,0.0004
+600926,Bank of Hangzhou Co Ltd,0.0004
+AP,Aboitiz Power Corp,0.0004
+300748,JL Mag Rare-Earth Co Ltd,0.0004
+FPE,FUCHS SE,0.0004
+601866,COSCO SHIPPING Development Co Ltd,0.0004
+1951,Jinxin Fertility Group Ltd,0.0004
+3292,AEON REIT Investment Corp,0.0004
+LULU,Lulu Retail Holdings PLC,0.0004
+HART,Hartalega Holdings Bhd,0.0004
+ABMB,Alliance Bank Malaysia Bhd,0.0004
+002281,Accelink Technologies Co Ltd,0.0004
+688396,China Resources Microelectronics Ltd,0.0004
+659,CTF Services Ltd,0.0004
+APEX,Apex Investment Co PSC,0.0004
+688469,United Nova Technology Co Ltd,0.0004
+002261,Talkweb Information System Co Ltd,0.0004
+Sodexo SA,Sodexo SA,0.0004
+688220,ASR Microelectronics Co Ltd,0.0004
+RLXF,Relaxo Footwears Ltd,0.0004
+SNN,Societatea Nationala Nuclearelectrica SA,0.0004
+BATA,Bata India Ltd,0.0004
+2229,Calbee Inc,0.0004
+600895,Shanghai Zhangjiang High-Tech Park Development Co Ltd,0.0004
+KUYAS,Kuyumcukent Gayrimenkul Yatirimlari AS,0.0004
+6808,Sun Art Retail Group Ltd,0.0004
+6078,Hygeia Healthcare Holdings Co Ltd,0.0004
+STLA,Stellantis NV,0.0004
+002595,Shandong Himile Mechanical Science & Technology Co Ltd,0.0004
+696,TravelSky Technology Ltd,0.0004
+301165,New Issuer: BB Company ID:30408380,0.0004
+603156,Hebei Yangyuan Zhihui Beverage Co Ltd,0.0004
+002673,Western Securities Co Ltd,0.0004
+002064,Huafon Chemical Co Ltd,0.0004
+ARABIAND,Arabian Drilling Co,0.0004
+002252,Shanghai RAAS Blood Products Co Ltd,0.0004
+14,Hysan Development Co Ltd,0.0004
+4681,Resorttrust Inc,0.0004
+688099,Amlogic Shanghai Co Ltd,0.0004
+2201,Morinaga & Co Ltd/Japan,0.0004
+9003,Sotetsu Holdings Inc,0.0004
+8876,Relo Group Inc,0.0004
+QAMC,Qatar Aluminum Manufacturing Co,0.0004
+300765,CSPC Innovation Pharmaceutical Co Ltd,0.0004
+6979,ZJLD Group Inc,0.0004
+FERTIGLB,Fertiglobe plc,0.0004
+000581,Weifu High-Technology Group Co Ltd,0.0004
+301236,Isoftstone Information Technology Group Co Ltd,0.0004
+6412,Heiwa Corp,0.0004
+152,Shenzhen International Holdings Ltd,0.0004
+2810,House Foods Group Inc,0.0004
+600143,Kingfa Sci & Tech Co Ltd,0.0004
+000999,China Resources Sanjiu Medical & Pharmaceutical Co Ltd,0.0004
+300223,Ingenic Semiconductor Co Ltd,0.0004
+600066,Yutong Bus Co Ltd,0.0004
+688234,SICC Co Ltd,0.0004
+2593,Ito En Ltd,0.0004
+002294,Shenzhen Salubris Pharmaceuticals Co Ltd,0.0004
+ISMEN,Is Yatirim Menkul Degerler AS,0.0004
+DOAS,Dogus Otomotiv Servis ve Ticaret AS,0.0004
+DRR,Deterra Royalties Ltd,0.0004
+4206,Aica Kogyo Co Ltd,0.0004
+002127,NanJi E-Commerce Co Ltd,0.0004
+300144,Songcheng Performance Development Co Ltd,0.0004
+688297,AVIC Chengdu UAS Co Ltd,0.0004
+KVIKA,Kvika banki hf,0.0004
+300115,Shenzhen Everwin Precision Technology Co Ltd,0.0004
+000921,Hisense Home Appliances Group Co Ltd,0.0004
+300390,Canmax Technologies Co Ltd,0.0004
+600584,JCET Group Co Ltd,0.0004
+TERA,Tera Yatirim Menkul Degerler AS,0.0004
+8570,AEON Financial Service Co Ltd,0.0004
+300339,Jiangsu Hoperun Software Co Ltd,0.0004
+301358,Hunan Yuneng New Energy Battery Material Co Ltd,0.0004
+8572,Acom Co Ltd,0.0004
+002517,Kingnet Network Co Ltd,0.0004
+000158,Shijiazhuang Changshan BeiMing Technology Co Ltd,0.0004
+RALYH,Ral Yatirim Holding AS,0.0004
+001979,China Merchants Shekou Industrial Zone Holdings Co Ltd,0.0004
+601825,Shanghai Rural Commercial Bank Co Ltd,0.0004
+YACCO,Yamama Cement Co,0.0004
+3406,Genius Electronic Optical Co Ltd,0.0004
+9989,Shenzhen Hepalink Pharmaceutical Group Co Ltd,0.0004
+ULKER,Ulker Biskuvi Sanayi AS,0.0004
+600536,China National Software & Service Co Ltd,0.0004
+2670,ABC-Mart Inc,0.0004
+000895,Henan Shuanghui Investment & Development Co Ltd,0.0004
+CMIN3,CSN Mineracao SA,0.0004
+688082,ACM Research Shanghai Inc,0.0004
+TRALT,Koza Altin Isletmeleri AS,0.0004
+KIO,Kumba Iron Ore Ltd,0.0004
+754,Hopson Development Holdings Ltd,0.0004
+HAPV3,Hapvida Participacoes e Investimentos S/A,0.0004
+10,Hang Lung Group Ltd,0.0003
+300255,Hebei Changshan Biochemical Pharmaceutical Co Ltd,0.0003
+CUERVO*,Becle SAB de CV,0.0003
+603077,Sichuan Hebang Biotechnology Co Ltd,0.0003
+002422,Sichuan Kelun Pharmaceutical Co Ltd,0.0003
+RENT4,Localiza Rent a Car SA,0.0003
+AVIA,Avia Avian Tbk PT,0.0003
+AHGAZ,Ahlatci Dogal Gaz Dagitim Enerji VE Yatirim AS,0.0003
+AIIL,Authum Investment & Infrastucture Ltd,0.0003
+ENERY,Enerya Enerji AS,0.0003
+EIM,Eimskipafelag Islands hf,0.0003
+MONDE,Monde Nissin Corp,0.0003
+OPUS,Opus Global Nyrt,0.0003
+Sodexo SA,Sodexo SA,0.0003
+688608,Bestechnic Shanghai Co Ltd,0.0003
+BRYAT,Borusan Yatirim ve Pazarlama AS,0.0003
+300085,Shenzhen Infogem Technologies Co Ltd,0.0003
+688180,Shanghai Junshi Biosciences Co Ltd,0.0003
+688303,Xinjiang Daqo New Energy Co Ltd,0.0003
+MIATK,MIA Teknoloji AS,0.0003
+CNVRG,Converge Information and Communications Technology Solutions Inc,0.0003
+068760,Celltrion Pharm Inc,0.0003
+SK,SEB SA,0.0003
+8976,Daiwa Office Investment Corp,0.0003
+200625,Chongqing Changan Automobile Co Ltd,0.0003
+002414,Wuhan Guide Infrared Co Ltd,0.0003
+AKSA,Aksa Akrilik Kimya Sanayii AS,0.0003
+ZRGYO,Ziraat Gayrimenkul Yatirim Ortakligi AS,0.0003
+300458,All Winner Technology Co Ltd,0.0003
+9449,GMO internet group Inc,0.0003
+LYDYE,Lydia Yesil Enerji Kaynaklari Anonimsirketi,0.0003
+GTCAP,GT Capital Holdings Inc,0.0003
+1877,Shanghai Junshi Biosciences Co Ltd,0.0003
+3923,Rakus Co Ltd,0.0003
+LH-R,Land & Houses PCL,0.0003
+002653,Haisco Pharmaceutical Group Co Ltd,0.0003
+600252,Guangxi Wuzhou Zhongheng Group Co Ltd,0.0003
+TURSG,Turkiye Sigorta AS,0.0003
+JSWINFRA,JSW Infrastructure Ltd,0.0003
+600737,COFCO Sugar Holding Co Ltd,0.0003
+688578,Shanghai Allist Pharmaceuticals Co Ltd,0.0003
+000959,Beijing Shougang Co Ltd,0.0003
+601933,Yonghui Superstores Co Ltd,0.0003
+BYLOT,Ballys Intralot SA,0.0003
+3549,Kusuri no Aoki Holdings Co Ltd,0.0003
+TKA,Telekom Austria AG,0.0003
+097950,CJ CheilJedang Corp,0.0003
+900934,Shanghai Jinjiang International Hotels Co Ltd,0.0003
+8424,Fuyo General Lease Co Ltd,0.0003
+000564,CCOOP Group Co Ltd,0.0003
+TPG,TPG Telecom Ltd,0.0003
+600018,Shanghai International Port Group Co Ltd,0.0003
+300866,Anker Innovations Technology Co Ltd,0.0003
+2238,Guangzhou Automobile Group Co Ltd,0.0003
+000028,China National Accord Medicines Corp Ltd,0.0003
+000825,Shanxi Taigang Stainless Steel Co Ltd,0.0003
+2296,Itoham Yonekyu Holdings Inc,0.0003
+1722,Taiwan Fertilizer Co Ltd,0.0003
+300832,Shenzhen New Industries Biomedical Engineering Co Ltd,0.0003
+QACCO,Qassim Cement Co/The,0.0003
+HPHT,Hutchison Port Holdings Trust,0.0003
+600256,Guanghui Energy Co Ltd,0.0003
+HWA,Honeywell Automation India Ltd,0.0003
+3320,China Resources Pharmaceutical Group Ltd,0.0003
+2201,Yulon Motor Co Ltd,0.0003
+SPEN,Shapir Engineering and Industry Ltd,0.0003
+002736,Guosen Securities Co Ltd,0.0003
+300316,Zhejiang Jingsheng Mechanical & Electrical Co Ltd,0.0003
+SITES1,Operadora De Sites Mexicanos SAB de CV,0.0003
+SCGP/F,SCG Packaging PCL,0.0003
+000998,Yuan Longping High-tech Agriculture Co Ltd,0.0003
+3116,Toyota Boshoku Corp,0.0003
+MYOR,Mayora Indah Tbk PT,0.0003
+383220,F&F Co Ltd / New,0.0003
+SNT,Santam Ltd,0.0003
+601169,Bank of Beijing Co Ltd,0.0003
+2204,China Motor Corp,0.0003
+ENJSA,Enerjisa Enerji AS,0.0003
+2128,China Lesso Group Holdings Ltd,0.0003
+4IG,4iG Nyrt,0.0003
+TBIG,PT Tower Bersama Infrastructure Tbk,0.0003
+NEOE3,Neoenergia SA,0.0003
+000100,TCL Technology Group Corp,0.0003
+NIC,National Industrialization Co,0.0003
+Sodexo SA,Sodexo SA,0.0003
+3918,NagaCorp Ltd,0.0003
+006360,GS Engineering & Construction Corp,0.0003
+600549,Xiamen Tungsten Co Ltd,0.0003
+ILCO,Israel Corp Ltd,0.0003
+4686,Justsystems Corp,0.0003
+SAGAD,Sagax AB,0.0003
+002110,Sansteel Minguang Co Ltd Fujian,0.0003
+600522,Jiangsu Zhongtian Technology Co Ltd,0.0003
+002049,Unigroup Guoxin Microelectronics Co Ltd,0.0003
+300418,Kunlun Tech Co Ltd,0.0003
+600612,Lao Feng Xiang Co Ltd,0.0003
+LIVEPOLC,El Puerto de Liverpool SAB de CV,0.0003
+LIDER,LDR Turizm AS,0.0003
+363,Shanghai Industrial Holdings Ltd,0.0003
+300779,New Issuer: BB Company ID:28698077,0.0003
+002155,Hunan Gold Corp Ltd,0.0002
+000960,Yunnan Tin Co Ltd,0.0002
+TOASO,Tofas Turk Otomobil Fabrikasi AS,0.0002
+012750,S-1 Corp,0.0002
+000708,Citic Pacific Special Steel Group Co Ltd,0.0002
+051600,KEPCO Plant Service & Engineering Co Ltd,0.0002
+6099,China Merchants Securities Co Ltd,0.0002
+EFOR,Efor Yatirim Sanayi Ticaret AS,0.0002
+600015,Huaxia Bank Co Ltd,0.0002
+002939,China Great Wall Securities Co Ltd,0.0002
+INCO,Vale Indonesia Tbk PT,0.0002
+GRTHO,Grainturk Tarim AS,0.0002
+PETROR,Rabigh Refining & Petrochemical Co,0.0002
+000120,CJ Logistics Corp,0.0002
+7947,FP Corp,0.0002
+1313,China Resources Building Materials Technology Holdings Ltd,0.0002
+GUJGA,Gujarat Gas Ltd,0.0002
+LYDHO,LYDIA HOLDING AS,0.0002
+4812,Dentsu Soken Inc,0.0002
+7205,Hino Motors Ltd,0.0002
+600216,Zhejiang Medicine Co Ltd,0.0002
+8283,PALTAC Corp,0.0002
+000630,Tongling Nonferrous Metals Group Co Ltd,0.0002
+ARPT,Airport City Ltd,0.0002
+HLFG,Hong Leong Financial Group Bhd,0.0002
+SEERA,Seera Group Holding,0.0002
+088350,Hanwha Life Insurance Co Ltd,0.0002
+601939,China Construction Bank Corp,0.0002
+600426,Shandong Hualu Hengsheng Chemical Co Ltd,0.0002
+MTC/F,Muangthai Capital PCL,0.0002
+600845,Shanghai Baosight Software Co Ltd,0.0002
+6865,Flat Glass Group Co Ltd,0.0002
+000983,Shanxi Coking Coal Energy Group Co Ltd,0.0002
+600392,Shenghe Resources Holding Co Ltd,0.0002
+601117,China National Chemical Engineering Co Ltd,0.0002
+688599,Trina Solar Co Ltd,0.0002
+002603,Shijiazhuang Yiling Pharmaceutical Co Ltd,0.0002
+880,SJM Holdings Ltd,0.0002
+TOWR,Sarana Menara Nusantara Tbk PT,0.0002
+1033,Sinopec Oilfield Service Corp,0.0002
+018880,Hanon Systems,0.0002
+600048,Poly Developments and Holdings Group Co Ltd,0.0002
+028670,Pan Ocean Co Ltd,0.0002
+HEKTS,Hektas Ticaret TAS,0.0002
+601098,China South Publishing & Media Group Co Ltd,0.0002
+604,Shenzhen Investment Ltd,0.0002
+AMOT,Amot Investments Ltd,0.0002
+8273,Izumi Co Ltd,0.0002
+2314,Lee & Man Paper Manufacturing Ltd,0.0002
+ACEN,ACEN Corp,0.0002
+GFL,GFL Environmental Inc,0.0002
+900932,Shanghai Lujiazui Finance & Trade Zone Development Co Ltd,0.0002
+MANYAVAR,Vedant Fashions Ltd,0.0002
+601818,China Everbright Bank Co Ltd,0.0002
+GENIL,GEN Ilac VE Saglik Urunleri Sanayi VE Ticaret AS,0.0002
+361610,SK IE Technology Co Ltd,0.0002
+002074,Gotion High-tech Co Ltd,0.0002
+1083,Towngas Smart Energy Co Ltd,0.0002
+636,KLN Logistics Group Ltd,0.0002
+1030,Seazen Group Ltd,0.0002
+PTBA,Bukit Asam Persero Tbk PT,0.0002
+029780,Samsung Card Co Ltd,0.0002
+008930,Hanmi Science Co ltd,0.0002
+002790,AMOREPACIFIC Group,0.0002
+300759,Pharmaron Beijing Co Ltd,0.0002
+METROBRA,Metro Brands Ltd,0.0002
+300122,Chongqing Zhifei Biological Products Co Ltd,0.0002
+6049,Poly Property Services Co Ltd,0.0002
+DMC,DMCI Holdings Inc,0.0002
+347,Angang Steel Co Ltd,0.0002
+8454,momo.com Inc,0.0002
+300999,Yihai Kerry Arawana Holdings Co Ltd,0.0002
+6699,Angelalign Technology Inc,0.0002
+601916,China Zheshang Bank Co Ltd,0.0002
+SMGR,Semen Indonesia Persero Tbk PT,0.0002
+300133,Zhejiang Huace Film & Television Co Ltd,0.0002
+603659,Shanghai Putailai New Energy Technology Group Co Ltd,0.0002
+600027,Huadian Power International Corp Ltd,0.0002
+4927,Pola Orbis Holdings Inc,0.0002
+579,Beijing Jingneng Clean Energy Co Ltd,0.0002
+002648,Satellite Chemical Co Ltd,0.0002
+9401,TBS Holdings Inc,0.0002
+SCC,Semirara Mining & Power Corp,0.0002
+000876,New Hope Liuhe Co Ltd,0.0002
+VESBE,Vestel Beyaz Esya Sanayi ve Ticaret AS,0.0002
+9917,Taiwan Secom Co Ltd,0.0002
+694,Beijing Capital International Airport Co Ltd,0.0002
+002601,LB Group Co Ltd,0.0002
+600872,Jonjee Hi-Tech Industrial And Commercial Holding Co Ltd,0.0002
+300628,Yealink Network Technology Corp Ltd,0.0002
+BINDAWOO,BinDawood Holding Co,0.0002
+2356,Dah Sing Banking Group Ltd,0.0002
+AIR,Air New Zealand Ltd,0.0002
+002555,37 Interactive Entertainment Network Technology Group Co Ltd,0.0002
+026960,Dongsuh Cos Inc,0.0002
+601618,Metallurgical Corp of China Ltd,0.0002
+600570,Hundsun Technologies Inc,0.0002
+002532,Tianshan Aluminum Group Co Ltd,0.0001
+TTLS,Tata Teleservices Maharashtra Ltd,0.0001
+6185,CanSino Biologics Inc,0.0001
+300769,Shenzhen Dynanonic Co Ltd,0.0001
+002266,Zhefu Holding Group Co Ltd,0.0001
+601699,Shanxi Lu'an Environmental Energy Development Co Ltd,0.0001
+603185,Hoyuan Green Energy Co Ltd,0.0001
+69,Shangri-La Asia Ltd,0.0001
+600383,Gemdale Corp,0.0001
+BRIS,Bank Syariah Indonesia Tbk PT,0.0001
+SUNTV,Sun TV Network Ltd,0.0001
+000629,Pangang Group Vanadium Titanium & Resources Co Ltd,0.0001
+000301,Jiangsu Eastern Shenghong Co Ltd,0.0001
+525,Guangshen Railway Co Ltd,0.0001
+GULF-R,Gulf Development PCL,0.0001
+6993,Blue Moon Group Holdings Ltd,0.0001
+002812,Yunnan Energy New Material Group Co Ltd,0.0001
+SACCO,Saudi Cement Co,0.0001
+293490,Kakao Games Corp,0.0001
+6127,Joinn Laboratories China Co Ltd,0.0001
+601567,Ningbo Sanxing Medical Electric Co Ltd,0.0001
+000069,Shenzhen Overseas Chinese Town Co Ltd,0.0001
+3958,Orient Securities Co Ltd/China,0.0001
+300347,Hangzhou Tigermed Consulting Co Ltd,0.0001
+995,Anhui Expressway Co Ltd,0.0001
+601877,Zhejiang Chint Electrics Co Ltd,0.0001
+OLG,Olam Group Ltd,0.0001
+300782,Maxscend Microelectronics Co Ltd,0.0001
+000932,Hunan Valin Steel Co Ltd,0.0001
+900911,Shanghai Jinqiao Export Processing Zone Development Co Ltd,0.0001
+2866,COSCO SHIPPING Development Co Ltd,0.0001
+000963,Huadong Medicine Co Ltd,0.0001
+300413,Mango Excellent Media Co Ltd,0.0001
+601016,CECEP Wind-Power Corp,0.0001
+MDIA3,M Dias Branco SA,0.0001
+GGRM,Gudang Garam Tbk PT,0.0001
+300661,SG Micro Corp,0.0001
+600325,Zhuhai Huafa Properties Co Ltd,0.0001
+EMAAR,Emaar Economic City,0.0001
+300037,Shenzhen Capchem Technology Co Ltd,0.0001
+BJC/F,Berli Jucker PCL,0.0001
+JSMR,Jasa Marga Persero Tbk PT,0.0001
+300207,Sunwoda Electronic Co Ltd,0.0001
+BYRCS,Bayer CropScience Ltd/India,0.0001
+601811,Xinhua Winshare Publishing and Media Co Ltd,0.0001
+000080,Hite Jinro Co Ltd,0.0001
+603486,Ecovacs Robotics Co Ltd,0.0001
+BURG,Burgan Bank SAK,0.0001
+600007,China World Trade Center Co Ltd,0.0001
+007070,GS Retail Co Ltd,0.0001
+000878,Yunnan Copper Co Ltd,0.0001
+002407,Do-Fluoride New Materials Co Ltd,0.0001
+300003,Lepu Medical Technology Beijing Co Ltd,0.0001
+600745,Wingtech Technology Co Ltd,0.0001
+000661,Changchun High-Tech Industry Group Co Ltd,0.0001
+600009,Shanghai International Airport Co Ltd,0.0001
+BRKM5,Braskem SA,0.0001
+002624,Perfect World Co Ltd/China,0.0001
+601233,Tongkun Group Co Ltd,0.0001
+300146,By-health Co Ltd,0.0001
+811,Xinhua Winshare Publishing and Media Co Ltd,0.0001
+600763,Topchoice Medical Corp,0.0001
+HLUNA,H Lundbeck A/S,0.0001
+2778,Champion REIT,0.0001
+000938,Unisplendour Corp Ltd,0.0001
+000830,Luxi Chemical Group Co Ltd,0.0001
+601828,Red Star Macalline Group Corp Ltd,0.0001
+000027,Shenzhen Energy Group Co Ltd,0.0001
+300763,Ginlong Technologies Co Ltd,0.0001
+000400,Xuji Electric Co Ltd,0.0001
+MEG,Megaworld Corp,0.0001
+600741,Huayu Automotive Systems Co Ltd,0.0001
+300896,Imeik Technology Development Co Ltd,0.0001
+000883,Hubei Energy Group Co Ltd,0.0001
+002409,Jiangsu Yoke Technology Co Ltd,0.0001
+300724,Shenzhen SC New Energy Technology Corp,0.0001
+600521,Zhejiang Huahai Pharmaceutical Co Ltd,0.0001
+601333,Guangshen Railway Co Ltd,0.0001
+BSDE,Bumi Serpong Damai Tbk PT,0.0001
+600803,ENN Natural Gas Co Ltd,0.0001
+VAKBN,Turkiye Vakiflar Bankasi TAO,0.0001
+002268,CETC Cyberspace Security Technology Co Ltd,0.0001
+002007,Hualan Biological Engineering Inc,0.0001
+688185,CanSino Biologics Inc,0.0001
+603806,Hangzhou First Applied Material Co Ltd,0.0001
+UFUK,Ufuk Yatirim Yonetim ve Gayrimenkul AS,0.0001
+603260,Hoshine Silicon Industry Co Ltd,0.0001
+603444,G-bits Network Technology Xiamen Co Ltd,0.0001
+002326,Zhejiang Yongtai Technology Co Ltd,0.0001
+000799,JiuGui Liquor Co Ltd,0.0001
+601155,Seazen Holdings Co Ltd,0.0001
+600132,Chongqing Brewery Co Ltd,0.0001
+600699,Ningbo Joyson Electronic Corp,0.0001
+001570,Kum Yang Co Ltd,0.0001
+688188,Shanghai BOCHU Electronic Technology Corp Ltd,0.0001
+300496,Thunder Software Technology Co Ltd,0.0001
+600985,Huaibei Mining Holdings Co Ltd,0.0001
+600348,Shan Xi Hua Yang Group New Energy Co Ltd,0.0001
+000937,Jizhong Energy Resources Co Ltd,0.0001
+DFM,Dubai Financial Market PJSC,0.0001
+688122,Western Superconducting Technologies Co Ltd,0.0001
+000786,Beijing New Building Materials PLC,0.0001
+603939,Yifeng Pharmacy Chain Co Ltd,0.0001
+002821,Asymchem Laboratories Tianjin Co Ltd,0.0001
+600779,Sichuan Swellfun Co Ltd,0.0001
+601666,Pingdingshan Tianan Coal Mining Co Ltd,0.0001
+300142,Walvax Biotechnology Co Ltd,0.0001
+000860,Beijing Shunxin Agriculture Co Ltd,0.0001
+KNPL,Kansai Nerolac Paints Ltd,0.0001
+ERES,Ezdan Holding Group QSC,0.0001
+601799,Changzhou Xingyu Automotive Lighting Systems Co Ltd,0.0001
+603290,StarPower Semiconductor Ltd,0.0001
+002670,Guosheng Securities Inc,0.0001
+603737,Skshu Paint Co Ltd,0.0001
+002568,Shanghai Bairun Investment Holding Group Co Ltd,0.0001
+300699,Weihai Guangwei Composites Co Ltd,0.0001
+002302,China West Construction Group Co Ltd,0.0001
+002153,Beijing Shiji Information Technology Co Ltd,0.0001
+200028,China National Accord Medicines Corp Ltd,0.0001
+601216,Inner Mongolia Junzheng Energy & Chemical Industry Group Co Ltd,0.0001
+601139,Shenzhen Gas Corp Ltd,0.0001
+600338,Xizang Zhufeng Resources Co Ltd,0.0001
+600704,Wuchan Zhongda Group Co Ltd,0.0001
+600298,Angel Yeast Co Ltd,0.0001
+000591,CECEP Solar Energy Co Ltd,0.0001
+BLOOM,Bloomberry Resorts Corp,0.0001
+300618,Nanjing Hanrui Cobalt Co Ltd,0.0001
+300677,Intco Medical Technology Co Ltd,0.0001
+603816,Jason Furniture Hangzhou Co Ltd,0.0
+STH,StarHub Ltd,0.0
+000902,Yonfer Agricultural Technology Co Ltd,0.0
+603345,Anjoy Foods Group Co Ltd,0.0
+603338,Zhejiang Dingli Machinery Co Ltd,0.0
+200539,Guangdong Electric Power Development Co Ltd,0.0
+000519,North Industries Group Red Arrow Co Ltd,0.0
+603392,Beijing Wantai Biological Pharmacy Enterprise Co Ltd,0.0
+SEB SA,SEB SA,0.0
+300601,Shenzhen Kangtai Biological Products Co Ltd,0.0
+600483,Fujian Funeng Co Ltd,0.0
+300595,Ovctek China Inc,0.0
+300212,Beijing E-Hualu Information Technology Co Ltd,0.0
+300001,Qingdao TGOOD Electric Co Ltd,0.0
+603882,Guangzhou Kingmed Diagnostics Group Co Ltd,0.0
+601636,Zhuzhou Kibing Group Co Ltd,0.0
+603456,Zhejiang Jiuzhou Pharmaceutical Co Ltd,0.0
+002791,Guangdong Kinlong Hardware Products Co Ltd,0.0
+002607,Offcn Education Technology Co Ltd,0.0
+600038,AVICOPTER PLC,0.0
+KWIL,Kwality Wall's India Ltd,0.0
+HYPE1,Hypera SA,0.0
+300529,Jafron Biomedical Co Ltd,0.0
+601456,Guolian Securities Co Ltd,0.0
+007310,Ottogi Corp,0.0
+000725,Hyundai Engineering & Construction Co Ltd,0.0
+601966,Shandong Linglong Tyre Co Ltd,0.0
+300357,Zhejiang Wolwo Bio-Pharmaceutical Co Ltd,0.0
+600655,Shanghai Yuyuan Tourist Mart Group Co Ltd,0.0
+OMU,Old Mutual Ltd,0.0
+NOVOB,Novo Nordisk A/S,0.0
+1FRVIA,Forvia SE,0.0
+TUI1,TUI AG,0.0
+RBREW,Royal Unibrew A/S,0.0
+Polyus PJSC,Polyus PJSC,0.0
+ALRS,Alrosa PJSC,0.0
+CHR,Chr Hansen Holding A/S,0.0
+NEM,Newmont Corp,0.0
+PLZL,Polyus PJSC,0.0
+TNET,Telenet Group Holding NV,0.0
+COLR,Colruyt Group N.V,0.0
+AFKS,Sistema AFK PAO,0.0
+ENG,Enagas SA,0.0
+FFGRP,FF Group,0.0
+SBER,Sberbank of Russia PJSC,0.0
+RASP,Raspadskaya PAO,0.0
+SOLB,Solvay SA,0.0
+HUH1V,Huhtamaki Oyj,0.0
+PROX,Proximus SADP,0.0
+VTBR,VTB Bank PJSC,0.0
+ROSN,Rosneft Oil Co PJSC,0.0
+MAGN,Magnitogorsk Iron & Steel Works PJSC,0.0
+AENA,Aena SME SA,0.0
+SAMPO,Sampo Oyj,0.0
+Reckitt Benckiser Group PLC,Reckitt Benckiser Group PLC,0.0
+GVYM,Gav-Yam Lands Corp Ltd,0.0
+TYRES,Nokian Renkaat Oyj,0.0
+KOJAMO,Kojamo Oyj,0.0
+VOE,voestalpine AG,0.0
+NMC,NMC Health PLC,0.0
+HMSO,Hammerson PLC,0.0
+DLN,Derwent London PLC,0.0
+FLOT,Sovcomflot PJSC,0.0
+UMI,Umicore SA,0.0
+TUI,TUI AG,0.0
+CBOM,Credit Bank of Moscow PJSC,0.0
+CRH,CRH PLC,0.0
+2590241D,TVS Motor Co Ltd,0.0
+2299955D,Constellation Software Inc/Canada,0.0
+SSA,Sistema AFK PAO,0.0
+566,Hanergy Thin Film Power Group Ltd,0.0
+ROCKWOOL A/S,ROCKWOOL A/S,0.0
+CHMF,Severstal PAO,0.0
+EVR,Evraz PLC,0.0
